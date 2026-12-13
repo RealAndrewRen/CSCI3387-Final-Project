@@ -116,4 +116,9 @@ if __name__ == '__main__':
               ('Gemini + numbers', 0.584, 'ai'), ('Claude + numbers', 0.614, 'ai'), ('M4 + numbers', 0.623, 'ours'),
               ('M2: XGBoost', 0.625, 'ours'), ('our best model', 0.660, 'best'), ('B6: Claude Code, one prompt', 0.674, 'ai')],
              'slide_llm.png', (8.3, 5.0), legend_keys=('ours', 'best', 'ai'))
+    # per-user AUC on the same 600 users: Qwen3 1.7B fine-tuned like M4 (score_bigllm.py / bigllm_numbers macros)
+    dot_plot([('M4: nanochat + numbers', 0.623, 'ours'), ('M2: XGBoost', 0.625, 'ours'),
+              ('Qwen3 + ratings + purchases, diaries', 0.630, 'ours'), ('Qwen3, Food.com only', 0.633, 'ours'),
+              ('Qwen3 + Amazon, Yelp, Allrecipes', 0.655, 'ours'), ('our best model', 0.660, 'best')],
+             'slide_bigllm.png', (8.3, 4.3), xmax=0.69, legend_keys=('ours', 'best'))
     gain_bars()

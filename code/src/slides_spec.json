@@ -16,7 +16,7 @@
    "bg": "light",
    "speaker": "Rou Jing",
    "sec": 20,
-   "notes": "Hi, we're Group B: Andrew, Armand, Ethan and me, Rou Jing. Our project answers a question everyone asks at the end of the day: what should I cook tonight? In the next nine minutes we'll show what we built, how we tested it, and what we learned.",
+   "notes": "Hi, we're Group B: Andrew, Armand, Ethan and me, Rou Jing. Our project answers a question everyone asks at the end of the day: what should I cook tonight? In the next few minutes we'll show what we built, how we tested it, and what we learned.",
    "num": false,
    "items": [
     {
@@ -72,8 +72,8 @@
   {
    "bg": "light",
    "speaker": "Rou Jing",
-   "sec": 45,
-   "notes": "A good answer has to pass two tests. First, it has to fit: no longer than the time you have, no more than your budget at US Bureau of Labor Statistics prices, within your diet, and using what is already in your kitchen, especially food that will spoil soon. We check those with rules, because a vegetarian should never get a beef recipe because a model guessed wrong. Second, you should actually like it. That is the machine-learning part: from a person's first ten ratings, predict whether they will give a recipe four or five stars. The recommender keeps only recipes that pass every rule and ranks the rest.",
+   "sec": 39,
+   "notes": "A good answer has to pass two tests. First, it has to fit: no longer than the time you have, no more than your budget, within your diet, and using what is already in your kitchen. We check those with rules, because a vegetarian should never get a beef recipe because a model guessed wrong. Second, you should actually like it: from a person's first ten ratings, we predict whether they will give a recipe four or five stars. The recommender keeps only recipes that pass every rule and ranks the rest.",
    "title": "Two questions for every recipe",
    "items": [
     {
@@ -174,7 +174,7 @@
   {
    "bg": "light",
    "speaker": "Armand",
-   "sec": 40,
+   "sec": 41,
    "notes": "Because almost everything is liked, accuracy is useless: always saying liked is right 93 percent of the time. We use ROC AUC instead, in two forms. Pooled AUC compares pairs across all users. Per-user AUC asks the question a recommender faces: among one person's recipes, are the liked ones ranked above the others? That is our main criterion. To see what a model really learned, we compare it with six baselines, from always saying liked, to popularity and the user's average rating, up to large language models and an AI assistant given the whole task.",
    "title": "Evaluation: ROC AUC, per user",
    "items": [
@@ -241,7 +241,7 @@
   {
    "bg": "light",
    "speaker": "Rou Jing",
-   "sec": 55,
+   "sec": 41,
    "notes": "Here are the main results on 1,947 test users. The user's average rating, B3, scores exactly 0.5 within a user, because it gives all of a person's recipes the same score. Popularity alone reaches 0.625, our logistic regression M1 0.633, and XGBoost, M2, 0.637. The improved neural network matches XGBoost, and our best model, XGBoost with better features and a content-risk prior, reaches 0.668, clearly above M2. Claude Code's own model, B6, is level with it, and the last row, the average of the two, is higher again at 0.679. Andrew will come back to that.",
    "title": "Results on 1,947 test users",
    "items": [
@@ -281,7 +281,7 @@
   {
    "bg": "light",
    "speaker": "Armand",
-   "sec": 45,
+   "sec": 41,
    "notes": "M2 is XGBoost, gradient-boosted trees on features of the user, the recipe and how well they match. Most of its gain comes from three features: the user's mean rating, the recipe's popularity and the number of low ratings in the history. So we added more of what works. Eighteen new features from the first ten ratings raised per-user AUC by 0.019. Then we added a content-risk prior: a model that reads a recipe's steps and ingredients and estimates how likely it is to disappoint, which helps most for recipes with few ratings. Together they add 0.030.",
    "title": "M2: XGBoost, then better features",
    "items": [
@@ -322,7 +322,7 @@
   {
    "bg": "light",
    "speaker": "Ethan",
-   "sec": 45,
+   "sec": 41,
    "notes": "M3 is our neural network: it turns the user's history and the recipe into vectors and combines them in a small network. At Milestone 3 it overfit: validation loss started rising after the second epoch, on the left. We tested twelve versions. More regularization alone did nothing, because the real problem was missing information: the network never saw recipe popularity or the user's rating habits. With those two inputs, dropout 0.3 and strong weight decay, the losses fall together for longer, on the right, and per-user AUC rises from 0.562 to 0.644, the level of XGBoost.",
    "title": "M3: neural network",
    "items": [
@@ -370,7 +370,7 @@
   {
    "bg": "light",
    "speaker": "Andrew",
-   "sec": 60,
+   "sec": 46,
    "notes": "M4 asks a language model directly. We fine-tuned nanochat, a 561-million-parameter chat model, on prompts like this: the user's ten recipes with their stars, a new recipe, and the question, will they give it four or five stars? Out of the box it is a coin flip. Fine-tuned on 12,000 examples it reaches only 0.516 per user, because the text lacks the strongest signals. With the user's mean rating and the recipe's popularity written into the prompt, it reaches 0.623, as good as XGBoost. We also trained it to explain before answering, using Gemini's explanations. That failed in an instructive way: it learned to praise every recipe.",
    "title": "M4: fine-tuning a small language model",
    "items": [
@@ -451,8 +451,49 @@
   {
    "bg": "light",
    "speaker": "Andrew",
-   "sec": 50,
-   "notes": "The professor asked how this compares with large language models used directly. We sent exactly M4's prompts for 600 test users to Gemini and to Claude. Reading the text alone, Gemini is at chance and Claude does better, but both stay below XGBoost, and with the numbers added, our fine-tuned nanochat is level with Claude. Then we gave Claude Code the whole task in one prompt: the data files, the target and the metric. In about 45 minutes it built a gradient-boosted model with about a hundred features, and it matched our best model. The two models make different mistakes: averaging their predictions beats our model alone on the full test set, 0.679 per user against 0.668. So an AI assistant can match us on prediction, and helps when combined with our model. Armand will show where it cannot.",
+   "title": "A larger model and more rating data",
+   "notes": "Is nanochat simply too small? We fine-tuned Qwen3, a model three times larger, the same way, with the numbers in the prompt. On Food.com alone it reaches 0.633 per user, level with XGBoost. More data helped more than size: adding 18,000 ratings from Amazon, Yelp and Allrecipes raised it to 0.655, above XGBoost, though that single run also trained longer. Adding purchases and food diaries undid the gain, because buying a food is not liking it.",
+   "items": [
+    {
+     "t": "img",
+     "path": "report/slides/figures/slide_bigllm.png",
+     "x": 0.5,
+     "y": 1.4,
+     "w": 8.3
+    },
+    {
+     "t": "bullets",
+     "x": 9.2,
+     "y": 1.6,
+     "w": 3.55,
+     "h": 4.7,
+     "s": 17,
+     "items": [
+      "Qwen3 1.7B: three times nanochat's size, fine-tuned the same way, numbers in the prompt",
+      "Food.com alone: level with XGBoost",
+      "+18,000 ratings from Amazon, Yelp and Allrecipes: +0.030 over XGBoost (one run; it also trained longer)",
+      "Purchases and food diaries undo the gain"
+     ],
+     "sa": 12
+    },
+    {
+     "t": "text",
+     "x": 0.6,
+     "y": 6.5,
+     "w": 12.1,
+     "h": 0.4,
+     "s": 12,
+     "text": "Per-user ROC AUC on M4's 600 test users. Purchases and diaries: Instacart and MyFitnessPal.",
+     "c": "muted"
+    }
+   ],
+   "sec": 33
+  },
+  {
+   "bg": "light",
+   "speaker": "Andrew",
+   "sec": 48,
+   "notes": "The professor asked how this compares with large language models used directly. We sent exactly M4's prompts for 600 test users to Gemini and to Claude. Reading the text alone, Gemini is at chance and Claude does better, but both stay below XGBoost; with the numbers added, our fine-tuned nanochat is level with Claude. Then we gave Claude Code the whole task in one prompt. In about 45 minutes it built a boosted model with about a hundred features that matched our best model, and averaging the two beats ours alone, 0.679 per user against 0.668. So an AI assistant can match us on prediction. Armand will show where it cannot.",
    "title": "Large language models on the same task",
    "items": [
     {
@@ -491,8 +532,8 @@
   {
    "bg": "light",
    "speaker": "Armand",
-   "sec": 60,
-   "notes": "Task X is our evaluator. It uses no language model, so it can judge anyone's recommendations, including Claude's. It prices ingredient quantities with Bureau of Labor Statistics data, checks diets with word lists we audited on 200 recipes, and measures time and kitchen use. On the same 100 simulated requests, 99.6 percent of our recipes meet every limit, against 75.7 percent of Claude's; almost all of Claude's misses are over budget. For taste, we hide a recipe the person really cooked among 99 others: our system puts it in the top ten for 54 percent of requests, popularity 48, Claude 27.",
+   "sec": 55,
+   "notes": "Task X is our evaluator. It uses no language model, so it can judge anyone's recommendations, including Claude's. It prices ingredient quantities with Bureau of Labor Statistics data, checks diets with word lists we audited on 200 recipes, and measures time and kitchen use. On the same 100 simulated requests, 99.6 percent of our recipes meet every limit, against 75.7 percent of Claude's; almost all of Claude's misses are over budget. For taste, we hide a recipe the person really cooked among 99 others: our system puts it in the top ten for 54 percent of requests, popularity 48, Claude 27. We also ran it at scale: six controlled pantry and budget scenarios on all 17,200 recipes with quantities, 97,410 tests, and every one gave the expected answer.",
    "title": "Task X: checking every recommendation with rules",
    "items": [
     {
@@ -548,20 +589,30 @@
     {
      "t": "text",
      "x": 0.6,
-     "y": 5.3,
+     "y": 5.65,
      "w": 12.1,
      "h": 0.6,
      "s": 13,
      "text": "Simulated requests from held-out users. Claude's misses are almost all over budget at our BLS prices. On 1,000 requests our system meets every limit 99.6% of the time.",
      "c": "muted"
+    },
+    {
+     "t": "text",
+     "x": 6.6,
+     "y": 4.6,
+     "w": 6.15,
+     "h": 0.8,
+     "s": 16,
+     "text": "At scale: 6 controlled pantry and budget scenarios on 17,200 recipes, 97,410 tests, all with the expected result",
+     "b": true
     }
    ]
   },
   {
    "bg": "light",
    "speaker": "Andrew",
-   "sec": 55,
-   "notes": "Simulated requests are not real people, so we also tested on 2,364 real what-can-I-make-with posts from Reddit: the ingredients are the kitchen, and the dishes commenters suggested are the answers. The original app had a dish several commenters agreed on in its top ten for 58 percent of the test posts; with a dish model and weights tuned on validation posts, 83 percent. All of this is in an app: name what you like, your kitchen and your limits, and it returns ranked recipes, explains each score, and learns from your ratings.",
+   "sec": 27,
+   "notes": "Simulated requests are not real people, so we also tested on 2,364 real what-can-I-make-with posts from Reddit: the ingredients are the kitchen, and the dishes commenters suggested are the answers. A dish several commenters agreed on was in the original app's top ten for 58 percent of test posts, and 83 percent after tuning. The app explains each score and learns from your ratings.",
    "title": "Real requests, and the app",
    "items": [
     {
@@ -592,8 +643,53 @@
   {
    "bg": "light",
    "speaker": "Ethan",
-   "sec": 45,
-   "notes": "Why can't any model go much higher? Dislikes are rare, and they depend on what happens in the kitchen. A model that knows everything before the meal, every earlier rating, the date and the authors, reaches only 0.55 per user. A simple model that reads the review written after cooking reaches 0.965. The disappointment is decided at the stove, not in the data we have beforehand. So our lessons: pick the metric that matches the use, add information before adding flexibility, keep hard limits as rules, and test with real requests. The next step is a study with real households.",
+   "title": "Free-text search",
+   "notes": "People often describe a situation instead of ingredients, like \"light summer dinner that doesn't need the oven\". Our free-text search first finds the 50 recipes most similar to the query, then a small neural network reorders them. No dataset pairs such queries with judged recipes, so a language model, Qwen, labeled which recipes suit each query. On 50 held-out queries, reranking raises NDCG at ten from 0.468 to 0.517, a gain whose interval just clears zero.",
+   "items": [
+    {
+     "t": "text",
+     "x": 0.6,
+     "y": 1.4,
+     "w": 12.1,
+     "h": 0.5,
+     "s": 18,
+     "text": "A query like \"light summer dinner that doesn't need the oven\" describes a situation, not ingredients"
+    },
+    {
+     "t": "img",
+     "path": "report/slides/figures/slide_search_pipeline.png",
+     "x": 0.9,
+     "y": 2.0,
+     "w": 11.5
+    },
+    {
+     "t": "text",
+     "x": 0.6,
+     "y": 5.65,
+     "w": 12.1,
+     "h": 0.5,
+     "s": 18,
+     "text": "NDCG@10 on 50 held-out queries:  cosine alone 0.468  ·  network alone 0.417  ·  cosine, then rerank the top 50: 0.517 (+0.049, 95% interval +0.001 to +0.098)",
+     "b": true
+    },
+    {
+     "t": "text",
+     "x": 0.6,
+     "y": 6.5,
+     "w": 12.1,
+     "h": 0.4,
+     "s": 12,
+     "text": "Relevance labels from Qwen2.5-7B-Instruct, which judged all 10,000 recipes for each test query.",
+     "c": "muted"
+    }
+   ],
+   "sec": 33
+  },
+  {
+   "bg": "light",
+   "speaker": "Ethan",
+   "sec": 36,
+   "notes": "Why can't any model go much higher? Dislikes are rare, and they depend on what happens in the kitchen. A model that knows everything before the meal reaches only 0.55 per user; one that reads the review written after cooking reaches 0.965. The disappointment is decided at the stove. So our lessons: pick the metric that matches the use, add information before adding flexibility, keep hard limits as rules, and test with real requests. The next step is a study with real households.",
    "title": "What limits accuracy, and what we learned",
    "items": [
     {
@@ -650,7 +746,7 @@
   {
    "bg": "light",
    "speaker": "Rou Jing",
-   "sec": 15,
+   "sec": 12,
    "notes": "Everything you saw runs in our Colab notebook with one Run all, and the report has every detail. Thank you for watching, and for your feedback throughout the semester.",
    "num": false,
    "items": [
