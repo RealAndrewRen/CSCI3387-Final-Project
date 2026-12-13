@@ -178,13 +178,17 @@ def package():
     # notes: experiment results and the AI chats
     for f in sorted((ROOT / 'results').glob('*.json')):
         copy(f, PF / 'notes' / 'experiment_results' / f.name)
+    for f in sorted((ROOT / 'results' / 'dev_work' / 'bigllm').glob('*/result.json')):   # exp_bigllm.py runs
+        copy(f, PF / 'notes' / 'experiment_results' / 'bigllm' / (f.parent.name + '.json'))
+    copy(ROOT / 'src' / 'andrew_selected_prompts.md', PF / 'notes' / 'andrew_selected_prompts.md')   # linked from the report
     subprocess.run([PY, str(ROOT / 'src' / 'export_chat_log.py'), str(PF / 'notes' / 'ai_chats')], check=True)
     # the video slides (with the Colab link on the last slide) and the speaking script
     INPUTS.mkdir(exist_ok=True)
-    subprocess.run(['powershell', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', str(ROOT / 'src' / 'make_slides.ps1'),
-                    str(ROOT / 'src' / 'slides_spec.json'), str(INPUTS / 'GroupB_final_presentation.pptx'), str(ROOT),
-                    COLAB_URL], check=True)
-    subprocess.run([PY, str(ROOT / 'src' / 'slides_script.py'), str(INPUTS / 'video_script.md')], check=True)
+    if '--keep-slides' not in sys.argv:          # --keep-slides: reuse the deck already in submission_inputs (e.g. open in PowerPoint)
+        subprocess.run(['powershell', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', str(ROOT / 'src' / 'make_slides.ps1'),
+                        str(ROOT / 'src' / 'slides_spec.json'), str(INPUTS / 'GroupB_final_presentation.pptx'), str(ROOT),
+                        COLAB_URL], check=True)
+        subprocess.run([PY, str(ROOT / 'src' / 'slides_script.py'), str(INPUTS / 'video_script.md')], check=True)
     for f in ['GroupB_final_presentation.pptx', 'GroupB_final_presentation.pdf', 'video_script.md']:
         copy(INPUTS / f, PF / 'notes' / 'presentation' / f)
 
@@ -214,6 +218,7 @@ def package():
     for name in ['notebook.ipynb', 'data_links.txt', 'code', 'data']:
         copy(PF / name, REPO / name)
     copy(PF / 'notes' / 'experiment_results', REPO / 'notes' / 'experiment_results')
+    copy(PF / 'notes' / 'andrew_selected_prompts.md', REPO / 'notes' / 'andrew_selected_prompts.md')
     note = ('> This repository holds the notebook behind the Colab link, the code, the data files and the experiment '
             'results. The report, the AI chats, the slides and the saved app (`report.pdf`, `report_source/`, '
             '`notes/ai_chats/`, `notes/presentation/`, `app/`) are only in the submitted zip.\n\n')

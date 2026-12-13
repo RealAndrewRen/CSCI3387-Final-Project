@@ -1,0 +1,67 @@
+{
+ "dataset": "yelp",
+ "ratings": 4950673,
+ "users_eligible": 71395,
+ "users_sampled": 10000,
+ "targets": {
+  "fit": 70207,
+  "val": 23949,
+  "test": 23244
+ },
+ "liked_share_all": 0.6834210217479523,
+ "liked_share_targets": 0.6940204429301533,
+ "xgb_trees": 128,
+ "models": {
+  "popularity": {
+   "pooled": 0.6928374821272429,
+   "per_user": 0.7067607338816623,
+   "users": 1400
+  },
+  "user mean": {
+   "pooled": 0.6462476080200442,
+   "per_user": 0.5,
+   "users": 1400
+  },
+  "content similarity": {
+   "pooled": 0.5579507463688469,
+   "per_user": 0.516421648713692,
+   "users": 1400
+  },
+  "XGBoost": {
+   "pooled": 0.7351874733023949,
+   "per_user": 0.7076852303420699,
+   "users": 1400
+  }
+ },
+ "xgb_minus_pop_per_user": [
+  0.0009244964604077075,
+  -0.002782887876469157,
+  0.004727922877631173
+ ],
+ "xgb_importance": {
+  "pop_mean": 0.2401999980211258,
+  "pop_like": 0.19949999451637268,
+  "u_n_dis": 0.1988999992609024,
+  "u_mean": 0.18060000240802765,
+  "sim_wavg_rating": 0.03790000081062317,
+  "u_min": 0.022700000554323196,
+  "pop_n": 0.02199999988079071,
+  "u_std": 0.021700000390410423,
+  "sim_disliked": 0.020400000736117363,
+  "sim_liked": 0.01979999989271164,
+  "sim_max": 0.01889999955892563,
+  "rating_most_sim": 0.01759999990463257
+ },
+ "llm_export": {
+  "train12k": 12000,
+  "trainall": 43024,
+  "val": 3000,
+  "test": 6726
+ },
+ "llm_test_subset": {
+  "users": 600,
+  "xgb_per_user": 0.7045060686063269,
+  "pop_per_user": 0.7023744827547707
+ },
+ "minutes": 3.3566556294759113
+}

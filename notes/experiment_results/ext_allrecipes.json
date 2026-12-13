@@ -1,0 +1,67 @@
+{
+ "dataset": "allrecipes",
+ "ratings": 1093845,
+ "users_eligible": 23092,
+ "users_sampled": 10000,
+ "targets": {
+  "fit": 86502,
+  "val": 29875,
+  "test": 28144
+ },
+ "liked_share_all": 0.8863577563548766,
+ "liked_share_targets": 0.8806401837795199,
+ "xgb_trees": 107,
+ "models": {
+  "popularity": {
+   "pooled": 0.6236524587421561,
+   "per_user": 0.625978704303129,
+   "users": 1103
+  },
+  "user mean": {
+   "pooled": 0.6575229943389876,
+   "per_user": 0.5,
+   "users": 1103
+  },
+  "content similarity": {
+   "pooled": 0.5771629766488089,
+   "per_user": 0.4989441933872874,
+   "users": 1103
+  },
+  "XGBoost": {
+   "pooled": 0.705241434369717,
+   "per_user": 0.6348830880001228,
+   "users": 1103
+  }
+ },
+ "xgb_minus_pop_per_user": [
+  0.008904383696993886,
+  0.00011420344524167432,
+  0.017985276060703718
+ ],
+ "xgb_importance": {
+  "u_mean": 0.2831000089645386,
+  "u_n_dis": 0.24320000410079956,
+  "pop_mean": 0.12300000339746475,
+  "pop_like": 0.07530000060796738,
+  "u_std": 0.053300000727176666,
+  "pop_n": 0.04349999874830246,
+  "sim_wavg_rating": 0.040800001472234726,
+  "u_min": 0.035100001841783524,
+  "sim_disliked": 0.02800000086426735,
+  "sim_max": 0.025800000876188278,
+  "sim_liked": 0.025200000032782555,
+  "rating_most_sim": 0.02370000071823597
+ },
+ "llm_export": {
+  "train12k": 12000,
+  "trainall": 20380,
+  "val": 3000,
+  "test": 8475
+ },
+ "llm_test_subset": {
+  "users": 600,
+  "xgb_per_user": 0.6547641454457136,
+  "pop_per_user": 0.6281853607535479
+ },
+ "minutes": 0.8456890900929769
+}

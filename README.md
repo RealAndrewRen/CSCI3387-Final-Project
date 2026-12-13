@@ -25,7 +25,11 @@ the notebook trained. It needs Python 3.10 or later with numpy, pandas, scipy, s
 
 **The experiments.** The scripts in `code/src/exp_*.py` produced the report's experiment tables. They were run from the
 project folder with the same packages plus PyTorch and transformers, and each one's docstring says what it tests and
-which result file it writes; the result files are in `notes/experiment_results/`.
+which result file it writes; the result files are in `notes/experiment_results/`. The larger-language-model runs
+(Qwen3 1.7B; `exp_bigllm.py`, with the prompts built by `exp_bigllm_export.py`, `ext_build.py` and `ext_choice.py`, and
+the report tables by `score_bigllm.py`) ran on a laptop GPU with 8 GB and also need peft (and bitsandbytes for the
+4-bit models); their results are in `notes/experiment_results/bigllm/`, and the datasets they use are at the end of
+`data_links.txt`.
 
 **The report.** `report_source/report.tex` is the report as one LaTeX file; it compiles with pdflatex (run it three
 times) with `figures/` next to it.
@@ -59,7 +63,8 @@ project_folder/
 | Data loading, the shared split and features; M2 XGBoost | first notebook sections; `code/team_notebooks/` | the team (Milestone 2 code; M2 by Armand Koochekzadeh), with Colab Gemini for data-cleaning bug fixes |
 | Baselines B1-B4, M1 logistic regression and the comparison of all models | notebook sections *Baseline Models*, *M1 - Logistic Regression* and *Model Evaluation and Comparison* | Rou Jing Chan, with ChatGPT for checking dependencies and style |
 | M3 neural network (the Milestone 3 network) | notebook section *M3 - Neural Network* | Ethan Soroko |
-| The quantity-aware evaluator and the three-recipe pilot | notebook section *Quantity-Aware Evaluator* | Armand Koochekzadeh, with ChatGPT for developing and troubleshooting; Claude was the comparison system in the pilot |
+| The quantity-aware evaluator, the three-recipe pilot and the evaluator on 17,200 recipes with parsed units | notebook section *Quantity-Aware Evaluator* | Armand Koochekzadeh, with ChatGPT for developing and troubleshooting; Claude was the comparison system in the pilot |
+| Free-text search (report Section 3.3.12) | Ethan Soroko's search and labeling notebooks, which are separate from `notebook.ipynb` | Ethan Soroko; Claude generated the two labeling notebooks and drafted the report section; Qwen2.5-7B-Instruct wrote the training queries and the relevance labels as part of the method |
 | M4, the improved M3, the improved XGBoost and content risk, the recommender and its evaluation, the further experiments, choice prediction, the app, the Reddit test, baselines B5 and B6, the evaluator on 1,000 requests, the merged notebook and this package | notebook sections *M4* and *M3, Improved* and every section after *Quantity-Aware Evaluator*; everything in `code/src/`, `code/build_notebook.py`, `code/report_scripts/` | Claude Code (Anthropic, Opus 5.5) at Andrew Ren's direction: he chose what to build and test and checked the results, and Claude Code wrote the code (the improved M3 rewrites Ethan Soroko's network). Each of these files says so at its top. |
 | Baseline B6 | `code/b6_claude_single_prompt/` | Claude Code on its own, from the single prompt in `PROMPT.md`; nobody edited it |
 

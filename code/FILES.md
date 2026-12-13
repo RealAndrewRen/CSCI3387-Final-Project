@@ -26,6 +26,8 @@ Every file below except the team notebooks was written by Claude Code at Andrew 
 | `src/dev_risk_dish_cells.py` | Check the 2026-12-03 notebook changes before the rebuild (development script; writes nothing into the notebook): |
 | `src/dev_shot.py` | SUPERSEDED by dev_bundle.py (the app now lives in recipe_app.py); kept for reference, no longer runs as is. |
 | `src/exp_app_like.py` | Can the XGBoost improvements help the app's recommendations? The app's like model (more_cells.py: pref_lab's like |
+| `src/exp_bigllm.py` | Bigger language model, same task as M4. Fine-tunes an open model (Qwen3 1.7B / 4B / 8B) with LoRA on M4's exact |
+| `src/exp_bigllm_export.py` | Export M4's exact examples as plain question text, so larger open models can be fine-tuned on the same data |
 | `src/exp_blend_b6.py` | Does averaging our best like model (XGBoost, all features + content risk) with B6 (Claude Code's own model, |
 | `src/exp_budget_fix.py` | Dev experiment (improving the evaluator's budget result). 8% of our recommended recipes failed the evaluator's |
 | `src/exp_cf.py` | Collaborative signal: among other users who liked (or disliked) the recipes in my first 10 ratings and also |
@@ -80,6 +82,8 @@ Every file below except the team notebooks was written by Claude Code at Andrew 
 | `src/exp_weights_check.py` | Before the app takes the weights learned on Reddit requests (reddit_eval.py): do they hurt people WITH a history? |
 | `src/exp_xgb.py` | Can XGBoost (our best liked-vs-disliked model) be improved? Same rows, split and validation users as Milestone 2. |
 | `src/export_chat_log.py` | Export the Claude Code chats used for this project (Milestones 2 and 3) as readable Markdown, for the professor's |
+| `src/ext_build.py` | The Food.com liked-vs-disliked task, rebuilt on another rating dataset (Yelp restaurants or Amazon grocery). |
+| `src/ext_choice.py` | Extra fine-tuning examples from choice data (no star ratings): Instacart orders or MyFitnessPal food diaries. |
 | `src/fig_m3_curves.py` | Figure: M3 training and validation loss, and validation ROC AUC, by epoch (from results/exp_m3.json). |
 | `src/foodon_lib.py` | FoodOn (Dooley et al. 2018) as {class id: (label, synonyms, named parents)}, parsed from foodon.owl. |
 | `src/inspect_allrecipes.py` |  |
@@ -109,6 +113,14 @@ Every file below except the team notebooks was written by Claude Code at Andrew 
 | `src/reddit_fetch.py` | Real "what can I make with ..." requests from Reddit, through the Arctic Shift archive API (no Reddit login). |
 | `src/refresh_reddit_cell.py` | Re-run only the notebook's Reddit test cell (after its kitchen-only tie-break was fixed) against the app bundle that |
 | `src/run_allrecipes.py` |  |
+| `src/run_bigllm_queue.sh` | Bigger-LLM runs (exp_bigllm.py), one after another. Each run resumes if restarted. |
+| `src/run_bigllm_queue2.sh` | Bigger-LLM queue, reordered (replaces run_bigllm_queue.sh): Food.com size ladder, the other datasets, Food.com with |
+| `src/run_bigllm_queue3.sh` | Bigger-LLM queue, version 3 (replaces run_bigllm_queue2.sh): every usable dataset. |
+| `src/run_bigllm_queue4.sh` | Bigger-LLM queue, version 4 (replaces run_bigllm_queue3.sh): every usable dataset. |
+| `src/run_bigllm_queue5.sh` | Bigger-LLM queue, version 5 (replaces run_bigllm_queue4.sh): same runs minus the second-seed repeats, which a helper runs elsewhere (share/bigllm_seeds). |
+| `src/run_bigllm_queue6.sh` | Bigger-LLM queue, version 6 (replaces run_bigllm_queue5.sh): the second-seed repeats are back (the helper could not run them). |
+| `src/run_bigllm_queue7.sh` | Bigger-LLM queue, version 7 (replaces run_bigllm_queue6.sh): report due tonight, so only the running |
+| `src/run_bigllm_queue8.sh` | Bigger-LLM queue, version 8 (replaces run_bigllm_queue7.sh), for the report due at midnight on 12/13: |
 | `src/run_final.py` | Final check before submission: run GroupB_Milestone3_merged.ipynb top to bottom the way Colab would (an empty |
 | `src/run_foodcom.py` |  |
 | `src/run_nb_sections.py` | Executes the notebook sections added after the Milestone 3 feedback, each after a setup cell that recreates the |
@@ -119,7 +131,9 @@ Every file below except the team notebooks was written by Claude Code at Andrew 
 | `src/run_queue_final2.sh` | Second rebuild (2026-11-30 evening): the improved XGBoost in its own section and in the recommender, and the word-list |
 | `src/run_queue_more.sh` | Milestone 2 feedback experiments (2026-11-23). Waits until run_queue_rest.sh has finished (its "end rebuild" line in |
 | `src/run_queue_rest.sh` | REMAINING experiments + notebook rebuild (paused 2026-11-23). Restart from project_milestone3 with:  bash src/run_queue_rest.sh |
+| `src/score_bigllm.py` | Report tables for the bigger-language-model and other-dataset experiments (exp_bigllm.py, ext_build.py, |
 | `src/score_main.py` | Main results tables after the Milestone 3 feedback: every method on the full test set and on M4's 600-user subset. |
+| `src/slides_figs.py` | Figures for the video slides (read by make_slides.ps1 through slides_spec.json): one real test user's ratings, the |
 | `src/slides_script.py` | Write the speaking script for the video (video_script.md) from slides_spec.json, with each slide's speaker, words and |
 | `src/slides_spec.json` | content of the video slides and the speaking script (read by make_slides.ps1, slides_script.py) |
 | `src/submission_data_links.txt` | template of data_links.txt |

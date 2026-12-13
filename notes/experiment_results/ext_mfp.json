@@ -1,0 +1,8 @@
+{
+ "dataset": "mfp",
+ "examples": 12000,
+ "people": 3000,
+ "positive_share": 0.5,
+ "auc_of_shown_count": 0.5054605416666667,
+ "minutes": 0.8646738608678182
+}

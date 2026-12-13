@@ -13,60 +13,59 @@
  },
  "slides": [
   {
-   "bg": "dark",
+   "bg": "light",
    "speaker": "Rou Jing",
    "sec": 20,
    "notes": "Hi, we're Group B: Andrew, Armand, Ethan and me, Rou Jing. Our project answers a question everyone asks at the end of the day: what should I cook tonight? In the next nine minutes we'll show what we built, how we tested it, and what we learned.",
+   "num": false,
    "items": [
     {
      "t": "text",
      "x": 0.8,
-     "y": 1.75,
-     "w": 6.4,
-     "h": 1.9,
-     "s": 46,
+     "y": 1.55,
+     "w": 6.3,
+     "h": 1.6,
+     "s": 40,
+     "text": "What should I cook tonight?",
      "f": "head",
-     "b": true,
-     "c": "white",
-     "text": "What should I cook tonight?"
+     "b": true
     },
     {
      "t": "text",
      "x": 0.8,
-     "y": 3.75,
-     "w": 6.3,
+     "y": 3.2,
+     "w": 6.2,
      "h": 0.9,
      "s": 22,
-     "c": "soft",
-     "text": "Constraint-aware recipe recommendation on Food.com"
+     "text": "Constraint-aware recipe recommendation on Food.com",
+     "c": "muted"
     },
     {
      "t": "text",
      "x": 0.8,
-     "y": 5.05,
-     "w": 6.5,
+     "y": 4.55,
+     "w": 6.3,
      "h": 0.8,
-     "s": 15,
-     "c": "white",
+     "s": 16,
      "text": "Group B: Andrew Ren, Armand Koochekzadeh,\nEthan Soroko, Rou Jing Chan"
     },
     {
      "t": "text",
      "x": 0.8,
-     "y": 6.0,
-     "w": 6.4,
+     "y": 5.5,
+     "w": 6.3,
      "h": 0.5,
      "s": 14,
-     "c": "soft",
-     "text": "ML Projects, final project, Fall 2026"
+     "text": "ML Projects, final project, Fall 2026",
+     "c": "muted"
     },
     {
      "t": "img",
      "path": "report/team_report/combined/figures/app_results.png",
-     "x": 7.55,
+     "x": 7.45,
      "y": 1.55,
-     "w": 5.25,
-     "round": true
+     "w": 5.3,
+     "border": true
     }
    ]
   },
@@ -74,34 +73,26 @@
    "bg": "light",
    "speaker": "Rou Jing",
    "sec": 45,
-   "title": "Two questions: does it fit, and will they like it?",
    "notes": "A good answer has to pass two tests. First, it has to fit: no longer than the time you have, no more than your budget at US Bureau of Labor Statistics prices, within your diet, and using what is already in your kitchen, especially food that will spoil soon. We check those with rules, because a vegetarian should never get a beef recipe because a model guessed wrong. Second, you should actually like it. That is the machine-learning part: from a person's first ten ratings, predict whether they will give a recipe four or five stars. The recommender keeps only recipes that pass every rule and ranks the rest.",
+   "title": "Two questions for every recipe",
    "items": [
     {
-     "t": "box",
-     "x": 0.6,
-     "y": 1.65,
-     "w": 5.95,
-     "h": 3.85,
-     "fill": "tint"
-    },
-    {
      "t": "text",
-     "x": 0.95,
-     "y": 1.9,
-     "w": 5.3,
-     "h": 0.6,
+     "x": 0.6,
+     "y": 1.5,
+     "w": 5.9,
+     "h": 0.5,
      "s": 22,
-     "b": true,
-     "text": "Does it fit?  Rules"
+     "text": "Does it fit? (rules)",
+     "b": true
     },
     {
      "t": "bullets",
-     "x": 0.95,
-     "y": 2.6,
-     "w": 5.3,
-     "h": 2.8,
-     "s": 17,
+     "x": 0.6,
+     "y": 2.1,
+     "w": 5.9,
+     "h": 2.9,
+     "s": 18,
      "items": [
       "The time you have",
       "Your budget, at US Bureau of Labor Statistics prices",
@@ -111,60 +102,42 @@
      ]
     },
     {
-     "t": "box",
-     "x": 6.8,
-     "y": 1.65,
-     "w": 5.95,
-     "h": 3.85,
-     "fill": "tint"
-    },
-    {
      "t": "text",
-     "x": 7.15,
-     "y": 1.9,
-     "w": 5.3,
-     "h": 0.6,
+     "x": 7.0,
+     "y": 1.5,
+     "w": 5.7,
+     "h": 0.5,
      "s": 22,
-     "b": true,
-     "text": "Will they like it?  Learning"
+     "text": "Will they like it? (learning)",
+     "b": true
     },
     {
      "t": "text",
-     "x": 7.15,
-     "y": 2.65,
-     "w": 5.3,
-     "h": 1.5,
-     "s": 19,
+     "x": 7.0,
+     "y": 2.1,
+     "w": 5.6,
+     "h": 1.3,
+     "s": 18,
      "text": "From a person's first 10 ratings, predict whether they will rate a recipe 4 or 5 stars"
     },
     {
      "t": "text",
-     "x": 7.15,
-     "y": 4.35,
-     "w": 5.3,
-     "h": 0.9,
-     "s": 15,
-     "c": "muted",
-     "text": "liked = 4–5 stars, disliked = 1–3 stars"
-    },
-    {
-     "t": "box",
-     "x": 0.6,
-     "y": 5.8,
-     "w": 12.15,
-     "h": 1.0,
-     "fill": "dark"
+     "x": 7.0,
+     "y": 3.35,
+     "w": 5.6,
+     "h": 0.5,
+     "s": 16,
+     "text": "liked = 4–5 stars, disliked = 1–3 stars",
+     "c": "muted"
     },
     {
      "t": "text",
-     "x": 0.95,
-     "y": 5.8,
-     "w": 11.5,
-     "h": 1.0,
-     "s": 17,
-     "c": "white",
-     "v": "m",
-     "text": "Recommender: keep only the recipes that pass every rule, then rank them by predicted liking, kitchen use, cost and popularity"
+     "x": 0.6,
+     "y": 5.0,
+     "w": 12.1,
+     "h": 0.9,
+     "s": 18,
+     "text": "The recommender:  all recipes  →  keep the ones that pass every rule  →  rank them by predicted liking, kitchen use, cost and popularity  →  top 10"
     }
    ]
   },
@@ -172,67 +145,29 @@
    "bg": "light",
    "speaker": "Ethan",
    "sec": 45,
-   "title": "Data: Food.com ratings, 2000–2018",
    "notes": "Our data is Food.com: about 232,000 recipes and 1.1 million interactions from 2000 to 2018. We keep users who rated at least eleven recipes, 9,738 of them. Each user's first ten ratings are their history, what a new user could tell us, and every later rating is a target to predict. We split by user, 80 percent for training and 20 percent for testing, so no test person is ever seen in training. One fact shapes everything: 93.7 percent of ratings are four or five stars, so dislikes are rare. We also used Allrecipes and MovieLens to check that our findings hold on other data.",
+   "title": "Data: Food.com, 2000–2018",
    "items": [
     {
-     "t": "stat",
+     "t": "bullets",
      "x": 0.6,
-     "y": 1.7,
-     "w": 2.85,
-     "h": 1.95,
-     "value": "231,637",
-     "label": "recipes"
-    },
-    {
-     "t": "stat",
-     "x": 3.7,
-     "y": 1.7,
-     "w": 2.85,
-     "h": 1.95,
-     "value": "1.13 M",
-     "label": "interactions"
-    },
-    {
-     "t": "stat",
-     "x": 6.8,
-     "y": 1.7,
-     "w": 2.85,
-     "h": 1.95,
-     "value": "9,738",
-     "label": "users with 11 or more ratings"
-    },
-    {
-     "t": "stat",
-     "x": 9.9,
-     "y": 1.7,
-     "w": 2.85,
-     "h": 1.95,
-     "value": "93.7%",
-     "label": "of ratings are 4 or 5 stars",
-     "vc": "accent"
-    },
-    {
-     "t": "flow",
-     "x": 0.6,
-     "y": 4.05,
-     "w": 12.15,
-     "h": 1.65,
+     "y": 1.45,
+     "w": 12.1,
+     "h": 2.9,
+     "s": 18,
      "items": [
-      "First 10 ratings = history: what a new user tells us",
-      "Later ratings = the targets to predict",
-      "Split by user: 7,791 training, 1,947 test users"
+      "231,637 recipes and 1.13 million ratings; we keep the 9,738 users with at least 11 ratings",
+      "93.7% of ratings are 4 or 5 stars, so dislikes are rare",
+      "Split by user: 7,791 training and 1,947 test users, so no test person is seen in training",
+      "Also used: Allrecipes and MovieLens to check results, BLS food prices, ingredient quantities, real requests from Reddit"
      ]
     },
     {
-     "t": "text",
+     "t": "img",
+     "path": "report/slides/figures/slide_user.png",
      "x": 0.6,
-     "y": 6.05,
-     "w": 12.15,
-     "h": 0.6,
-     "s": 15,
-     "c": "muted",
-     "text": "Also used: Allrecipes and MovieLens to check results, BLS food prices, ingredient quantities, and real requests from Reddit"
+     "y": 4.45,
+     "w": 12.1
     }
    ]
   },
@@ -240,89 +175,66 @@
    "bg": "light",
    "speaker": "Armand",
    "sec": 40,
-   "title": "Measuring the right thing",
    "notes": "Because almost everything is liked, accuracy is useless: always saying liked is right 93 percent of the time. We use ROC AUC instead, in two forms. Pooled AUC compares pairs across all users. Per-user AUC asks the question a recommender faces: among one person's recipes, are the liked ones ranked above the others? That is our main criterion. To see what a model really learned, we compare it with six baselines, from always saying liked, to popularity and the user's average rating, up to large language models and an AI assistant given the whole task.",
+   "title": "Evaluation: ROC AUC, per user",
    "items": [
     {
-     "t": "box",
+     "t": "bullets",
      "x": 0.6,
-     "y": 1.65,
-     "w": 5.95,
-     "h": 5.0,
-     "fill": "tint"
-    },
-    {
-     "t": "text",
-     "x": 0.95,
-     "y": 1.9,
-     "w": 5.3,
-     "h": 0.6,
-     "s": 22,
-     "b": true,
-     "text": "ROC AUC, two ways"
-    },
-    {
-     "t": "text",
-     "x": 0.95,
-     "y": 2.65,
-     "w": 5.3,
-     "h": 1.0,
-     "s": 17,
-     "text": "Pooled: liked versus disliked pairs from all users together"
-    },
-    {
-     "t": "text",
-     "x": 0.95,
-     "y": 3.6,
-     "w": 5.3,
-     "h": 1.6,
-     "s": 17,
-     "b": true,
-     "text": "Per-user: within one person's recipes, averaged over the 835 test users with a like and a dislike. Our main criterion."
-    },
-    {
-     "t": "text",
-     "x": 0.95,
-     "y": 5.35,
-     "w": 5.3,
-     "h": 1.1,
-     "s": 15,
-     "c": "muted",
-     "text": "Accuracy is useless here: always answering \"liked\" is right 93% of the time"
-    },
-    {
-     "t": "rows",
-     "x": 6.95,
-     "y": 1.7,
-     "w": 5.8,
-     "h": 4.95,
-     "s": 17,
+     "y": 1.5,
+     "w": 6.0,
+     "h": 4.9,
+     "s": 18,
      "items": [
-      {
-       "k": "B1",
-       "text": "Always \"liked\""
-      },
-      {
-       "k": "B2",
-       "text": "Recipe popularity"
-      },
-      {
-       "k": "B3",
-       "text": "The user's mean rating"
-      },
-      {
-       "k": "B4",
-       "text": "Similarity to the user's liked recipes"
-      },
-      {
-       "k": "B5",
-       "text": "Gemini and Claude reading M4's prompt"
-      },
-      {
-       "k": "B6",
-       "text": "Claude Code given the whole task"
-      }
-     ]
+      "Accuracy is useless here: always answering \"liked\" is right 93% of the time",
+      "ROC AUC: the chance that a liked recipe gets a higher score than a disliked one",
+      "Pooled: liked versus disliked pairs from all users together",
+      "Per-user: within one person's recipes, averaged over the 835 test users with a like and a dislike. This is our main criterion."
+     ],
+     "sa": 14
+    },
+    {
+     "t": "table",
+     "x": 7.0,
+     "y": 1.55,
+     "w": 5.75,
+     "s": 17,
+     "rh": 0.62,
+     "cw": [
+      0.16,
+      0.84
+     ],
+     "rows": [
+      [
+       "",
+       "Baselines"
+      ],
+      [
+       "B1",
+       "Always \"liked\""
+      ],
+      [
+       "B2",
+       "Recipe popularity"
+      ],
+      [
+       "B3",
+       "The user's mean rating"
+      ],
+      [
+       "B4",
+       "Similarity to the user's liked recipes"
+      ],
+      [
+       "B5",
+       "Gemini and Claude reading M4's prompt"
+      ],
+      [
+       "B6",
+       "Claude Code given the whole task"
+      ]
+     ],
+     "al": "ll"
     }
    ]
   },
@@ -330,101 +242,39 @@
    "bg": "light",
    "speaker": "Rou Jing",
    "sec": 55,
-   "title": "Results: more information beats a more flexible model",
-   "notes": "Here are the main results on 1,947 test users. The user's average rating, B3, scores exactly 0.5 within a user, because it gives all of a person's recipes the same score. Popularity alone reaches 0.625, our logistic regression M1 0.633, and XGBoost, M2, 0.637. The improved neural network matches XGBoost, and our best model, XGBoost with better features and a content-risk prior, reaches 0.668, clearly above M2. Claude Code's own model, B6, is level with it, and the last bar, the average of the two, is higher again at 0.679. Andrew will come back to that.",
+   "notes": "Here are the main results on 1,947 test users. The user's average rating, B3, scores exactly 0.5 within a user, because it gives all of a person's recipes the same score. Popularity alone reaches 0.625, our logistic regression M1 0.633, and XGBoost, M2, 0.637. The improved neural network matches XGBoost, and our best model, XGBoost with better features and a content-risk prior, reaches 0.668, clearly above M2. Claude Code's own model, B6, is level with it, and the last row, the average of the two, is higher again at 0.679. Andrew will come back to that.",
+   "title": "Results on 1,947 test users",
    "items": [
     {
-     "t": "bars",
-     "x": 0.6,
+     "t": "img",
+     "path": "report/slides/figures/slide_results.png",
+     "x": 0.5,
+     "y": 1.3,
+     "w": 8.3
+    },
+    {
+     "t": "bullets",
+     "x": 9.2,
      "y": 1.6,
-     "w": 8.6,
-     "h": 4.75,
-     "min": 0.45,
-     "max": 0.7,
-     "refs": [
-      {
-       "v": 0.5,
-       "label": "chance"
-      }
-     ],
+     "w": 3.55,
+     "h": 4.6,
+     "s": 17,
      "items": [
-      {
-       "l": "B3: user's mean rating",
-       "v": 0.5,
-       "k": "base"
-      },
-      {
-       "l": "M3: neural network, Milestone 3",
-       "v": 0.562,
-       "k": "ours"
-      },
-      {
-       "l": "B2: recipe popularity",
-       "v": 0.625,
-       "k": "base"
-      },
-      {
-       "l": "M1: logistic regression",
-       "v": 0.633,
-       "k": "ours"
-      },
-      {
-       "l": "M2: XGBoost",
-       "v": 0.637,
-       "k": "ours"
-      },
-      {
-       "l": "M3, improved",
-       "v": 0.644,
-       "k": "ours"
-      },
-      {
-       "l": "XGBoost, improved + content risk",
-       "v": 0.668,
-       "k": "best"
-      },
-      {
-       "l": "B6: Claude Code, one prompt",
-       "v": 0.673,
-       "k": "ai"
-      },
-      {
-       "l": "Average of our best and B6",
-       "v": 0.679,
-       "k": "ours"
-      }
-     ]
-    },
-    {
-     "t": "stat",
-     "x": 9.6,
-     "y": 1.7,
-     "w": 3.15,
-     "h": 2.15,
-     "value": "+0.030",
-     "label": "our best model over M2, per user (95% interval +0.017 to +0.044)",
-     "vc": "accent",
-     "vs": 34
-    },
-    {
-     "t": "stat",
-     "x": 9.6,
-     "y": 4.1,
-     "w": 3.15,
-     "h": 2.15,
-     "value": "0.500",
-     "label": "B3 per user: one score for all of a person's recipes",
-     "vs": 34
+      "Our best model beats M2 by 0.030 per-user AUC (95% interval 0.017 to 0.044)",
+      "B3 scores exactly 0.500: it gives all of a person's recipes one score",
+      "More information helped more than a more flexible model"
+     ],
+     "sa": 14
     },
     {
      "t": "text",
      "x": 0.6,
      "y": 6.5,
-     "w": 12.15,
-     "h": 0.5,
-     "s": 13,
-     "c": "muted",
-     "text": "Per-user ROC AUC on the full test set (1,947 users). Light bars: baselines; dark: our models; orange: our best; mid-gray: AI assistant. B6 leaves out features from the user's other test rows."
+     "w": 12.1,
+     "h": 0.4,
+     "s": 12,
+     "text": "Per-user ROC AUC on the full test set. B6 leaves out features from the user's other test rows.",
+     "c": "muted"
     }
    ]
   },
@@ -432,75 +282,40 @@
    "bg": "light",
    "speaker": "Armand",
    "sec": 45,
-   "title": "M2: gradient-boosted trees, then better features",
    "notes": "M2 is XGBoost, gradient-boosted trees on features of the user, the recipe and how well they match. Most of its gain comes from three features: the user's mean rating, the recipe's popularity and the number of low ratings in the history. So we added more of what works. Eighteen new features from the first ten ratings raised per-user AUC by 0.019. Then we added a content-risk prior: a model that reads a recipe's steps and ingredients and estimates how likely it is to disappoint, which helps most for recipes with few ratings. Together they add 0.030.",
+   "title": "M2: XGBoost, then better features",
    "items": [
     {
+     "t": "img",
+     "path": "report/slides/figures/slide_gain.png",
+     "x": 0.5,
+     "y": 1.5,
+     "w": 6.2
+    },
+    {
      "t": "text",
      "x": 0.6,
-     "y": 1.65,
+     "y": 4.6,
      "w": 6.0,
-     "h": 0.9,
+     "h": 0.8,
+     "s": 16,
+     "text": "All three describe the user or the recipe, not how well they match.",
+     "c": "muted"
+    },
+    {
+     "t": "bullets",
+     "x": 7.3,
+     "y": 1.6,
+     "w": 5.45,
+     "h": 4.8,
      "s": 18,
-     "text": "Where XGBoost's gain comes from"
-    },
-    {
-     "t": "bars",
-     "x": 0.6,
-     "y": 2.45,
-     "w": 6.1,
-     "h": 2.6,
-     "min": 0,
-     "max": 0.4,
-     "fmt": "pct",
      "items": [
-      {
-       "l": "user's mean rating",
-       "v": 0.33,
-       "k": "ours"
-      },
-      {
-       "l": "recipe popularity",
-       "v": 0.2,
-       "k": "ours"
-      },
-      {
-       "l": "low ratings in history",
-       "v": 0.14,
-       "k": "ours"
-      }
-     ]
-    },
-    {
-     "t": "text",
-     "x": 0.6,
-     "y": 5.3,
-     "w": 6.0,
-     "h": 1.0,
-     "s": 15,
-     "c": "muted",
-     "text": "Share of XGBoost's total gain. All three describe the user or the recipe, not the match."
-    },
-    {
-     "t": "stat",
-     "x": 7.15,
-     "y": 1.7,
-     "w": 5.6,
-     "h": 2.25,
-     "value": "+0.019",
-     "label": "per-user AUC from 18 new features of the first 10 ratings",
-     "vs": 36
-    },
-    {
-     "t": "stat",
-     "x": 7.15,
-     "y": 4.2,
-     "w": 5.6,
-     "h": 2.25,
-     "value": "+0.030",
-     "label": "adding a content-risk prior: how likely a recipe is to disappoint, read from its steps and ingredients",
-     "vc": "accent",
-     "vs": 36
+      "Gradient-boosted trees on features of the user, the recipe and the match",
+      "18 new features from the first 10 ratings: +0.019 per-user AUC",
+      "A content-risk prior, how likely a recipe is to disappoint, read from its steps and ingredients",
+      "Together: +0.030 over M2"
+     ],
+     "sa": 14
     }
    ]
   },
@@ -508,48 +323,47 @@
    "bg": "light",
    "speaker": "Ethan",
    "sec": 45,
-   "title": "M3: the neural network stopped overfitting",
    "notes": "M3 is our neural network: it turns the user's history and the recipe into vectors and combines them in a small network. At Milestone 3 it overfit: validation loss started rising after the second epoch, on the left. We tested twelve versions. More regularization alone did nothing, because the real problem was missing information: the network never saw recipe popularity or the user's rating habits. With those two inputs, dropout 0.3 and strong weight decay, the losses fall together for longer, on the right, and per-user AUC rises from 0.562 to 0.644, the level of XGBoost.",
+   "title": "M3: neural network",
    "items": [
     {
      "t": "img",
      "path": "report/team_report/combined/figures/fig_m3_curves.png",
      "x": 0.6,
-     "y": 1.65,
+     "y": 1.5,
      "w": 7.9
     },
     {
-     "t": "rows",
-     "x": 8.85,
-     "y": 1.7,
-     "w": 3.9,
-     "h": 3.0,
-     "s": 16,
+     "t": "text",
+     "x": 8.9,
+     "y": 1.55,
+     "w": 3.85,
+     "h": 0.5,
+     "s": 18,
+     "text": "What changed",
+     "b": true
+    },
+    {
+     "t": "numbered",
+     "x": 8.9,
+     "y": 2.1,
+     "w": 3.85,
+     "h": 3.1,
+     "s": 17,
      "items": [
-      {
-       "k": "1",
-       "text": "Milestone 3: validation loss rose after epoch 2"
-      },
-      {
-       "k": "2",
-       "text": "More regularization alone: no gain (12 versions tested)"
-      },
-      {
-       "k": "3",
-       "text": "Add popularity and rating habits, dropout 0.3, weight decay 0.05"
-      }
+      "Milestone 3: validation loss rose after epoch 2",
+      "More regularization alone: no gain (12 versions tested)",
+      "Added popularity and rating habits, dropout 0.3, weight decay 0.05"
      ]
     },
     {
-     "t": "stat",
-     "x": 8.85,
-     "y": 4.95,
-     "w": 3.9,
-     "h": 1.75,
-     "value": "0.562 → 0.644",
-     "label": "per-user AUC, now at M2's level",
-     "vc": "accent",
-     "vs": 30
+     "t": "text",
+     "x": 8.9,
+     "y": 5.3,
+     "w": 3.85,
+     "h": 0.9,
+     "s": 18,
+     "text": "Per-user AUC 0.562 → 0.644, the level of M2"
     }
    ]
   },
@@ -557,63 +371,79 @@
    "bg": "light",
    "speaker": "Andrew",
    "sec": 60,
-   "title": "M4: fine-tuning a small language model",
    "notes": "M4 asks a language model directly. We fine-tuned nanochat, a 561-million-parameter chat model, on prompts like this: the user's ten recipes with their stars, a new recipe, and the question, will they give it four or five stars? Out of the box it is a coin flip. Fine-tuned on 12,000 examples it reaches only 0.516 per user, because the text lacks the strongest signals. With the user's mean rating and the recipe's popularity written into the prompt, it reaches 0.623, as good as XGBoost. We also trained it to explain before answering, using Gemini's explanations. That failed in an instructive way: it learned to praise every recipe.",
+   "title": "M4: fine-tuning a small language model",
    "items": [
     {
-     "t": "box",
+     "t": "text",
      "x": 0.6,
-     "y": 1.65,
-     "w": 6.75,
-     "h": 4.95,
-     "fill": "tint"
-    },
-    {
-     "t": "text",
-     "x": 0.85,
-     "y": 1.8,
-     "w": 6.3,
-     "h": 4.7,
+     "y": 1.45,
+     "w": 6.6,
+     "h": 0.4,
      "s": 15,
-     "f": "mono",
-     "text": "A Food.com user gave these star ratings\n(1 to 5) to recipes they cooked:\n- buttermilk raisin scones: 4 stars\n- to die for crock pot roast: 3 stars\n- red river oat bran muffins: 5 stars\n  ... (10 recipes in all)\n\nNew recipe: new york crumb cake\nIngredients: flour, sugar, egg, milk,\nbutter, cinnamon, ...\n\nWill this user rate the new recipe\n4 or 5 stars? Answer Yes or No."
+     "text": "Example prompt (shortened)",
+     "c": "muted"
     },
     {
      "t": "text",
-     "x": 7.7,
-     "y": 1.65,
-     "w": 5.05,
+     "x": 0.6,
+     "y": 1.85,
+     "w": 6.6,
+     "h": 4.25,
+     "s": 14,
+     "text": "A Food.com user gave these star ratings\n(1 to 5) to recipes they cooked:\n- buttermilk raisin scones: 4 stars\n- to die for crock pot roast: 3 stars\n- red river oat bran muffins: 5 stars\n  ... (10 recipes in all)\n\nNew recipe: new york crumb cake\nIngredients: flour, sugar, egg, milk,\nbutter, cinnamon, ...\n\nWill this user rate the new recipe\n4 or 5 stars? Answer Yes or No.",
+     "f": "mono",
+     "frame": true
+    },
+    {
+     "t": "text",
+     "x": 7.65,
+     "y": 1.45,
+     "w": 5.1,
      "h": 0.8,
      "s": 15,
-     "c": "muted",
-     "text": "nanochat-d20: 561 million parameters; top 14% trained on 12,000 examples"
+     "text": "nanochat-d20: 561 million parameters; the top 14% trained on 12,000 examples",
+     "c": "muted"
     },
     {
-     "t": "rows",
-     "x": 7.7,
-     "y": 2.55,
-     "w": 5.05,
-     "h": 4.05,
+     "t": "table",
+     "x": 7.65,
+     "y": 2.4,
+     "w": 5.1,
      "s": 16,
-     "kw": 1.05,
-     "items": [
-      {
-       "k": "0.48",
-       "text": "zero-shot (validation): a coin flip"
-      },
-      {
-       "k": "0.516",
-       "text": "fine-tuned, per user"
-      },
-      {
-       "k": "0.623",
-       "text": "with the user's mean rating and the recipe's popularity in the prompt (M2: 0.625)",
-       "hi": true
-      },
-      {
-       "k": "0.519",
-       "text": "trained to explain first: praises nearly every recipe"
-      }
+     "rh": 0.62,
+     "cw": [
+      0.72,
+      0.28
+     ],
+     "rows": [
+      [
+       "Version",
+       "Per-user AUC"
+      ],
+      [
+       "Zero-shot (validation)",
+       "0.48"
+      ],
+      [
+       "Fine-tuned",
+       "0.516"
+      ],
+      [
+       "+ user's mean rating and recipe popularity in the prompt",
+       "0.623"
+      ],
+      [
+       "Trained to explain first: praised nearly every recipe",
+       "0.519"
+      ],
+      [
+       "M2: XGBoost, same users",
+       "0.625"
+      ]
+     ],
+     "bold": [
+      4
      ]
     }
    ]
@@ -622,100 +452,39 @@
    "bg": "light",
    "speaker": "Andrew",
    "sec": 50,
-   "title": "Large language models on the same task",
    "notes": "The professor asked how this compares with large language models used directly. We sent exactly M4's prompts for 600 test users to Gemini and to Claude. Reading the text alone, Gemini is at chance and Claude does better, but both stay below XGBoost, and with the numbers added, our fine-tuned nanochat is level with Claude. Then we gave Claude Code the whole task in one prompt: the data files, the target and the metric. In about 45 minutes it built a gradient-boosted model with about a hundred features, and it matched our best model. The two models make different mistakes: averaging their predictions beats our model alone on the full test set, 0.679 per user against 0.668. So an AI assistant can match us on prediction, and helps when combined with our model. Armand will show where it cannot.",
+   "title": "Large language models on the same task",
    "items": [
     {
-     "t": "bars",
-     "x": 0.6,
+     "t": "img",
+     "path": "report/slides/figures/slide_llm.png",
+     "x": 0.5,
+     "y": 1.3,
+     "w": 8.3
+    },
+    {
+     "t": "bullets",
+     "x": 9.2,
      "y": 1.6,
-     "w": 8.6,
-     "h": 4.75,
-     "min": 0.45,
-     "max": 0.7,
-     "refs": [
-      {
-       "v": 0.5,
-       "label": "chance"
-      }
-     ],
+     "w": 3.55,
+     "h": 4.6,
+     "s": 17,
      "items": [
-      {
-       "l": "Gemini, M4's prompt",
-       "v": 0.496,
-       "k": "ai"
-      },
-      {
-       "l": "M4: nanochat",
-       "v": 0.516,
-       "k": "ours"
-      },
-      {
-       "l": "Claude, M4's prompt",
-       "v": 0.557,
-       "k": "ai"
-      },
-      {
-       "l": "Gemini + numbers",
-       "v": 0.584,
-       "k": "ai"
-      },
-      {
-       "l": "Claude + numbers",
-       "v": 0.614,
-       "k": "ai"
-      },
-      {
-       "l": "M4 + numbers",
-       "v": 0.623,
-       "k": "ours"
-      },
-      {
-       "l": "M2: XGBoost",
-       "v": 0.625,
-       "k": "ours"
-      },
-      {
-       "l": "our best model",
-       "v": 0.66,
-       "k": "best"
-      },
-      {
-       "l": "B6: Claude Code, one prompt",
-       "v": 0.674,
-       "k": "ai"
-      }
-     ]
-    },
-    {
-     "t": "stat",
-     "x": 9.6,
-     "y": 1.7,
-     "w": 3.15,
-     "h": 2.3,
-     "value": "45 min",
-     "label": "for Claude Code to build a model of about 100 features from one prompt",
-     "vs": 36
-    },
-    {
-     "t": "stat",
-     "x": 9.6,
-     "y": 4.25,
-     "w": 3.15,
-     "h": 2.1,
-     "value": "0",
-     "label": "language models reading the prompt that beat M2",
-     "vs": 36
+      "Gemini and Claude got exactly M4's prompts for 600 test users",
+      "None of them beat M2 from the prompt",
+      "Claude Code, given the whole task in one prompt, built a boosted model with about 100 features in about 45 minutes"
+     ],
+     "sa": 14
     },
     {
      "t": "text",
      "x": 0.6,
      "y": 6.5,
-     "w": 12.15,
-     "h": 0.5,
-     "s": 13,
-     "c": "muted",
-     "text": "Per-user ROC AUC on M4's 600 test users. Dark bars: our models; orange: our best; mid-gray: other language models and AI assistants. B6 leaves out features from the user's other test rows."
+     "w": 12.1,
+     "h": 0.4,
+     "s": 12,
+     "text": "Per-user ROC AUC on M4's 600 test users. B6 leaves out features from the user's other test rows.",
+     "c": "muted"
     }
    ]
   },
@@ -723,72 +492,68 @@
    "bg": "light",
    "speaker": "Armand",
    "sec": 60,
-   "title": "Task X: checking every recommendation with rules",
    "notes": "Task X is our evaluator. It uses no language model, so it can judge anyone's recommendations, including Claude's. It prices ingredient quantities with Bureau of Labor Statistics data, checks diets with word lists we audited on 200 recipes, and measures time and kitchen use. On the same 100 simulated requests, 99.6 percent of our recipes meet every limit, against 75.7 percent of Claude's; almost all of Claude's misses are over budget. For taste, we hide a recipe the person really cooked among 99 others: our system puts it in the top ten for 54 percent of requests, popularity 48, Claude 27.",
+   "title": "Task X: checking every recommendation with rules",
    "items": [
     {
-     "t": "rows",
+     "t": "bullets",
      "x": 0.6,
-     "y": 1.7,
-     "w": 5.4,
+     "y": 1.5,
+     "w": 5.5,
      "h": 4.6,
-     "s": 16,
+     "s": 18,
      "items": [
-      {
-       "k": "1",
-       "text": "Quantities to grams, priced with BLS data"
-      },
-      {
-       "k": "2",
-       "text": "Diet word lists, audited on 200 recipes"
-      },
-      {
-       "k": "3",
-       "text": "Time limit and share of the kitchen used"
-      },
-      {
-       "k": "4",
-       "text": "No language model inside, so it can score anyone"
-      }
-     ]
+      "Ingredient quantities converted to grams and priced with BLS data",
+      "Diet word lists, audited on 200 recipes",
+      "Time limit and share of the kitchen used",
+      "No language model inside, so it can score anyone's recommendations"
+     ],
+     "sa": 14
     },
     {
-     "t": "compare",
-     "x": 6.4,
-     "y": 1.7,
-     "w": 6.35,
-     "h": 4.45,
-     "cols": [
-      "Our system",
-      "Claude"
+     "t": "table",
+     "x": 6.6,
+     "y": 1.6,
+     "w": 6.15,
+     "s": 17,
+     "rh": 0.7,
+     "cw": [
+      0.56,
+      0.22,
+      0.22
      ],
      "rows": [
-      {
-       "l": "Recipes meeting every limit",
-       "a": "99.6%",
-       "b": "75.7%"
-      },
-      {
-       "l": "Lists meeting every limit",
-       "a": "96",
-       "b": "27"
-      },
-      {
-       "l": "Hidden recipe in top 10 (popularity: 0.48)",
-       "a": "0.54",
-       "b": "0.27"
-      }
+      [
+       "100 requests",
+       "Our system",
+       "Claude"
+      ],
+      [
+       "Recipes meeting every limit",
+       "99.6%",
+       "75.7%"
+      ],
+      [
+       "Lists meeting every limit",
+       "96",
+       "27"
+      ],
+      [
+       "Hidden recipe in top 10 (popularity: 0.48)",
+       "0.54",
+       "0.27"
+      ]
      ]
     },
     {
      "t": "text",
      "x": 0.6,
-     "y": 6.4,
-     "w": 12.15,
+     "y": 5.3,
+     "w": 12.1,
      "h": 0.6,
      "s": 13,
-     "c": "muted",
-     "text": "100 simulated requests from held-out users. Claude's misses are almost all over budget at our BLS prices. On 1,000 requests our system meets every limit 99.6% of the time."
+     "text": "Simulated requests from held-out users. Claude's misses are almost all over budget at our BLS prices. On 1,000 requests our system meets every limit 99.6% of the time.",
+     "c": "muted"
     }
    ]
   },
@@ -796,36 +561,31 @@
    "bg": "light",
    "speaker": "Andrew",
    "sec": 55,
-   "title": "Real requests, and the app",
    "notes": "Simulated requests are not real people, so we also tested on 2,364 real what-can-I-make-with posts from Reddit: the ingredients are the kitchen, and the dishes commenters suggested are the answers. The original app had a dish several commenters agreed on in its top ten for 58 percent of the test posts; with a dish model and weights tuned on validation posts, 83 percent. All of this is in an app: name what you like, your kitchen and your limits, and it returns ranked recipes, explains each score, and learns from your ratings.",
+   "title": "Real requests, and the app",
    "items": [
     {
      "t": "img",
      "path": "report/team_report/combined/figures/app_results.png",
      "x": 0.6,
-     "y": 1.65,
+     "y": 1.5,
      "w": 7.4,
-     "round": true
+     "border": true
     },
     {
-     "t": "stat",
+     "t": "bullets",
      "x": 8.4,
-     "y": 1.7,
+     "y": 1.6,
      "w": 4.35,
-     "h": 2.4,
-     "value": "58% → 83%",
-     "label": "Reddit test posts where a dish several commenters agreed on is in our top 10",
-     "vc": "accent",
-     "vs": 34
-    },
-    {
-     "t": "text",
-     "x": 8.4,
-     "y": 4.35,
-     "w": 4.35,
-     "h": 2.3,
-     "s": 16,
-     "text": "2,364 real \"what can I make with ...\" posts: the ingredients are the kitchen, the suggested dishes are the answers. The app learns your weights from thumbs up and down."
+     "h": 4.9,
+     "s": 17,
+     "items": [
+      "2,364 real \"what can I make with ...\" posts from Reddit",
+      "The ingredients are the kitchen; the dishes commenters suggested are the answers",
+      "A dish several commenters agreed on is in our top 10 for 58% of test posts, 83% after tuning",
+      "The app explains each score and learns your weights from thumbs up and down"
+     ],
+     "sa": 14
     }
    ]
   },
@@ -833,106 +593,107 @@
    "bg": "light",
    "speaker": "Ethan",
    "sec": 45,
-   "title": "What limits accuracy, and what we learned",
    "notes": "Why can't any model go much higher? Dislikes are rare, and they depend on what happens in the kitchen. A model that knows everything before the meal, every earlier rating, the date and the authors, reaches only 0.55 per user. A simple model that reads the review written after cooking reaches 0.965. The disappointment is decided at the stove, not in the data we have beforehand. So our lessons: pick the metric that matches the use, add information before adding flexibility, keep hard limits as rules, and test with real requests. The next step is a study with real households.",
+   "title": "What limits accuracy, and what we learned",
    "items": [
     {
-     "t": "stat",
+     "t": "text",
      "x": 0.6,
-     "y": 1.7,
-     "w": 5.3,
-     "h": 2.3,
-     "value": "0.55",
-     "label": "per-user AUC of a model that knows everything before the meal",
-     "vs": 40
+     "y": 1.5,
+     "w": 5.8,
+     "h": 0.5,
+     "s": 20,
+     "text": "Why no model goes much higher",
+     "b": true
     },
     {
-     "t": "stat",
+     "t": "bullets",
      "x": 0.6,
-     "y": 4.25,
-     "w": 5.3,
-     "h": 2.3,
-     "value": "0.965",
-     "label": "AUC of a model that reads the review written after cooking",
-     "vc": "accent",
-     "vs": 40
-    },
-    {
-     "t": "rows",
-     "x": 6.4,
-     "y": 1.7,
-     "w": 6.35,
-     "h": 4.85,
-     "s": 17,
+     "y": 2.1,
+     "w": 5.8,
+     "h": 4.2,
+     "s": 18,
      "items": [
-      {
-       "k": "1",
-       "text": "Choose the metric that matches the use: per-user AUC"
-      },
-      {
-       "k": "2",
-       "text": "Add information before adding flexibility"
-      },
-      {
-       "k": "3",
-       "text": "Keep hard limits as rules; learn only taste"
-      },
-      {
-       "k": "4",
-       "text": "Test with real requests; next, a study with real households"
-      }
-     ]
+      "A model that knows everything before the meal: 0.55 per-user AUC",
+      "A model that reads the review written after cooking: 0.965",
+      "Disappointment is decided at the stove, not in the data we have beforehand"
+     ],
+     "sa": 14
+    },
+    {
+     "t": "text",
+     "x": 7.0,
+     "y": 1.5,
+     "w": 5.75,
+     "h": 0.5,
+     "s": 20,
+     "text": "What we learned",
+     "b": true
+    },
+    {
+     "t": "numbered",
+     "x": 7.0,
+     "y": 2.1,
+     "w": 5.75,
+     "h": 4.2,
+     "s": 18,
+     "items": [
+      "Choose the metric that matches the use: per-user AUC",
+      "Add information before adding flexibility",
+      "Keep hard limits as rules; learn only taste",
+      "Test with real requests; next, a study with real households"
+     ],
+     "sa": 14
     }
    ]
   },
   {
-   "bg": "dark",
+   "bg": "light",
    "speaker": "Rou Jing",
    "sec": 15,
    "notes": "Everything you saw runs in our Colab notebook with one Run all, and the report has every detail. Thank you for watching, and for your feedback throughout the semester.",
+   "num": false,
    "items": [
     {
      "t": "text",
      "x": 0.8,
-     "y": 1.9,
+     "y": 2.0,
      "w": 11.7,
-     "h": 1.3,
-     "s": 54,
+     "h": 1.0,
+     "s": 40,
+     "text": "Thanks for watching",
      "f": "head",
-     "b": true,
-     "c": "white",
-     "text": "Thank you"
+     "b": true
     },
     {
      "t": "text",
      "x": 0.8,
-     "y": 3.5,
+     "y": 3.3,
      "w": 11.7,
      "h": 0.6,
      "s": 20,
-     "c": "soft",
-     "text": "Run it yourself: one Run all in Colab"
+     "text": "Run it yourself: one Run all in Colab",
+     "c": "muted"
     },
     {
      "t": "text",
      "x": 0.8,
-     "y": 4.1,
+     "y": 3.9,
      "w": 11.7,
-     "h": 0.6,
+     "h": 0.5,
      "s": 13,
-     "c": "white",
-     "f": "mono",
-     "text": "{COLAB_URL}"
+     "text": "{COLAB_URL}",
+     "f": "mono"
     },
     {
      "t": "text",
      "x": 0.8,
-     "y": 5.2,
+     "y": 4.9,
      "w": 11.7,
      "h": 0.9,
      "s": 16,
-     "c": "soft",
-     "text": "The report, code, data links and the AI chats are in the submission folder."
+     "text": "The report, code, data links and the AI chats are in the submission folder.",
+     "c": "muted"
     }
    ]
   }

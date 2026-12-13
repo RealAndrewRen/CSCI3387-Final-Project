@@ -1,0 +1,8 @@
+{
+ "dataset": "instacart",
+ "examples": 12000,
+ "people": 3000,
+ "positive_share": 0.5,
+ "auc_of_shown_count": 0.4866938611111111,
+ "minutes": 0.21088130076726277
+}

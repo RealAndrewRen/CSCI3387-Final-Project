@@ -9,7 +9,7 @@ $spec = Get-Content -Raw -Encoding UTF8 $SpecPath | ConvertFrom-Json
 $C = @{}
 foreach ($p in $spec.colors.PSObject.Properties) { $C[$p.Name] = $p.Value }
 $IN = 72.0
-$FACE = @{ head = 'Cambria'; body = 'Calibri'; mono = 'Courier New' }
+$FACE = @{ head = 'Calibri'; body = 'Calibri'; mono = 'Courier New' }
 
 function RGBof([string]$name) {
   $hex = $name
@@ -142,6 +142,43 @@ function Add-Compare($slide, $it) {
   }
 }
 
+function Add-Table($slide, $it) {
+  # plain table with three rules (above and below the header, below the last row); row 1 is the header
+  $rows = @($it.rows)
+  $nr = $rows.Count
+  $nc = @($rows[0]).Count
+  $size = [double](Opt $it 's' 16)
+  $rh = [double](Opt $it 'rh' 0.5)
+  $sh = $slide.Shapes.AddTable($nr, $nc, $it.x * $IN, $it.y * $IN, $it.w * $IN, $nr * $rh * $IN)
+  $tb = $sh.Table
+  $tb.ApplyStyle('{2D5ABB26-0587-4C30-8999-92F81FD0307C}', $false)   # No Style, No Grid
+  $cw = @($it.cw)
+  for ($ci = 1; $ci -le $nc; $ci++) { $tb.Columns.Item($ci).Width = [double]$cw[$ci - 1] * $it.w * $IN }
+  $align = [string](Opt $it 'al' ('l' + ('r' * ($nc - 1))))
+  $boldRows = @(Opt $it 'bold' @())
+  for ($r = 1; $r -le $nr; $r++) {
+    $tb.Rows.Item($r).Height = $rh * $IN
+    for ($ci = 1; $ci -le $nc; $ci++) {
+      $tf = $tb.Cell($r, $ci).Shape.TextFrame
+      $tf.MarginLeft = 5; $tf.MarginRight = 5; $tf.MarginTop = 3; $tf.MarginBottom = 3
+      $tf.VerticalAnchor = 3
+      $tr = $tf.TextRange
+      $tr.Text = [string]@($rows[$r - 1])[$ci - 1]
+      $tr.Font.Name = $FACE['body']
+      $tr.Font.Size = $size
+      $tr.Font.Color.RGB = RGBof $(if ($r -eq 1) { 'muted' } else { 'ink' })
+      $tr.Font.Bold = $(if ($r -eq 1 -or $boldRows -contains $r) { -1 } else { 0 })
+      $tr.ParagraphFormat.Alignment = @{ l = 1; c = 2; r = 3 }[[string]$align[$ci - 1]]
+    }
+  }
+  for ($ci = 1; $ci -le $nc; $ci++) {
+    foreach ($rule in @(@(1, 1, 1.25), @(1, 3, 0.75), @($nr, 3, 1.25))) {
+      $b = $tb.Cell($rule[0], $ci).Borders.Item($rule[1])
+      $b.Visible = -1; $b.Transparency = 0; $b.ForeColor.RGB = RGBof 'ink'; $b.Weight = $rule[2]
+    }
+  }
+}
+
 function Add-Image($slide, $it, [bool]$dark) {
   $path = Join-Path $Root ($it.path -replace '/', '\')
   $pic = $slide.Shapes.AddPicture($path, 0, -1, $it.x * $IN, $it.y * $IN)
@@ -151,7 +188,7 @@ function Add-Image($slide, $it, [bool]$dark) {
     $pic.AutoShapeType = 5
     $pic.Adjustments.Item(1) = 0.035
   }
-  if (-not $dark) {
+  if ((Opt $it 'border' $false)) {
     $pic.Line.Visible = -1; $pic.Line.ForeColor.RGB = RGBof 'soft'; $pic.Line.Weight = 0.75
   }
 }
@@ -169,22 +206,37 @@ for ($k = 0; $k -lt $total; $k++) {
   $slide.Background.Fill.Solid()
   $slide.Background.Fill.ForeColor.RGB = RGBof $(if ($dark) { 'dark' } else { 'white' })
   if ($sd.PSObject.Properties.Name -contains 'title') {
-    Add-Text $slide 0.6 0.42 12.15 0.85 $sd.title 32 'ink' 'head' $true 'l' 'm' | Out-Null
+    Add-Text $slide 0.6 0.38 12.15 0.8 $sd.title 30 'ink' 'head' $true 'l' 'm' | Out-Null
   }
   foreach ($it in $sd.items) {
     switch ($it.t) {
       'text' {
-        Add-Text $slide $it.x $it.y $it.w $it.h ($it.text.Replace('{COLAB_URL}', $ColabUrl)) $it.s (Opt $it 'c' 'ink') (Opt $it 'f' 'body') (Opt $it 'b' $false) (Opt $it 'a' 'l') (Opt $it 'v' 't') | Out-Null
+        $s = Add-Text $slide $it.x $it.y $it.w $it.h ($it.text.Replace('{COLAB_URL}', $ColabUrl)) $it.s (Opt $it 'c' 'ink') (Opt $it 'f' 'body') (Opt $it 'b' $false) (Opt $it 'a' 'l') (Opt $it 'v' 't')
+        if ((Opt $it 'frame' $false)) {
+          $s.Line.Visible = -1; $s.Line.ForeColor.RGB = RGBof 'soft'; $s.Line.Weight = 0.75
+          $s.TextFrame.MarginLeft = 12; $s.TextFrame.MarginRight = 12; $s.TextFrame.MarginTop = 10; $s.TextFrame.MarginBottom = 10
+        }
       }
       'bullets' {
         $s = Add-Text $slide $it.x $it.y $it.w $it.h ($it.items -join "`r") $it.s (Opt $it 'c' 'ink')
         $tr = $s.TextFrame.TextRange
         $tr.ParagraphFormat.Bullet.Visible = -1
         $tr.ParagraphFormat.Bullet.Character = 8226
-        $tr.ParagraphFormat.SpaceAfter = 8
+        $tr.ParagraphFormat.SpaceAfter = [double](Opt $it 'sa' 10)
         $s.TextFrame.Ruler.Levels.Item(1).FirstMargin = 0
         $s.TextFrame.Ruler.Levels.Item(1).LeftMargin = 18
       }
+      'numbered' {
+        $s = Add-Text $slide $it.x $it.y $it.w $it.h ($it.items -join "`r") $it.s (Opt $it 'c' 'ink')
+        $pf = $s.TextFrame.TextRange.ParagraphFormat
+        $pf.Bullet.Visible = -1
+        $pf.Bullet.Type = 2     # numbered
+        $pf.Bullet.Style = 3    # 1. 2. 3.
+        $pf.SpaceAfter = [double](Opt $it 'sa' 10)
+        $s.TextFrame.Ruler.Levels.Item(1).FirstMargin = 0
+        $s.TextFrame.Ruler.Levels.Item(1).LeftMargin = 22
+      }
+      'table' { Add-Table $slide $it }
       'box' { Add-Box $slide $it.x $it.y $it.w $it.h $it.fill | Out-Null }
       'stat' { Add-Stat $slide $it }
       'rows' { Add-Rows $slide $it }
@@ -194,8 +246,8 @@ for ($k = 0; $k -lt $total; $k++) {
       'img' { Add-Image $slide $it $dark }
     }
   }
-  if (-not $dark) {
-    Add-Text $slide 11.75 7.0 1.0 0.3 ('{0} / {1}' -f ($k + 1), $total) 11 'muted' 'body' $false 'r' | Out-Null
+  if ((Opt $sd 'num' $true)) {
+    Add-Text $slide 11.75 7.0 1.0 0.3 ('{0}' -f ($k + 1)) 11 'muted' 'body' $false 'r' | Out-Null
   }
   $note = '[{0}, about {1} s] {2}' -f $sd.speaker, $sd.sec, $sd.notes
   $slide.NotesPage.Shapes.Placeholders.Item(2).TextFrame.TextRange.Text = $note

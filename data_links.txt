@@ -45,3 +45,22 @@ Reddit "what can I make with ..." posts and their comments, through the public A
 fetched by code/src/reddit_fetch.py; the parsed requests (ingredients, limits and suggested dishes, with no post text
 or user names) are in data/reddit_requests_min.b64 and inside the notebook. Example query:
 https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Cooking&title=what%20can%20I%20make&limit=100
+
+The larger-language-model experiments of the report (code/src/exp_bigllm.py, ext_build.py, ext_choice.py; not run by
+the notebook) also use these. Qwen3 1.7B is downloaded by the Hugging Face transformers library on first use.
+
+Qwen3 1.7B (Hugging Face Qwen/Qwen3-1.7B):
+https://huggingface.co/Qwen/Qwen3-1.7B
+
+Amazon Reviews 2023, Grocery and Gourmet Food: ratings and product metadata (Hugging Face McAuley-Lab):
+https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/main/benchmark/0core/rating_only/Grocery_and_Gourmet_Food.csv
+https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/main/raw/meta_categories/meta_Grocery_and_Gourmet_Food.jsonl
+
+Yelp Open Dataset (Kaggle yelp-dataset; may ask you to sign in; Yelp's terms apply, so prompts built from it are not shared):
+https://www.kaggle.com/api/v1/datasets/download/yelp-dataset/yelp-dataset
+
+Instacart orders, 2017 (Kaggle psparks):
+https://www.kaggle.com/api/v1/datasets/download/psparks/instacart-market-basket-analysis
+
+MyFitnessPal food diaries (Weber and Achananuparp 2016; Kaggle zvikinozadze):
+https://www.kaggle.com/api/v1/datasets/download/zvikinozadze/myfitnesspal-dataset
