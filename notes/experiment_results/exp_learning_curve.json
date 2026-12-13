@@ -1,0 +1,256 @@
+{
+ "like": [
+  {
+   "share of fitting users": 0.02,
+   "seed": 0,
+   "users": 125,
+   "rows": 2425,
+   "ROC AUC": 0.6689986704578241,
+   "per-user ROC AUC": 0.5487616208814095
+  },
+  {
+   "share of fitting users": 0.02,
+   "seed": 1,
+   "users": 125,
+   "rows": 2654,
+   "ROC AUC": 0.6986045369661037,
+   "per-user ROC AUC": 0.5800912638964135
+  },
+  {
+   "share of fitting users": 0.02,
+   "seed": 2,
+   "users": 125,
+   "rows": 2106,
+   "ROC AUC": 0.6722844433264493,
+   "per-user ROC AUC": 0.5849133558551358
+  },
+  {
+   "share of fitting users": 0.05,
+   "seed": 0,
+   "users": 312,
+   "rows": 6313,
+   "ROC AUC": 0.7125657135516987,
+   "per-user ROC AUC": 0.6002331119828113
+  },
+  {
+   "share of fitting users": 0.05,
+   "seed": 1,
+   "users": 312,
+   "rows": 6346,
+   "ROC AUC": 0.7196961058227809,
+   "per-user ROC AUC": 0.6036158394087505
+  },
+  {
+   "share of fitting users": 0.05,
+   "seed": 2,
+   "users": 312,
+   "rows": 6694,
+   "ROC AUC": 0.7056073624106174,
+   "per-user ROC AUC": 0.5744156695477324
+  },
+  {
+   "share of fitting users": 0.1,
+   "seed": 0,
+   "users": 623,
+   "rows": 12153,
+   "ROC AUC": 0.7299122318807258,
+   "per-user ROC AUC": 0.6114923375258409
+  },
+  {
+   "share of fitting users": 0.1,
+   "seed": 1,
+   "users": 623,
+   "rows": 12446,
+   "ROC AUC": 0.7295099647676988,
+   "per-user ROC AUC": 0.6071032326695933
+  },
+  {
+   "share of fitting users": 0.1,
+   "seed": 2,
+   "users": 623,
+   "rows": 11984,
+   "ROC AUC": 0.7278493246652993,
+   "per-user ROC AUC": 0.6162286242986615
+  },
+  {
+   "share of fitting users": 0.25,
+   "seed": 0,
+   "users": 1558,
+   "rows": 31326,
+   "ROC AUC": 0.7380501589795395,
+   "per-user ROC AUC": 0.6280139403913966
+  },
+  {
+   "share of fitting users": 0.25,
+   "seed": 1,
+   "users": 1558,
+   "rows": 31159,
+   "ROC AUC": 0.7412160855752554,
+   "per-user ROC AUC": 0.62777901475086
+  },
+  {
+   "share of fitting users": 0.25,
+   "seed": 2,
+   "users": 1558,
+   "rows": 31424,
+   "ROC AUC": 0.7385871572220963,
+   "per-user ROC AUC": 0.6231351327006802
+  },
+  {
+   "share of fitting users": 0.5,
+   "seed": 0,
+   "users": 3116,
+   "rows": 61945,
+   "ROC AUC": 0.7419450469635254,
+   "per-user ROC AUC": 0.621905077344606
+  },
+  {
+   "share of fitting users": 0.5,
+   "seed": 1,
+   "users": 3116,
+   "rows": 62517,
+   "ROC AUC": 0.7429888153436193,
+   "per-user ROC AUC": 0.6262408006236921
+  },
+  {
+   "share of fitting users": 0.5,
+   "seed": 2,
+   "users": 3116,
+   "rows": 62197,
+   "ROC AUC": 0.7428017142410377,
+   "per-user ROC AUC": 0.6323234225291047
+  },
+  {
+   "share of fitting users": 1.0,
+   "seed": 0,
+   "users": 6232,
+   "rows": 125847,
+   "ROC AUC": 0.7450514135308806,
+   "per-user ROC AUC": 0.6375575948821548
+  }
+ ],
+ "choice": [
+  {
+   "share of training users": 0.02,
+   "seed": 0,
+   "users": 125,
+   "rows": 23415,
+   "HR@10 available": 0.486875,
+   "HR@10 available-popular": 0.30525,
+   "HR@10 all-recipes": 0.618875,
+   "average HR@10": 0.4703333333333333
+  },
+  {
+   "share of training users": 0.02,
+   "seed": 1,
+   "users": 125,
+   "rows": 22446,
+   "HR@10 available": 0.509125,
+   "HR@10 available-popular": 0.29775,
+   "HR@10 all-recipes": 0.629375,
+   "average HR@10": 0.47875
+  },
+  {
+   "share of training users": 0.05,
+   "seed": 0,
+   "users": 312,
+   "rows": 53166,
+   "HR@10 available": 0.5225,
+   "HR@10 available-popular": 0.311375,
+   "HR@10 all-recipes": 0.642,
+   "average HR@10": 0.4919583333333333
+  },
+  {
+   "share of training users": 0.05,
+   "seed": 1,
+   "users": 312,
+   "rows": 54229,
+   "HR@10 available": 0.514125,
+   "HR@10 available-popular": 0.31925,
+   "HR@10 all-recipes": 0.623625,
+   "average HR@10": 0.48566666666666664
+  },
+  {
+   "share of training users": 0.1,
+   "seed": 0,
+   "users": 623,
+   "rows": 113696,
+   "HR@10 available": 0.518,
+   "HR@10 available-popular": 0.322625,
+   "HR@10 all-recipes": 0.628125,
+   "average HR@10": 0.4895833333333333
+  },
+  {
+   "share of training users": 0.1,
+   "seed": 1,
+   "users": 623,
+   "rows": 112535,
+   "HR@10 available": 0.519125,
+   "HR@10 available-popular": 0.331,
+   "HR@10 all-recipes": 0.630625,
+   "average HR@10": 0.4935833333333333
+  },
+  {
+   "share of training users": 0.25,
+   "seed": 0,
+   "users": 1558,
+   "rows": 286777,
+   "HR@10 available": 0.531,
+   "HR@10 available-popular": 0.348625,
+   "HR@10 all-recipes": 0.642375,
+   "average HR@10": 0.5073333333333334
+  },
+  {
+   "share of training users": 0.25,
+   "seed": 1,
+   "users": 1558,
+   "rows": 287588,
+   "HR@10 available": 0.52725,
+   "HR@10 available-popular": 0.34675,
+   "HR@10 all-recipes": 0.64225,
+   "average HR@10": 0.5054166666666666
+  },
+  {
+   "share of training users": 0.5,
+   "seed": 0,
+   "users": 3116,
+   "rows": 571532,
+   "HR@10 available": 0.53325,
+   "HR@10 available-popular": 0.354375,
+   "HR@10 all-recipes": 0.6525,
+   "average HR@10": 0.513375
+  },
+  {
+   "share of training users": 0.5,
+   "seed": 1,
+   "users": 3116,
+   "rows": 566993,
+   "HR@10 available": 0.53675,
+   "HR@10 available-popular": 0.359,
+   "HR@10 all-recipes": 0.656875,
+   "average HR@10": 0.5175416666666667
+  },
+  {
+   "share of training users": 1.0,
+   "seed": 0,
+   "users": 6233,
+   "rows": 1142964,
+   "HR@10 available": 0.5355,
+   "HR@10 available-popular": 0.366,
+   "HR@10 all-recipes": 0.653125,
+   "average HR@10": 0.5182083333333333
+  }
+ ],
+ "stars": {
+  "RMSE, XGBoost regressor": 0.6580306524533694,
+  "RMSE, user mean rating": 0.6963293620408272,
+  "RMSE, overall mean": 0.7002838291105044,
+  "ROC AUC liked, from predicted stars": 0.7417577552935752,
+  "per-user ROC AUC liked, from predicted stars": 0.6404908843878485,
+  "ROC AUC liked, classifier": 0.7450514135308806,
+  "per-user ROC AUC liked, classifier": 0.6375575948821548,
+  "share of test ratings that are 5 stars": 0.7444720592380025,
+  "share of test ratings that are 4 stars": 0.1871172717722719
+ },
+ "minutes": 7.237106319268545
+}

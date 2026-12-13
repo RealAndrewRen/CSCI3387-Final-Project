@@ -1,0 +1,46 @@
+{
+ "lists": [
+  {
+   "system": "Claude, free-form",
+   "feasible": 0.757,
+   "diet violations": 0.04,
+   "within budget": 0.76,
+   "within time": 1.0,
+   "pantry share used": 0.7625892718392718,
+   "expiring items used": 0.8055,
+   "own cost estimate minus ours ($)": -1.0479820000000002,
+   "requests": 100
+  },
+  {
+   "system": "our recommender",
+   "feasible": 0.996,
+   "diet violations": 0.0,
+   "within budget": 0.996,
+   "within time": 1.0,
+   "pantry share used": 0.5703188616938617,
+   "expiring items used": 0.6699722222222222,
+   "own cost estimate minus ours ($)": NaN,
+   "requests": 100
+  }
+ ],
+ "ranking": [
+  {
+   "system": "Claude",
+   "HR@10 among the candidates": 0.27,
+   "requests": 100
+  },
+  {
+   "system": "our preference term",
+   "HR@10 among the candidates": 0.54,
+   "requests": 100
+  },
+  {
+   "system": "popularity",
+   "HR@10 among the candidates": 0.48,
+   "requests": 100
+  }
+ ],
+ "random_hr10": 0.1,
+ "n_requests": 100,
+ "dev": false
+}

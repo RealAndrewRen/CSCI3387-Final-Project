@@ -1,0 +1,178 @@
+{
+ "name": "a1",
+ "all_examples": true,
+ "epochs": 2,
+ "desc": false,
+ "numbers": false,
+ "lora": false,
+ "stage1": 0,
+ "stage1_loss": null,
+ "stack": {
+  "XGBoost (M2)": {
+   "ROC AUC": 0.7458975120451452,
+   "per-user ROC AUC": 0.6373110877920659
+  },
+  "M4 variant": {
+   "ROC AUC": 0.7106796786065879,
+   "per-user ROC AUC": 0.5457619174200535,
+   "minus XGBoost, 95% interval": [
+    -0.04358529973342233,
+    -0.027110395736557834
+   ]
+  },
+  "blend (weight from validation)": {
+   "ROC AUC": 0.7458975120451452,
+   "per-user ROC AUC": 0.6373110877920659,
+   "minus XGBoost, 95% interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "stacked: logistic regression": {
+   "ROC AUC": 0.7468044273023088,
+   "per-user ROC AUC": 0.63764495724124,
+   "minus XGBoost, 95% interval": [
+    -6.351836369379856e-05,
+    0.00186704453851596
+   ]
+  },
+  "stacked: small XGBoost (+ 4 user/recipe features)": {
+   "ROC AUC": 0.7308957294676794,
+   "per-user ROC AUC": 0.6246853834172191,
+   "minus XGBoost, 95% interval": [
+    -0.019312369159198796,
+    -0.010693746892304878
+   ]
+  }
+ },
+ "n_train": 32344,
+ "prompt_tokens": 197.298,
+ "table": [
+  {
+   "model": "popularity only",
+   "ROC AUC": 0.622,
+   "per-user ROC AUC": 0.623,
+   "threshold": 0.87,
+   "balanced acc": 0.527,
+   "macro F1": 0.528,
+   "disliked precision": 0.124,
+   "disliked recall": 0.114,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "user mean rating only",
+   "ROC AUC": 0.718,
+   "per-user ROC AUC": 0.5,
+   "threshold": 0.81,
+   "balanced acc": 0.576,
+   "macro F1": 0.56,
+   "disliked precision": 0.164,
+   "disliked recall": 0.247,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "XGBoost (M2)",
+   "ROC AUC": 0.749,
+   "per-user ROC AUC": 0.625,
+   "threshold": 0.82,
+   "balanced acc": 0.588,
+   "macro F1": 0.59,
+   "disliked precision": 0.243,
+   "disliked recall": 0.23,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "nanochat fine-tuned (M4)",
+   "ROC AUC": 0.716,
+   "per-user ROC AUC": 0.556,
+   "threshold": 0.39,
+   "balanced acc": 0.588,
+   "macro F1": 0.566,
+   "disliked precision": 0.171,
+   "disliked recall": 0.276,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "blend: M4 + XGBoost",
+   "ROC AUC": 0.749,
+   "per-user ROC AUC": 0.625,
+   "threshold": 0.82,
+   "balanced acc": 0.588,
+   "macro F1": 0.59,
+   "disliked precision": 0.243,
+   "disliked recall": 0.23,
+   "users in per-user AUC": 259
+  }
+ ],
+ "curve": [
+  [
+   4000,
+   0.7070136663913726,
+   0.6214396011237001
+  ],
+  [
+   8000,
+   0.6880332777500152,
+   0.6936987218842441
+  ],
+  [
+   12000,
+   0.6552307995557785,
+   0.700210228646909
+  ],
+  [
+   16000,
+   0.6504265837669373,
+   0.7021264720656358
+  ],
+  [
+   20000,
+   0.6386013568639756,
+   0.7038938810440736
+  ],
+  [
+   24000,
+   0.6442349631786346,
+   0.7051589737865341
+  ],
+  [
+   28000,
+   0.6359839904308319,
+   0.7135123067477815
+  ],
+  [
+   32000,
+   0.6450213619470596,
+   0.7082286841175048
+  ],
+  [
+   32336,
+   0.6581170048032489,
+   0.7097542371304721
+  ]
+ ],
+ "ci": {
+  "xgb": [
+   0.717633201854523,
+   0.773901296808385
+  ],
+  "m4": [
+   0.6854323606730397,
+   0.7494353777692735
+  ],
+  "blend": [
+   0.717633201854523,
+   0.773901296808385
+  ],
+  "m4_minus_xgb": [
+   -0.04624018252458581,
+   -0.01776390947585331
+  ],
+  "blend_minus_xgb": [
+   0.0,
+   0.0
+  ]
+ },
+ "w_blend": 0.0,
+ "minutes": 36.65911898612976
+}

@@ -1,0 +1,429 @@
+{
+ "rows": {
+  "V0": {
+   "name": "Milestone 2 XGBoost",
+   "n_features": 32,
+   "trees": 98,
+   "seeds": 1,
+   "val_auc": 0.7295494460285317,
+   "val_user_auc": 0.6562433180144318,
+   "test_auc": 0.7458975120451452,
+   "test_user_auc": 0.6373110877920659,
+   "test_ap_disliked": 0.1860170385008703,
+   "threshold": 0.8499999999999999,
+   "test_macro_f1": 0.5893513467218972,
+   "test_bal_acc": 0.6092082512992316,
+   "params": {
+    "learning_rate": 0.1,
+    "max_depth": 5,
+    "reg_lambda": 10.0,
+    "random_state": 67
+   },
+   "top_gain": {
+    "u_mean_rating": 0.2619,
+    "u_n_disliked": 0.2142,
+    "pop_like_rate": 0.07,
+    "u_frac_5": 0.0468,
+    "m_sim_tag_dis": 0.0356,
+    "m_same_author_liked": 0.0288,
+    "pop_log_count": 0.0255,
+    "r_log_minutes": 0.0168,
+    "m_sim_ing_dis": 0.0165,
+    "r_sat_fat": 0.016,
+    "r_fat": 0.0154,
+    "r_protein": 0.0151
+   }
+  },
+  "V1c": {
+   "name": "M2 features, popularity without targets",
+   "n_features": 32,
+   "trees": 39,
+   "seeds": 1,
+   "val_auc": 0.7253121628538428,
+   "val_user_auc": 0.6468125856347937,
+   "test_auc": 0.7459513859552673,
+   "test_user_auc": 0.6333622689331981,
+   "test_ap_disliked": 0.18813155719221625,
+   "threshold": 0.8499999999999999,
+   "test_macro_f1": 0.5904201789064394,
+   "test_bal_acc": 0.6054475742473645,
+   "params": {
+    "learning_rate": 0.1,
+    "max_depth": 5,
+    "reg_lambda": 10.0,
+    "random_state": 67
+   },
+   "top_gain": {
+    "u_mean_rating": 0.2754,
+    "u_n_disliked": 0.2288,
+    "pop_like_rate_clean": 0.073,
+    "u_frac_5": 0.0591,
+    "m_sim_tag_dis": 0.0469,
+    "pop_log_count_clean": 0.024,
+    "m_same_author_liked": 0.0237,
+    "r_sat_fat": 0.0177,
+    "r_fat": 0.0167,
+    "m_sim_ing_dis": 0.0151,
+    "r_log_minutes": 0.0144,
+    "r_protein": 0.0141
+   },
+   "vs_V0": {
+    "pooled": 5.387391012212639e-05,
+    "pooled_ci": [
+     -0.003093873849415091,
+     0.0026028093209236546
+    ],
+    "per_user": -0.003948818858867635,
+    "per_user_ci": [
+     -0.016876351393586994,
+     0.006556349062197809
+    ]
+   }
+  },
+  "V1": {
+   "name": "M2 features, tuned",
+   "n_features": 32,
+   "trees": 212,
+   "seeds": 1,
+   "val_auc": 0.7302304895462721,
+   "val_user_auc": 0.653788256037978,
+   "test_auc": 0.74822360309741,
+   "test_user_auc": 0.6419604572054274,
+   "test_ap_disliked": 0.191469726493532,
+   "threshold": 0.8599999999999999,
+   "test_macro_f1": 0.5894924107554914,
+   "test_bal_acc": 0.6216822401410487,
+   "params": {
+    "random_state": 67,
+    "learning_rate": 0.03,
+    "max_depth": 5,
+    "min_child_weight": 20.0,
+    "subsample": 0.85,
+    "colsample_bytree": 0.5,
+    "reg_lambda": 100.0,
+    "reg_alpha": 5.0
+   },
+   "top_gain": {
+    "u_mean_rating": 0.2441,
+    "u_n_disliked": 0.213,
+    "u_frac_5": 0.0986,
+    "pop_like_rate": 0.0883,
+    "m_sim_tag_dis": 0.0619,
+    "m_sim_ing_dis": 0.0533,
+    "pop_log_count": 0.0309,
+    "m_same_author_liked": 0.0231,
+    "r_log_minutes": 0.0129,
+    "r_fat": 0.0124,
+    "r_protein": 0.0122,
+    "r_n_ingredients": 0.0094
+   },
+   "vs_V0": {
+    "pooled": 0.002326091052264778,
+    "pooled_ci": [
+     0.0006173703204611914,
+     0.004111185466180611
+    ],
+    "per_user": 0.004649369413361653,
+    "per_user_ci": [
+     -0.0031084879244769326,
+     0.013560506543174682
+    ]
+   }
+  },
+  "V2": {
+   "name": "+ new features (first 10 ratings), tuned",
+   "n_features": 50,
+   "trees": 135,
+   "seeds": 1,
+   "val_auc": 0.7449464027632471,
+   "val_user_auc": 0.6604735576288159,
+   "test_auc": 0.7581256844330049,
+   "test_user_auc": 0.6566637423299296,
+   "test_ap_disliked": 0.1978087374861091,
+   "threshold": 0.8399999999999999,
+   "test_macro_f1": 0.5985955452908704,
+   "test_bal_acc": 0.6176983211426872,
+   "params": {
+    "random_state": 67,
+    "learning_rate": 0.1,
+    "max_depth": 4,
+    "min_child_weight": 20.0,
+    "subsample": 0.7,
+    "colsample_bytree": 0.5,
+    "reg_lambda": 30.0,
+    "reg_alpha": 0.0
+   },
+   "top_gain": {
+    "u_mean_rating": 0.1417,
+    "u_frac_5": 0.0872,
+    "m_sim_tag_dis": 0.0858,
+    "u_n_disliked": 0.0835,
+    "u_std": 0.0615,
+    "r_mean_stars": 0.0534,
+    "u_last3": 0.0386,
+    "pop_like_rate_clean": 0.0355,
+    "u_frac_low": 0.0322,
+    "m_sim_ing_dis": 0.0206,
+    "t_year": 0.0201,
+    "r_std_stars": 0.0176
+   },
+   "vs_V0": {
+    "pooled": 0.01222817238785967,
+    "pooled_ci": [
+     0.006478356881378988,
+     0.018066224174541175
+    ],
+    "per_user": 0.019352654537863976,
+    "per_user_ci": [
+     0.005240181040867254,
+     0.03185941555902697
+    ]
+   }
+  },
+  "V3": {
+   "name": "+ every earlier rating, tuned",
+   "n_features": 54,
+   "trees": 327,
+   "seeds": 1,
+   "val_auc": 0.7839758137314283,
+   "val_user_auc": 0.5618422107744393,
+   "test_auc": 0.7885068356515081,
+   "test_user_auc": 0.5503620533405693,
+   "test_ap_disliked": 0.23421941364742901,
+   "threshold": 0.8299999999999998,
+   "test_macro_f1": 0.6170847219186295,
+   "test_bal_acc": 0.6409403294425657,
+   "params": {
+    "random_state": 67,
+    "learning_rate": 0.03,
+    "max_depth": 7,
+    "min_child_weight": 50.0,
+    "subsample": 0.85,
+    "colsample_bytree": 1.0,
+    "reg_lambda": 100.0,
+    "reg_alpha": 0.0
+   },
+   "top_gain": {
+    "roll_frac_dis": 0.2951,
+    "roll_mean": 0.1113,
+    "r_mean_stars": 0.0554,
+    "roll_last5": 0.0506,
+    "r_std_stars": 0.0203,
+    "pop_like_rate_clean": 0.0178,
+    "m_same_author_liked": 0.0175,
+    "pop_log_count_clean": 0.0162,
+    "t_year": 0.0157,
+    "t_position": 0.0146,
+    "r_log_minutes": 0.0126,
+    "r_age_days": 0.0117
+   },
+   "vs_V0": {
+    "pooled": 0.04260932360636294,
+    "pooled_ci": [
+     0.03436428942423334,
+     0.05146343617177227
+    ],
+    "per_user": -0.08694903445149647,
+    "per_user_ci": [
+     -0.10025061325372323,
+     -0.07305864832728276
+    ]
+   }
+  },
+  "V2x5": {
+   "name": "+ new features (first 10 ratings), tuned, 5 seeds",
+   "n_features": 50,
+   "trees": 135,
+   "seeds": 5,
+   "val_auc": 0.7449464027632471,
+   "val_user_auc": 0.6604735576288159,
+   "test_auc": 0.7584847339571376,
+   "test_user_auc": 0.6597060731081112,
+   "test_ap_disliked": 0.19978166768550135,
+   "threshold": 0.8399999999999999,
+   "test_macro_f1": 0.6003187320735912,
+   "test_bal_acc": 0.6187741923986694,
+   "params": {
+    "random_state": 67,
+    "learning_rate": 0.1,
+    "max_depth": 4,
+    "min_child_weight": 20.0,
+    "subsample": 0.7,
+    "colsample_bytree": 0.5,
+    "reg_lambda": 30.0,
+    "reg_alpha": 0.0
+   },
+   "top_gain": {
+    "u_mean_rating": 0.1999,
+    "u_n_disliked": 0.1656,
+    "r_mean_stars": 0.0588,
+    "m_sim_tag_dis": 0.0477,
+    "u_last3": 0.0439,
+    "r_std_stars": 0.0291,
+    "u_frac_5": 0.0272,
+    "u_std": 0.0242,
+    "u_frac_low": 0.0228,
+    "t_year": 0.0191,
+    "pop_log_count_clean": 0.0178,
+    "pop_like_rate_clean": 0.0178
+   },
+   "vs_V0": {
+    "pooled": 0.012587221911992352,
+    "pooled_ci": [
+     0.006965538005076988,
+     0.018404007395645922
+    ],
+    "per_user": 0.022394985316045467,
+    "per_user_ci": [
+     0.00983927237357988,
+     0.035484515051919296
+    ]
+   }
+  },
+  "V3x5": {
+   "name": "+ every earlier rating, tuned, 5 seeds",
+   "n_features": 54,
+   "trees": 327,
+   "seeds": 5,
+   "val_auc": 0.7839758137314283,
+   "val_user_auc": 0.5618422107744393,
+   "test_auc": 0.7888159410736855,
+   "test_user_auc": 0.5515222287493947,
+   "test_ap_disliked": 0.23545433681734618,
+   "threshold": 0.8299999999999998,
+   "test_macro_f1": 0.6170681408923875,
+   "test_bal_acc": 0.640808070538357,
+   "params": {
+    "random_state": 67,
+    "learning_rate": 0.03,
+    "max_depth": 7,
+    "min_child_weight": 50.0,
+    "subsample": 0.85,
+    "colsample_bytree": 1.0,
+    "reg_lambda": 100.0,
+    "reg_alpha": 0.0
+   },
+   "top_gain": {
+    "roll_frac_dis": 0.2894,
+    "roll_mean": 0.1194,
+    "r_mean_stars": 0.0565,
+    "roll_last5": 0.0524,
+    "r_std_stars": 0.0213,
+    "m_same_author_liked": 0.0168,
+    "pop_like_rate_clean": 0.0167,
+    "pop_log_count_clean": 0.016,
+    "t_year": 0.0153,
+    "t_position": 0.0153,
+    "r_log_minutes": 0.0123,
+    "r_age_days": 0.0122
+   },
+   "vs_V0": {
+    "pooled": 0.04291842902854026,
+    "pooled_ci": [
+     0.03462379761355737,
+     0.051687120587114006
+    ],
+    "per_user": -0.085788859042671,
+    "per_user_ci": [
+     -0.0995286421258904,
+     -0.07230392551538538
+    ]
+   }
+  }
+ },
+ "single": {
+  "u_std": {
+   "pooled": 0.6817720931182647,
+   "per_user": 0.5
+  },
+  "u_last3": {
+   "pooled": 0.6420996117438063,
+   "per_user": 0.5
+  },
+  "u_frac_low": {
+   "pooled": 0.6069145200150956,
+   "per_user": 0.5
+  },
+  "u_hist_span": {
+   "pooled": 0.5310395910278949,
+   "per_user": 0.5
+  },
+  "t_since_hist": {
+   "pooled": 0.5098543536303234,
+   "per_user": 0.5233577986888163
+  },
+  "t_position": {
+   "pooled": 0.5045126768110486,
+   "per_user": 0.5230528084145283
+  },
+  "t_year": {
+   "pooled": 0.5439078466374325,
+   "per_user": 0.5233577986888163
+  },
+  "r_mean_stars": {
+   "pooled": 0.6237242613552004,
+   "per_user": 0.6310501267652273
+  },
+  "r_std_stars": {
+   "pooled": 0.5713503441781151,
+   "per_user": 0.5792651340242825
+  },
+  "a_like_rate": {
+   "pooled": 0.564523040620569,
+   "per_user": 0.5650396659285966
+  },
+  "a_log_ratings": {
+   "pooled": 0.5406929875632746,
+   "per_user": 0.5359295845926734
+  },
+  "a_log_recipes": {
+   "pooled": 0.5287769635664863,
+   "per_user": 0.5313455064993052
+  },
+  "r_age_days": {
+   "pooled": 0.5250003412188312,
+   "per_user": 0.5270450600964123
+  },
+  "r_n_tags": {
+   "pooled": 0.508194289355479,
+   "per_user": 0.5165127694440296
+  },
+  "cf_like_rate": {
+   "pooled": 0.5684832664282542,
+   "per_user": 0.5727194653033337
+  },
+  "cf_log_n": {
+   "pooled": 0.5589926844223082,
+   "per_user": 0.5528462788072728
+  },
+  "cfd_like_rate": {
+   "pooled": 0.5017153525089382,
+   "per_user": 0.501991367209135
+  },
+  "cfd_log_n": {
+   "pooled": 0.5054115920186157,
+   "per_user": 0.5005476900840803
+  },
+  "roll_n": {
+   "pooled": 0.5045126768110486,
+   "per_user": 0.5230528084145283
+  },
+  "roll_mean": {
+   "pooled": 0.7340541970116501,
+   "per_user": 0.7025968770091991
+  },
+  "roll_frac_dis": {
+   "pooled": 0.7321541087815493,
+   "per_user": 0.7507788021719698
+  },
+  "roll_last5": {
+   "pooled": 0.6978013060100697,
+   "per_user": 0.5781370418288132
+  }
+ },
+ "minutes": 11.686716377735138,
+ "popularity": {
+  "test_auc": 0.6142426291374622,
+  "test_user_auc": 0.6253647225686705
+ }
+}

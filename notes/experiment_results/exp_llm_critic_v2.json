@@ -1,0 +1,53 @@
+{
+ "model": "gemini-3.8-flash",
+ "n": 500,
+ "ratings": 23917.0,
+ "auc": {
+  "content model": 0.6255199242354912,
+  "LLM critic": 0.5437309444772609,
+  "both": 0.6234152405356761
+ },
+ "diffs": {
+  "LLM critic - content model": [
+   -0.0817889797582303,
+   -0.13522190740146436,
+   -0.030606837353722827
+  ],
+  "both - content model": [
+   -0.002104683699815091,
+   -0.016074685970663864,
+   0.008272727562688358
+  ]
+ },
+ "spearman_llm_content": 0.18443239254578625,
+ "tokens_in": 214320.0,
+ "tokens_out": 23379.0,
+ "top_problems": {
+  "pork loin will be severely overcooked and dry": 2,
+  "no specific baking time given": 2,
+  "vague oven temperature": 2,
+  "onions may remain crunchy": 2,
+  "sauce may be overly salty": 2,
+  "chilling time not specified": 2,
+  "lentils may become mushy from extended cooking": 1,
+  "potentially watery or soupy texture": 1,
+  "indentations may puff up during baking": 1,
+  "excessive cooking time for filling": 1,
+  "high bake temperature may burn bottoms or raisins": 1,
+  "liquid from fish can make topping watery": 1,
+  "risk of sour cream sauce separating at high heat": 1,
+  "second rise time of 10 to 15 minutes is likely too short to double": 1,
+  "risk of overbrowning bottoms at 375 degrees": 1,
+  "cakey or spongy texture rather than chewy": 1,
+  "sauce not listed in ingredients": 1,
+  "risk of meatballs breaking apart in simmering sauce": 1,
+  "nuoc nam listed but never used in instructions": 1,
+  "dipping sauce is overly thick and sweet without thinning": 1,
+  "crust has an eggy or quiche-like texture": 1,
+  "heavy and greasy": 1,
+  "no time given for the second bake": 1,
+  "may need longer baking time starting from a cold oven": 1,
+  "cooling only 5 minutes risks cake sticking or breaking upon unmolding": 1
+ },
+ "minutes": 50.93743988275528
+}

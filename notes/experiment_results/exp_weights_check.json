@@ -1,0 +1,62 @@
+{
+ "reddit_dishhit10_any": {
+  "current (pref 1, kitchen 1, cost 0.5, dish 0)": 0.6784565916398714,
+  "learned on Reddit (pref 0.5, kitchen 2, cost 0.25, dish 1)": 0.9421221864951769,
+  "Reddit weights, preference kept at 1": 0.9292604501607717,
+  "Reddit weights, preference 2": 0.8810289389067524,
+  "no preference term (pref 0)": 0.6559485530546624
+ },
+ "n_users": 500,
+ "history": {
+  "current (pref 1, kitchen 1, cost 0.5, dish 0)": {
+   "liked above disliked": 0.52,
+   "liked in top 5": 0.872,
+   "disliked in top 5": 0.88,
+   "vs current": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "learned on Reddit (pref 0.5, kitchen 2, cost 0.25, dish 1)": {
+   "liked above disliked": 0.515,
+   "liked in top 5": 0.926,
+   "disliked in top 5": 0.934,
+   "vs current": [
+    -0.005,
+    -0.033,
+    0.021
+   ]
+  },
+  "Reddit weights, preference kept at 1": {
+   "liked above disliked": 0.518,
+   "liked in top 5": 0.932,
+   "disliked in top 5": 0.924,
+   "vs current": [
+    -0.002,
+    -0.027,
+    0.021
+   ]
+  },
+  "Reddit weights, preference 2": {
+   "liked above disliked": 0.516,
+   "liked in top 5": 0.89,
+   "disliked in top 5": 0.864,
+   "vs current": [
+    -0.004,
+    -0.025,
+    0.01902499999999986
+   ]
+  },
+  "no preference term (pref 0)": {
+   "liked above disliked": 0.514,
+   "liked in top 5": 0.864,
+   "disliked in top 5": 0.884,
+   "vs current": [
+    -0.006,
+    -0.034,
+    0.021
+   ]
+  }
+ }
+}

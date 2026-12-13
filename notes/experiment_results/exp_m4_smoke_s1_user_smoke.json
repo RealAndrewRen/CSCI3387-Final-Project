@@ -1,0 +1,110 @@
+{
+ "name": "smoke_s1_user",
+ "all_examples": false,
+ "epochs": 1,
+ "desc": false,
+ "numbers": false,
+ "lora": false,
+ "stage1": 16,
+ "stage1_text": "user",
+ "stage1_loss": [
+  3.23638117313385,
+  3.23638117313385
+ ],
+ "stack": null,
+ "n_train": 32,
+ "prompt_tokens": 201.25,
+ "table": [
+  {
+   "model": "popularity only",
+   "ROC AUC": 0.7,
+   "per-user ROC AUC": 0.333,
+   "threshold": 0.8,
+   "balanced acc": 0.5,
+   "macro F1": 0.492,
+   "disliked precision": 0.0,
+   "disliked recall": 0.0,
+   "users in per-user AUC": 1
+  },
+  {
+   "model": "user mean rating only",
+   "ROC AUC": 0.95,
+   "per-user ROC AUC": 0.5,
+   "threshold": 0.66,
+   "balanced acc": 0.5,
+   "macro F1": 0.492,
+   "disliked precision": 0.0,
+   "disliked recall": 0.0,
+   "users in per-user AUC": 1
+  },
+  {
+   "model": "XGBoost (M2)",
+   "ROC AUC": 0.967,
+   "per-user ROC AUC": 0.667,
+   "threshold": 0.63,
+   "balanced acc": 0.5,
+   "macro F1": 0.492,
+   "disliked precision": 0.0,
+   "disliked recall": 0.0,
+   "users in per-user AUC": 1
+  },
+  {
+   "model": "nanochat fine-tuned (M4)",
+   "ROC AUC": 0.1,
+   "per-user ROC AUC": 0.0,
+   "threshold": 0.01,
+   "balanced acc": 0.5,
+   "macro F1": 0.492,
+   "disliked precision": 0.0,
+   "disliked recall": 0.0,
+   "users in per-user AUC": 1
+  },
+  {
+   "model": "blend: M4 + XGBoost",
+   "ROC AUC": 0.3,
+   "per-user ROC AUC": 0.0,
+   "threshold": 0.58,
+   "balanced acc": 0.483,
+   "macro F1": 0.483,
+   "disliked precision": 0.0,
+   "disliked recall": 0.0,
+   "users in per-user AUC": 1
+  }
+ ],
+ "curve": [
+  [
+   16,
+   0.6767611503601074,
+   0.5291666666666667
+  ],
+  [
+   32,
+   0.7999258637428284,
+   0.5416666666666667
+  ]
+ ],
+ "ci": {
+  "xgb": [
+   NaN,
+   NaN
+  ],
+  "m4": [
+   NaN,
+   NaN
+  ],
+  "blend": [
+   NaN,
+   NaN
+  ],
+  "m4_minus_xgb": [
+   NaN,
+   NaN
+  ],
+  "blend_minus_xgb": [
+   NaN,
+   NaN
+  ]
+ },
+ "w_blend": 0.85,
+ "minutes": 0.3822649677594503
+}

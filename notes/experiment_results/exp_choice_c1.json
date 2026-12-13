@@ -1,0 +1,157 @@
+{
+ "negatives": {
+  "validation": [
+   {
+    "model": "robust classifier (as in the notebook)",
+    "available": 0.5413333333333333,
+    "available-popular": 0.36333333333333334,
+    "all-recipes": 0.6536666666666666,
+    "recent-popular": 0.19833333333333333,
+    "average of the usual three": 0.5194444444444445
+   },
+   {
+    "model": "+ recent-popular negatives",
+    "available": 0.4716666666666667,
+    "available-popular": 0.3443333333333333,
+    "all-recipes": 0.5873333333333334,
+    "recent-popular": 0.746,
+    "average of the usual three": 0.4677777777777778
+   },
+   {
+    "model": "popularity so far",
+    "available": 0.36766666666666664,
+    "available-popular": 0.10933333333333334,
+    "all-recipes": 0.419,
+    "recent-popular": 0.07866666666666666,
+    "average of the usual three": 0.29866666666666664
+   },
+   {
+    "model": "popularity, last 30 days",
+    "available": 0.14566666666666667,
+    "available-popular": 0.089,
+    "all-recipes": 0.14566666666666667,
+    "recent-popular": 0.03166666666666667,
+    "average of the usual three": 0.12677777777777777
+   }
+  ],
+  "test": [
+   {
+    "model": "robust classifier (as in the notebook)",
+    "available": 0.5355,
+    "available-popular": 0.366,
+    "all-recipes": 0.653125,
+    "recent-popular": 0.200375,
+    "average of the usual three": 0.5182083333333333
+   },
+   {
+    "model": "+ recent-popular negatives",
+    "available": 0.4765,
+    "available-popular": 0.33725,
+    "all-recipes": 0.59,
+    "recent-popular": 0.743625,
+    "average of the usual three": 0.4679166666666667
+   },
+   {
+    "model": "popularity so far",
+    "available": 0.367125,
+    "available-popular": 0.104875,
+    "all-recipes": 0.42225,
+    "recent-popular": 0.07675,
+    "average of the usual three": 0.2980833333333333
+   },
+   {
+    "model": "popularity, last 30 days",
+    "available": 0.15125,
+    "available-popular": 0.091375,
+    "all-recipes": 0.15125,
+    "recent-popular": 0.027,
+    "average of the usual three": 0.13129166666666667
+   }
+  ]
+ },
+ "seeds": [
+  {
+   "model": "s",
+   "available": 0.5355,
+   "available-popular": 0.366,
+   "all-recipes": 0.653125,
+   "recent-popular": 0.200375,
+   "average of the usual three": 0.5182083333333333,
+   "seed": 0
+  },
+  {
+   "model": "s",
+   "available": 0.540125,
+   "available-popular": 0.35875,
+   "all-recipes": 0.65275,
+   "recent-popular": 0.196,
+   "average of the usual three": 0.5172083333333334,
+   "seed": 1
+  },
+  {
+   "model": "s",
+   "available": 0.538125,
+   "available-popular": 0.364625,
+   "all-recipes": 0.647875,
+   "recent-popular": 0.195,
+   "average of the usual three": 0.516875,
+   "seed": 2
+  }
+ ],
+ "later_period": {
+  "cut": "2009-01-01",
+  "train_rows_before": 893180,
+  "train_rows_all": 1419649,
+  "test_choices_after": 8000,
+  "after_cut": [
+   {
+    "model": "trained on every year (as in the notebook)",
+    "available": 0.626125,
+    "available-popular": 0.343875,
+    "all-recipes": 0.638625,
+    "average of the usual three": 0.5362083333333333
+   },
+   {
+    "model": "trained before 2009 only",
+    "available": 0.599,
+    "available-popular": 0.32475,
+    "all-recipes": 0.613375,
+    "average of the usual three": 0.512375
+   },
+   {
+    "model": "popularity so far",
+    "available": 0.494125,
+    "available-popular": 0.145625,
+    "all-recipes": 0.501875,
+    "average of the usual three": 0.3805416666666666
+   }
+  ]
+ },
+ "full_catalog_n": 373,
+ "full_catalog": {
+  "popularity so far": {
+   "HR@10": 0.01876675603217158,
+   "HR@100": 0.06166219839142091,
+   "HR@1000": 0.20107238605898123,
+   "median percentile": 26.00735743626594
+  },
+  "popularity, last 30 days": {
+   "HR@10": 0.013404825737265416,
+   "HR@100": 0.03485254691689008,
+   "HR@1000": 0.09115281501340483,
+   "median percentile": 100.0
+  },
+  "robust classifier (as in the notebook)": {
+   "HR@10": 0.0160857908847185,
+   "HR@100": 0.064343163538874,
+   "HR@1000": 0.2037533512064343,
+   "median percentile": 6.929162316279817
+  },
+  "+ recent-popular negatives": {
+   "HR@10": 0.010723860589812333,
+   "HR@100": 0.04825737265415549,
+   "HR@1000": 0.16085790884718498,
+   "median percentile": 9.680400691670146
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "like rolling: M2 + ours + rolling stats (tuned)": {
+  "pooled_auc": 0.7810118828540151,
+  "per_user_auc": 0.5340343823678294
+ },
+ "like rolling: + rolling taste similarity and authors": {
+  "pooled_auc": 0.7830180885516087,
+  "per_user_auc": 0.5366800182694793
+ },
+ "like rolling: + rolling taste, authors, time-local recipe stats": {
+  "pooled_auc": 0.7839984082989309,
+  "per_user_auc": 0.5377153046142135
+ },
+ "like rolling: + all of the above, trained on ratings 11-150": {
+  "pooled_auc": 0.7843817216844962,
+  "per_user_auc": 0.536822464741428
+ },
+ "cook, time-aware negatives: first-10 features only": {
+  "hr10": 0.504625,
+  "ndcg10": 0.3356268043802745,
+  "hr10_popularity_before_that_day": 0.09225
+ },
+ "cook, time-aware negatives: + time, rolling taste, authors": {
+  "hr10": 0.578125,
+  "ndcg10": 0.38120049731830036,
+  "hr10_popularity_before_that_day": 0.09225
+ }
+}

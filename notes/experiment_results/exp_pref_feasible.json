@@ -1,0 +1,202 @@
+{
+ "feasible": {
+  "n_val": 994,
+  "n_test": 99,
+  "median_candidates": 518.5,
+  "best": {
+   "a": 0.7,
+   "taste_weight": 0.0,
+   "popularity_share": 0.3,
+   "HR@10": 0.37424547283702214,
+   "HR@50": 0.6036217303822937,
+   "mean percentile": 20.562491625282814
+  },
+  "best_product": {
+   "a": 0.5,
+   "taste_weight": 0.0,
+   "popularity_share": 0.3,
+   "HR@10": 0.3702213279678068,
+   "HR@50": 0.6046277665995976,
+   "mean percentile": 20.58790206728867
+  },
+  "table": [
+   {
+    "term": "current app mix (a 0.5, taste 0.05, popularity 0.1)",
+    "val HR@10": 0.33601609657947684,
+    "val HR@50": 0.6006036217303823,
+    "val mean percentile": 20.640150052529375,
+    "test HR@10": 0.35353535353535354,
+    "test HR@50": 0.5353535353535354,
+    "test mean percentile": 23.084200929886975
+   },
+   {
+    "term": "best plain product (a 0.5) here: taste 0.00, popularity 0.3",
+    "val HR@10": 0.3702213279678068,
+    "val HR@50": 0.6046277665995976,
+    "val mean percentile": 20.587902067288674,
+    "test HR@10": 0.30303030303030304,
+    "test HR@50": 0.5555555555555556,
+    "test mean percentile": 23.57632390831334
+   },
+   {
+    "term": "best overall here: a 0.7, taste 0.00, popularity 0.3",
+    "val HR@10": 0.37424547283702214,
+    "val HR@50": 0.6036217303822937,
+    "val mean percentile": 20.562491625282846,
+    "test HR@10": 0.30303030303030304,
+    "test HR@50": 0.5454545454545454,
+    "test mean percentile": 23.43430904430901
+   },
+   {
+    "term": "popularity alone",
+    "val HR@10": 0.35714285714285715,
+    "val HR@50": 0.5875251509054326,
+    "val mean percentile": 23.45534179351943,
+    "test HR@10": 0.32323232323232326,
+    "test HR@50": 0.5050505050505051,
+    "test mean percentile": 27.914152096109973
+   },
+   {
+    "term": "similarity alone",
+    "val HR@10": 0.14185110663983905,
+    "val HR@50": 0.34507042253521125,
+    "val mean percentile": 39.193454491386596,
+    "test HR@10": 0.21212121212121213,
+    "test HR@50": 0.41414141414141414,
+    "test mean percentile": 33.82717377106889
+   },
+   {
+    "term": "P(choose) alone",
+    "val HR@10": 0.3551307847082495,
+    "val HR@50": 0.6046277665995976,
+    "val mean percentile": 20.553593404136755,
+    "test HR@10": 0.31313131313131315,
+    "test HR@50": 0.5454545454545454,
+    "test mean percentile": 23.073623361255876
+   },
+   {
+    "term": "P(like) alone",
+    "val HR@10": 0.1317907444668008,
+    "val HR@50": 0.306841046277666,
+    "val mean percentile": 47.38614435969479,
+    "test HR@10": 0.20202020202020202,
+    "test HR@50": 0.3434343434343434,
+    "test mean percentile": 46.91090107419279
+   }
+  ],
+  "cv": {
+   "chosen": 0.36619718309859156,
+   "current": 0.33601609657947684,
+   "diff": 0.030181086519114688,
+   "diff_ci": [
+    0.012072434607645875,
+    0.047283702213279676
+   ],
+   "test_diff": -0.050505050505050504,
+   "test_diff_ci": [
+    -0.10101010101010101,
+    0.0
+   ]
+  }
+ },
+ "random 99": {
+  "n_val": 1000,
+  "n_test": 100,
+  "median_candidates": 100.0,
+  "best": {
+   "a": 0.4,
+   "taste_weight": 0.05,
+   "popularity_share": 0.1,
+   "HR@10": 0.589,
+   "HR@50": 0.845,
+   "mean percentile": 19.364
+  },
+  "best_product": {
+   "a": 0.5,
+   "taste_weight": 0.05,
+   "popularity_share": 0.1,
+   "HR@10": 0.588,
+   "HR@50": 0.847,
+   "mean percentile": 19.359
+  },
+  "table": [
+   {
+    "term": "current app mix (a 0.5, taste 0.05, popularity 0.1)",
+    "val HR@10": 0.588,
+    "val HR@50": 0.847,
+    "val mean percentile": 19.359,
+    "test HR@10": 0.54,
+    "test HR@50": 0.84,
+    "test mean percentile": 21.7
+   },
+   {
+    "term": "best plain product (a 0.5) here: taste 0.05, popularity 0.1",
+    "val HR@10": 0.588,
+    "val HR@50": 0.847,
+    "val mean percentile": 19.359,
+    "test HR@10": 0.54,
+    "test HR@50": 0.84,
+    "test mean percentile": 21.7
+   },
+   {
+    "term": "best overall here: a 0.4, taste 0.05, popularity 0.1",
+    "val HR@10": 0.589,
+    "val HR@50": 0.845,
+    "val mean percentile": 19.364,
+    "test HR@10": 0.54,
+    "test HR@50": 0.84,
+    "test mean percentile": 21.65
+   },
+   {
+    "term": "popularity alone",
+    "val HR@10": 0.553,
+    "val HR@50": 0.801,
+    "val mean percentile": 22.633,
+    "test HR@10": 0.48,
+    "test HR@50": 0.8,
+    "test mean percentile": 25.01
+   },
+   {
+    "term": "similarity alone",
+    "val HR@10": 0.236,
+    "val HR@50": 0.694,
+    "val mean percentile": 35.699,
+    "test HR@10": 0.29,
+    "test HR@50": 0.72,
+    "test mean percentile": 31.34
+   },
+   {
+    "term": "P(choose) alone",
+    "val HR@10": 0.579,
+    "val HR@50": 0.846,
+    "val mean percentile": 19.402,
+    "test HR@10": 0.54,
+    "test HR@50": 0.84,
+    "test mean percentile": 21.92
+   },
+   {
+    "term": "P(like) alone",
+    "val HR@10": 0.213,
+    "val HR@50": 0.548,
+    "val mean percentile": 44.994,
+    "test HR@10": 0.22,
+    "test HR@50": 0.6,
+    "test mean percentile": 44.37
+   }
+  ],
+  "cv": {
+   "chosen": 0.58,
+   "current": 0.588,
+   "diff": -0.008,
+   "diff_ci": [
+    -0.016,
+    -0.001
+   ],
+   "test_diff": 0.0,
+   "test_diff_ci": [
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

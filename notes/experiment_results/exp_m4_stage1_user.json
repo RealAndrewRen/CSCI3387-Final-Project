@@ -1,0 +1,130 @@
+{
+ "name": "stage1_user",
+ "all_examples": false,
+ "epochs": 1,
+ "desc": false,
+ "numbers": false,
+ "lora": false,
+ "stage1": 12000,
+ "stage1_text": "user",
+ "stage1_loss": [
+  2.887636137008667,
+  2.1457792468070984
+ ],
+ "stack": null,
+ "n_train": 12000,
+ "prompt_tokens": 197.568,
+ "table": [
+  {
+   "model": "popularity only",
+   "ROC AUC": 0.622,
+   "per-user ROC AUC": 0.623,
+   "threshold": 0.89,
+   "balanced acc": 0.547,
+   "macro F1": 0.535,
+   "disliked precision": 0.125,
+   "disliked recall": 0.197,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "user mean rating only",
+   "ROC AUC": 0.718,
+   "per-user ROC AUC": 0.5,
+   "threshold": 0.79,
+   "balanced acc": 0.571,
+   "macro F1": 0.566,
+   "disliked precision": 0.184,
+   "disliked recall": 0.212,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "XGBoost (M2)",
+   "ROC AUC": 0.749,
+   "per-user ROC AUC": 0.625,
+   "threshold": 0.88,
+   "balanced acc": 0.643,
+   "macro F1": 0.577,
+   "disliked precision": 0.181,
+   "disliked recall": 0.432,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "nanochat fine-tuned (M4)",
+   "ROC AUC": 0.712,
+   "per-user ROC AUC": 0.528,
+   "threshold": 0.24,
+   "balanced acc": 0.559,
+   "macro F1": 0.565,
+   "disliked precision": 0.21,
+   "disliked recall": 0.164,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "blend: M4 + XGBoost",
+   "ROC AUC": 0.747,
+   "per-user ROC AUC": 0.628,
+   "threshold": 0.68,
+   "balanced acc": 0.596,
+   "macro F1": 0.587,
+   "disliked precision": 0.216,
+   "disliked recall": 0.265,
+   "users in per-user AUC": 259
+  }
+ ],
+ "curve": [
+  [
+   2000,
+   0.778616226196289,
+   0.5471984296930764
+  ],
+  [
+   4000,
+   0.699661036491394,
+   0.6733339822204918
+  ],
+  [
+   6000,
+   0.6936254425048828,
+   0.6914217117643242
+  ],
+  [
+   8000,
+   0.6692375636100769,
+   0.7024527934592174
+  ],
+  [
+   10000,
+   0.6409659492969513,
+   0.7070274479268055
+  ],
+  [
+   12000,
+   0.6489921519756318,
+   0.7059892284731684
+  ]
+ ],
+ "ci": {
+  "xgb": [
+   0.717633201854523,
+   0.773901296808385
+  ],
+  "m4": [
+   0.6801345068716571,
+   0.7440056744775314
+  ],
+  "blend": [
+   0.7155920157905633,
+   0.7748899638620327
+  ],
+  "m4_minus_xgb": [
+   -0.052943871636042666,
+   -0.02241236238145608
+  ],
+  "blend_minus_xgb": [
+   -0.006571920348749812,
+   0.0026352442194025934
+  ]
+ },
+ "w_blend": 0.35,
+ "minutes": 20.99325519800186
+}

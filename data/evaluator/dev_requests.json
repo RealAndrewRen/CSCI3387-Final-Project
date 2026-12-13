@@ -1,0 +1,752 @@
+[
+ {
+  "id": 0,
+  "user": 128646,
+  "liked": [
+   112735,
+   89617,
+   164967,
+   51964,
+   8498,
+   116876,
+   153840,
+   133654,
+   16391
+  ],
+  "disliked": [
+   61879
+  ],
+  "liked_names": [
+   "spaghetti legs",
+   "spicy red beans and rice",
+   "chicken fried chicken with milk gravy",
+   "coca cola pork roast",
+   "jo mama s world famous spaghetti",
+   "garlic stuffed mushrooms",
+   "tex mex deviled eggs",
+   "tomato and basil bruschetta",
+   "greek style turkey burgers"
+  ],
+  "disliked_names": [
+   "josh s curry chicken"
+  ],
+  "pantry": {
+   "ature marshmallow": null,
+   "chocolate candy": null,
+   "chocolate chip": null,
+   "egg": null,
+   "maraschino cherry": 3,
+   "nut": null,
+   "piece": null,
+   "raisin": null,
+   "sugar": null,
+   "unsweetened cocoa": null,
+   "vanilla": 3
+  },
+  "budget": 6.0,
+  "max_minutes": 45,
+  "diet": [],
+  "hidden": 155240,
+  "hidden_name": "whatever floats your boat brownies",
+  "dropped": [
+   "flour",
+   "butter"
+  ]
+ },
+ {
+  "id": 1,
+  "user": 54572,
+  "liked": [
+   96902,
+   79711,
+   68577,
+   88116,
+   13928,
+   42251,
+   695
+  ],
+  "disliked": [
+   55225,
+   85293,
+   132120
+  ],
+  "liked_names": [
+   "steak neptune",
+   "stroganoff style crock pot cube steak",
+   "spicy chicken spaghetti",
+   "better than chicken and dumplings",
+   "ranch tamale pie",
+   "carrots in raspberry chambord sauce",
+   "apricot barbecued chicken"
+  ],
+  "disliked_names": [
+   "pork chops and taters",
+   "cheese lover s tuna casserole",
+   "savory bread pudding with mushrooms and parmesan cheese"
+  ],
+  "pantry": {
+   "carrot": 1,
+   "macaroni": null,
+   "sugar": null,
+   "sweetened condensed milk": null,
+   "vinegar": 2
+  },
+  "budget": 5.0,
+  "max_minutes": 30,
+  "diet": [
+   "nut-free"
+  ],
+  "hidden": 101421,
+  "hidden_name": "world s greatest macaroni salad seriously",
+  "dropped": [
+   "onion",
+   "miracle whip"
+  ]
+ },
+ {
+  "id": 2,
+  "user": 452355,
+  "liked": [
+   48816,
+   135590,
+   174719,
+   157794,
+   98558,
+   96486,
+   37864,
+   88932
+  ],
+  "disliked": [
+   102288,
+   6942
+  ],
+  "liked_names": [
+   "osso buco with toasted pine nut gremolata",
+   "corned beef and cabbage in guinness",
+   "teresa s veal or chicken piccata",
+   "chicken in peanut curry",
+   "coq au vin chicken braised in wine",
+   "asparagus with thyme",
+   "nordic moon ranch s most excellent ground lamb",
+   "skewered lamb"
+  ],
+  "disliked_names": [
+   "kelly s chicken marsala",
+   "sesame asparagus"
+  ],
+  "pantry": {
+   "butter": null,
+   "chile": null,
+   "coconut milk": null,
+   "cooked rice": null,
+   "fresh ginger": 3,
+   "garam masala": null,
+   "garlic clove": 2,
+   "ground cardamom": null,
+   "ground cinnamon": null,
+   "lemon juice": null,
+   "onion": null,
+   "salmon fillet": null,
+   "turmeric": null
+  },
+  "budget": 5.0,
+  "max_minutes": 60,
+  "diet": [
+   "gluten-free"
+  ],
+  "hidden": 45396,
+  "hidden_name": "salmon mollee",
+  "dropped": [
+   "fresh coriander leaf",
+   "ground clove"
+  ]
+ },
+ {
+  "id": 3,
+  "user": 551517,
+  "liked": [
+   141152,
+   52365,
+   56321,
+   177842,
+   5459,
+   50328,
+   143674,
+   134689
+  ],
+  "disliked": [
+   107280,
+   100043
+  ],
+  "liked_names": [
+   "fried rice cuban chinese style",
+   "ranch dressing and seasoning mix",
+   "crock pot cuban pork roast",
+   "make ahead oamc meatloaf",
+   "cheese and chicken enchiladas oamc",
+   "roy s famous chocolate souffle",
+   "crisp fried onions stegte log",
+   "freddy s chocolate chip cookies with macadamia nuts"
+  ],
+  "disliked_names": [
+   "lemon berry pie",
+   "tuna rice balls"
+  ],
+  "pantry": {
+   "bay leaf": null,
+   "beef tenderloin": 1,
+   "black peppercorn": null,
+   "brandy": null,
+   "butter": null,
+   "cornstarch": null,
+   "fresh thyme": 1,
+   "garlic clove": null,
+   "shallot": null,
+   "sugar": null
+  },
+  "budget": 16.0,
+  "max_minutes": 75,
+  "diet": [
+   "gluten-free"
+  ],
+  "hidden": 162633,
+  "hidden_name": "roast beef tenderloin with red wine shallot sauce",
+  "dropped": [
+   "beef stock",
+   "dry red wine"
+  ]
+ },
+ {
+  "id": 4,
+  "user": 32772,
+  "liked": [
+   136402,
+   109024,
+   176526,
+   86361,
+   174956,
+   76750,
+   94007,
+   51982,
+   37167
+  ],
+  "disliked": [
+   75088
+  ],
+  "liked_names": [
+   "garlic horseradish crusted steaks",
+   "chicken delicious",
+   "all day applesauce with frozen yogurt",
+   "crock pot bbq pork sandwiches",
+   "mexican ground beef stew",
+   "roasted greek style chicken",
+   "spicy potato bumps",
+   "crocked kielbasa",
+   "diane s crock pot chili con carne"
+  ],
+  "disliked_names": [
+   "mexican cornbread"
+  ],
+  "pantry": {
+   "butter": null,
+   "chicken broth": null,
+   "garlic": 1,
+   "heavy cream": null,
+   "potato": 3
+  },
+  "budget": 5.0,
+  "max_minutes": 30,
+  "diet": [],
+  "hidden": 97614,
+  "hidden_name": "best garlic mashed potatoes",
+  "dropped": [
+   "sour cream",
+   "chive"
+  ]
+ },
+ {
+  "id": 5,
+  "user": 475218,
+  "liked": [
+   90887,
+   2614,
+   13136,
+   33568,
+   21489,
+   153441,
+   52165,
+   7123,
+   120290,
+   55707
+  ],
+  "disliked": [],
+  "liked_names": [
+   "green tex mex stuffing",
+   "classic stuffed twice baked potatoes",
+   "mushroom muenster chicken",
+   "easy chicken egg rolls",
+   "crock pot chicken with black beans cream cheese",
+   "poverty meal",
+   "put the lime in the coconut cake",
+   "chili cheese omelette burritos",
+   "bacon gravy",
+   "saucy bacon roll ups"
+  ],
+  "disliked_names": [],
+  "pantry": {
+   "all-purpose flour": 1,
+   "gala apple": null,
+   "ground cinnamon": null,
+   "ground clove": null,
+   "pie pastry": 3,
+   "unsalted butter": null
+  },
+  "budget": 2.0,
+  "max_minutes": 90,
+  "diet": [
+   "nut-free"
+  ],
+  "hidden": 38828,
+  "hidden_name": "my very favorite apple crumb pie",
+  "dropped": [
+   "confectioners' sugar",
+   "light brown sugar"
+  ]
+ },
+ {
+  "id": 6,
+  "user": 688566,
+  "liked": [
+   19446,
+   122478,
+   99543,
+   7396,
+   137667,
+   95211,
+   139295,
+   99678,
+   121323
+  ],
+  "disliked": [
+   149904
+  ],
+  "liked_names": [
+   "black sambuca truffles",
+   "gingerbread truffles",
+   "asian beef and noodles",
+   "rachel s apricot fudge biscuit slice unbaked",
+   "dipping oil for bread",
+   "best ever banana cake with cream cheese frosting",
+   "kittencal s extreme chocolate brownies",
+   "fabulous fudge",
+   "oatmeal fudge cookies"
+  ],
+  "disliked_names": [
+   "easy carrot dip with a bite"
+  ],
+  "pantry": {
+   "pizza sauce": 2,
+   "puff pastry": 3,
+   "red capsicum": null
+  },
+  "budget": 12.0,
+  "max_minutes": 30,
+  "diet": [],
+  "hidden": 40078,
+  "hidden_name": "pizza scrolls",
+  "dropped": [
+   "cheese",
+   "ham"
+  ]
+ },
+ {
+  "id": 7,
+  "user": 601227,
+  "liked": [
+   19648,
+   142758,
+   15233,
+   177043,
+   84814,
+   2135,
+   162633,
+   12508,
+   129727,
+   15344
+  ],
+  "disliked": [],
+  "liked_names": [
+   "another shrimp scampi",
+   "brown rice and vegetable pilaf",
+   "kim s sweet potato casserole",
+   "yummy cream of broccoli soup",
+   "super creamy and cheesy mac and cheese",
+   "cream cheese stuffed french toast w strawberries and whip cream",
+   "roast beef tenderloin with red wine shallot sauce",
+   "grilled glazed tuna",
+   "creamy cajun chicken pasta",
+   "campbell s bean and bacon soup"
+  ],
+  "disliked_names": [],
+  "pantry": {
+   "brown sugar": 2,
+   "butternut squash": null,
+   "chicken broth": 1,
+   "fresh cilantro": null,
+   "fresh lime juice": null,
+   "large shrimp": null,
+   "light coconut milk": null,
+   "red bell pepper": null,
+   "tomato paste": null
+  },
+  "budget": 4.0,
+  "max_minutes": 30,
+  "diet": [],
+  "hidden": 134937,
+  "hidden_name": "shrimp and butternut squash in coconut milk broth",
+  "dropped": [
+   "crushed red pepper flake",
+   "cooked basmati rice"
+  ]
+ },
+ {
+  "id": 8,
+  "user": 91453,
+  "liked": [
+   17182,
+   27841,
+   90073,
+   31190,
+   5033,
+   134493,
+   66315,
+   3803,
+   133568
+  ],
+  "disliked": [
+   25744
+  ],
+  "liked_names": [
+   "dannon yogurt muffins low fat",
+   "tasty buns",
+   "low fat banana bread",
+   "japanese beef and rice bowl gyudon",
+   "katsudon",
+   "fudgy low fat brownies",
+   "apple curry tuna melt",
+   "sauteed chicken breast with ham cheese",
+   "ginger oatmeal crisps"
+  ],
+  "disliked_names": [
+   "greek style oven fries"
+  ],
+  "pantry": {
+   "garlic clove": null,
+   "mirin": 2,
+   "scallion": 2,
+   "soy sauce": null,
+   "sugar": null
+  },
+  "budget": 5.0,
+  "max_minutes": 45,
+  "diet": [],
+  "hidden": 87743,
+  "hidden_name": "yakitori",
+  "dropped": [
+   "chicken thigh",
+   "bamboo skewer"
+  ]
+ },
+ {
+  "id": 9,
+  "user": 268888,
+  "liked": [
+   3499,
+   157290,
+   54643,
+   125807,
+   174439,
+   39363,
+   56865,
+   153181,
+   117984,
+   126939
+  ],
+  "disliked": [],
+  "liked_names": [
+   "pipin hot bakery whole wheat tortillas",
+   "zucchini mexicali",
+   "20 minute spanish rice",
+   "taco spaghetti oamc",
+   "spicy quesadilla",
+   "peppery turnip fries",
+   "my family s favorite sloppy joes pizza joes",
+   "emaw s goulash",
+   "greek chicken casserole",
+   "meatloaf haters meatloaf"
+  ],
+  "disliked_names": [],
+  "pantry": {
+   "butter": null,
+   "parmesan cheese": 1,
+   "potato": 3
+  },
+  "budget": 5.0,
+  "max_minutes": 60,
+  "diet": [],
+  "hidden": 6985,
+  "hidden_name": "bbq oven seasoned parmesan potatoes",
+  "dropped": [
+   "garlic powder",
+   "montrealsteak seasoning"
+  ]
+ },
+ {
+  "id": 10,
+  "user": 71298,
+  "liked": [
+   8498,
+   54499,
+   107493,
+   131509,
+   40786,
+   59281,
+   9660,
+   153670,
+   83294
+  ],
+  "disliked": [
+   149392
+  ],
+  "liked_names": [
+   "jo mama s world famous spaghetti",
+   "coffee cake with cranberry swirl",
+   "my favorite sloppy joes",
+   "kentucky fried chicken seasoning mix",
+   "heidi s fried cheese sandwich",
+   "mother superior s mai tai",
+   "date honey and walnut loaf",
+   "green tea smoothie",
+   "texas watermelon cake"
+  ],
+  "disliked_names": [
+   "nuways a k a maid rites"
+  ],
+  "pantry": {
+   "all-purpose flour": null,
+   "apple": 2,
+   "baking soda": null,
+   "banana": null,
+   "cinnamon": null,
+   "sugar": 2,
+   "vanilla": null
+  },
+  "budget": 7.0,
+  "max_minutes": 90,
+  "diet": [
+   "vegetarian"
+  ],
+  "hidden": 115117,
+  "hidden_name": "apple banana cake",
+  "dropped": [
+   "egg",
+   "walnut"
+  ]
+ },
+ {
+  "id": 11,
+  "user": 416684,
+  "liked": [
+   133537,
+   110610,
+   113477,
+   72758,
+   40396,
+   144287,
+   29015,
+   36127,
+   2957
+  ],
+  "disliked": [
+   116129
+  ],
+  "liked_names": [
+   "moms chocolate zucchini cake",
+   "clam chowder stew",
+   "marvelous macaroni and cheese",
+   "easy oven beef and gravy",
+   "creamy parmesan mushroom chicken",
+   "grandma s matrimonial cake",
+   "celery cream soup",
+   "caprese salad tomatoes italian marinated tomatoes",
+   "gran s mushrooms in sour cream"
+  ],
+  "disliked_names": [
+   "roasted garlic herb new potatoes"
+  ],
+  "pantry": {
+   "baking soda": 2,
+   "banana": null,
+   "brown sugar": null,
+   "egg": 1,
+   "flour": null,
+   "margarine": null,
+   "powdered sugar": null
+  },
+  "budget": 6.0,
+  "max_minutes": 60,
+  "diet": [
+   "vegetarian"
+  ],
+  "hidden": 40608,
+  "hidden_name": "banana cake with caramel frosting",
+  "dropped": [
+   "milk",
+   "sugar"
+  ]
+ },
+ {
+  "id": 12,
+  "user": 45999,
+  "liked": [
+   74616,
+   135861,
+   85690,
+   164393,
+   37982,
+   66744
+  ],
+  "disliked": [
+   35569,
+   18837,
+   108445,
+   53397
+  ],
+  "liked_names": [
+   "healthy cucumber tomato salad",
+   "grilled cauliflower",
+   "crock pot chops that will make you eat til you pop",
+   "cabbage for those who dislike cabbage",
+   "onion salad",
+   "bev s macaroni and cheese"
+  ],
+  "disliked_names": [
+   "winnie s cheese cookies",
+   "low fat low calorie cool n easy pie",
+   "ground beef and cabbage stew",
+   "apple romaine salad"
+  ],
+  "pantry": {
+   "cream of chicken soup": 3,
+   "liver": null,
+   "milk": null,
+   "poultry seasoning": 1,
+   "tarragon": null
+  },
+  "budget": 7.0,
+  "max_minutes": 75,
+  "diet": [],
+  "hidden": 111613,
+  "hidden_name": "tarragon chicken casserole",
+  "dropped": [
+   "onion",
+   "chicken breast"
+  ]
+ },
+ {
+  "id": 13,
+  "user": 95217,
+  "liked": [
+   32739,
+   24486,
+   134099,
+   104194,
+   9224,
+   71002,
+   62431,
+   16126
+  ],
+  "disliked": [
+   137735,
+   30945
+  ],
+  "liked_names": [
+   "bayou brownies",
+   "creamy chicken dip",
+   "jennie s spinach salad dressing",
+   "cherry pie filling bread",
+   "see s fudge",
+   "bisquick chocolate chip bars",
+   "the best pasta salad",
+   "fruit ball"
+  ],
+  "disliked_names": [
+   "polynesian crock pot spareribs",
+   "strawberry pie simple and southern"
+  ],
+  "pantry": {
+   "butter": 1,
+   "catsup": null,
+   "dried chive": null,
+   "flour": null,
+   "instant potato flake": 3,
+   "lean ground beef": null,
+   "mustard": null,
+   "onion": null
+  },
+  "budget": 11.0,
+  "max_minutes": 75,
+  "diet": [
+   "nut-free"
+  ],
+  "hidden": 70930,
+  "hidden_name": "burger in a bundt",
+  "dropped": [
+   "cheddar",
+   "milk"
+  ]
+ },
+ {
+  "id": 14,
+  "user": 1098582,
+  "liked": [
+   140308,
+   1811,
+   70400,
+   174324,
+   138739,
+   153441,
+   63371,
+   73712,
+   38459,
+   91820
+  ],
+  "disliked": [],
+  "liked_names": [
+   "simple bean soup with ham bone",
+   "bistro garden butternut squash soup",
+   "coney island chili dog pie low carb",
+   "stuffed cabbage low carb low fat big flavor",
+   "low carb cheeseburger soup",
+   "poverty meal",
+   "stuffed peppers quicker and healthier",
+   "ww spicy mac and cheese",
+   "creamy garlic penne pasta",
+   "grilled chicken with cherry sauce"
+  ],
+  "disliked_names": [],
+  "pantry": {
+   "dried italian herb seasoning": 3,
+   "san marzano tomato": 3
+  },
+  "budget": 5.0,
+  "max_minutes": 30,
+  "diet": [],
+  "hidden": 90101,
+  "hidden_name": "simple and delicious marinara",
+  "dropped": [
+   "balsamic vinegar",
+   "garlic clove"
+  ]
+ }
+]

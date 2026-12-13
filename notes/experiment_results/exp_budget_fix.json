@@ -1,0 +1,81 @@
+{
+ "lists before the fixes, literal reading": {
+  "feasible": 0.9217500000000003,
+  "within budget": 0.9217500000000003,
+  "within time": 1.0,
+  "pantry share used": 0.510135076035076,
+  "expiring items used": 0.6474722222222222,
+  "diet violations": 0.0,
+  "taste HR@10": 0.4
+ },
+ "lists before the fixes, dictionary": {
+  "feasible": 0.9920000000000002,
+  "within budget": 0.9920000000000002,
+  "within time": 1.0,
+  "pantry share used": 0.5238928654678654,
+  "expiring items used": 0.6634722222222221,
+  "diet violations": 0.0,
+  "taste HR@10": 0.4
+ },
+ "lists after the fixes, literal reading": {
+  "feasible": 0.9257500000000001,
+  "within budget": 0.9257500000000001,
+  "within time": 1.0,
+  "pantry share used": 0.5081938866688867,
+  "expiring items used": 0.6509722222222222,
+  "diet violations": 0.0,
+  "taste HR@10": 0.54
+ },
+ "lists after the fixes, dictionary": {
+  "feasible": 0.998,
+  "within budget": 0.998,
+  "within time": 1.0,
+  "pantry share used": 0.5214342768342768,
+  "expiring items used": 0.6669722222222221,
+  "diet violations": 0.0,
+  "taste HR@10": 0.54
+ },
+ "remaining failures": {
+  "n": 2,
+  "of": 984,
+  "reasons": {
+   "the evaluator buys an ingredient the app counts as in the pantry": 1,
+   "same ingredients, but the price rules give the original string a higher price": 1
+  },
+  "examples": [
+   {
+    "request": 18,
+    "recipe": "homemade maple syrup old fashioned",
+    "budget": 8.0,
+    "app cost": 4.98,
+    "evaluator cost": 8.23,
+    "evaluator buys": [
+     "butter flavoring",
+     "burnt sugar flavoring",
+     "maple flavoring"
+    ],
+    "app buys": [
+     "buttering",
+     "mapleing"
+    ],
+    "reason": "the evaluator buys an ingredient the app counts as in the pantry"
+   },
+   {
+    "request": 38,
+    "recipe": "spicy sicilian baked chicken",
+    "budget": 5.0,
+    "app cost": 4.98,
+    "evaluator cost": 5.72,
+    "evaluator buys": [
+     "pickled hot cherry peppers",
+     "poultry seasoning"
+    ],
+    "app buys": [
+     "pickle",
+     "poultry seasoning"
+    ],
+    "reason": "same ingredients, but the price rules give the original string a higher price"
+   }
+  ]
+ }
+}

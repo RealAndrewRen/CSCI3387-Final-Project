@@ -1,0 +1,134 @@
+[
+ {
+  "dataset":"Food.com",
+  "test users":"all test users",
+  "users":1947,
+  "targets below 4":0.068410669,
+  "pooled AUC":0.7366928094,
+  "per-user AUC":0.6101757642,
+  "per-user AUC, popularity":0.5941740669,
+  "per-user AUC, trained on picky users only":null,
+  "pooled AUC, trained on picky users only":null
+ },
+ {
+  "dataset":"Food.com",
+  "test users":"0 dislikes in first 10",
+  "users":1037,
+  "targets below 4":0.0320921117,
+  "pooled AUC":0.6765979045,
+  "per-user AUC":0.633692612,
+  "per-user AUC, popularity":0.6009102507,
+  "per-user AUC, trained on picky users only":null,
+  "pooled AUC, trained on picky users only":null
+ },
+ {
+  "dataset":"Food.com",
+  "test users":"1-2 dislikes",
+  "users":736,
+  "targets below 4":0.0865470544,
+  "pooled AUC":0.6412461224,
+  "per-user AUC":0.5979234826,
+  "per-user AUC, popularity":0.5921398552,
+  "per-user AUC, trained on picky users only":null,
+  "pooled AUC, trained on picky users only":null
+ },
+ {
+  "dataset":"Food.com",
+  "test users":"3+ dislikes (picky)",
+  "users":174,
+  "targets below 4":0.1856581532,
+  "pooled AUC":0.6323036536,
+  "per-user AUC":0.5906122526,
+  "per-user AUC, popularity":0.5842113173,
+  "per-user AUC, trained on picky users only":0.5700953788,
+  "pooled AUC, trained on picky users only":0.6238894633
+ },
+ {
+  "dataset":"Allrecipes",
+  "test users":"all test users",
+  "users":2000,
+  "targets below 4":0.1199432024,
+  "pooled AUC":0.6891939604,
+  "per-user AUC":0.630766464,
+  "per-user AUC, popularity":0.6234602061,
+  "per-user AUC, trained on picky users only":null,
+  "pooled AUC, trained on picky users only":null
+ },
+ {
+  "dataset":"Allrecipes",
+  "test users":"0 dislikes in first 10",
+  "users":852,
+  "targets below 4":0.0696363124,
+  "pooled AUC":0.6424521148,
+  "per-user AUC":0.6254981783,
+  "per-user AUC, popularity":0.6246835307,
+  "per-user AUC, trained on picky users only":null,
+  "pooled AUC, trained on picky users only":null
+ },
+ {
+  "dataset":"Allrecipes",
+  "test users":"1-2 dislikes",
+  "users":891,
+  "targets below 4":0.1303374864,
+  "pooled AUC":0.6402599724,
+  "per-user AUC":0.6269879012,
+  "per-user AUC, popularity":0.6177572123,
+  "per-user AUC, trained on picky users only":null,
+  "pooled AUC, trained on picky users only":null
+ },
+ {
+  "dataset":"Allrecipes",
+  "test users":"3+ dislikes (picky)",
+  "users":257,
+  "targets below 4":0.2242540905,
+  "pooled AUC":0.6341311409,
+  "per-user AUC":0.6515848875,
+  "per-user AUC, popularity":0.6379684328,
+  "per-user AUC, trained on picky users only":0.6315795333,
+  "pooled AUC, trained on picky users only":0.6241803427
+ },
+ {
+  "dataset":"MovieLens-1M",
+  "test users":"all test users",
+  "users":600,
+  "targets below 4":0.3403491795,
+  "pooled AUC":0.7344413358,
+  "per-user AUC":0.6938436366,
+  "per-user AUC, popularity":0.6917998125,
+  "per-user AUC, trained on picky users only":null,
+  "pooled AUC, trained on picky users only":null
+ },
+ {
+  "dataset":"MovieLens-1M",
+  "test users":"0 dislikes in first 10",
+  "users":17,
+  "targets below 4":0.1834394904,
+  "pooled AUC":0.6944444444,
+  "per-user AUC":0.7066884853,
+  "per-user AUC, popularity":0.7037785839,
+  "per-user AUC, trained on picky users only":null,
+  "pooled AUC, trained on picky users only":null
+ },
+ {
+  "dataset":"MovieLens-1M",
+  "test users":"1-2 dislikes",
+  "users":148,
+  "targets below 4":0.259872194,
+  "pooled AUC":0.7100624626,
+  "per-user AUC":0.6957607352,
+  "per-user AUC, popularity":0.6919083144,
+  "per-user AUC, trained on picky users only":null,
+  "pooled AUC, trained on picky users only":null
+ },
+ {
+  "dataset":"MovieLens-1M",
+  "test users":"3+ dislikes (picky)",
+  "users":435,
+  "targets below 4":0.3746441132,
+  "pooled AUC":0.7311238659,
+  "per-user AUC":0.6927270157,
+  "per-user AUC, popularity":0.6913208445,
+  "per-user AUC, trained on picky users only":0.693016228,
+  "pooled AUC, trained on picky users only":0.7311158381
+ }
+]

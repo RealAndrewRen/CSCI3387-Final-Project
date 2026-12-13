@@ -1,0 +1,319 @@
+{
+ "lam": 1.0,
+ "n_explained": 32,
+ "best_val_auc_direct": 0.5416666666666667,
+ "curve": [
+  [
+   16,
+   0.6778019666671753,
+   3.945154309272766,
+   0.5375000000000001
+  ],
+  [
+   32,
+   0.903881311416626,
+   4.103359937667847,
+   0.5416666666666667
+  ]
+ ],
+ "val_auc_explain": 0.5375,
+ "test": {
+  "direct": {
+   "ROC AUC": 0.0,
+   "per-user ROC AUC": 0.0,
+   "minus XGBoost CI": [
+    NaN,
+    NaN
+   ]
+  },
+  "explain": {
+   "ROC AUC": 0.0,
+   "per-user ROC AUC": 0.0,
+   "minus XGBoost CI": [
+    NaN,
+    NaN
+   ]
+  },
+  "XGBoost": {
+   "ROC AUC": 0.9666666666666667,
+   "per-user ROC AUC": 0.6666666666666666
+  }
+ },
+ "direct_table": [
+  {
+   "model": "popularity only",
+   "ROC AUC": 0.7,
+   "per-user ROC AUC": 0.333,
+   "threshold": 0.8,
+   "balanced acc": 0.5,
+   "macro F1": 0.492,
+   "disliked precision": 0.0,
+   "disliked recall": 0.0,
+   "users in per-user AUC": 1
+  },
+  {
+   "model": "user mean rating only",
+   "ROC AUC": 0.95,
+   "per-user ROC AUC": 0.5,
+   "threshold": 0.66,
+   "balanced acc": 0.5,
+   "macro F1": 0.492,
+   "disliked precision": 0.0,
+   "disliked recall": 0.0,
+   "users in per-user AUC": 1
+  },
+  {
+   "model": "XGBoost (M2)",
+   "ROC AUC": 0.967,
+   "per-user ROC AUC": 0.667,
+   "threshold": 0.63,
+   "balanced acc": 0.5,
+   "macro F1": 0.492,
+   "disliked precision": 0.0,
+   "disliked recall": 0.0,
+   "users in per-user AUC": 1
+  },
+  {
+   "model": "nanochat fine-tuned (M4)",
+   "ROC AUC": 0.0,
+   "per-user ROC AUC": 0.0,
+   "threshold": 0.66,
+   "balanced acc": 0.45,
+   "macro F1": 0.466,
+   "disliked precision": 0.0,
+   "disliked recall": 0.0,
+   "users in per-user AUC": 1
+  },
+  {
+   "model": "blend: M4 + XGBoost",
+   "ROC AUC": 0.7,
+   "per-user ROC AUC": 0.333,
+   "threshold": 0.68,
+   "balanced acc": 0.483,
+   "macro F1": 0.483,
+   "disliked precision": 0.0,
+   "disliked recall": 0.0,
+   "users in per-user AUC": 1
+  }
+ ],
+ "examples": [
+  {
+   "u": 4866,
+   "r": 37440,
+   "liked": true,
+   "p": 0.6985281119737932,
+   "why": "Yes"
+  },
+  {
+   "u": 4866,
+   "r": 173117,
+   "liked": false,
+   "p": 0.8448569135385677,
+   "why": "Yes"
+  },
+  {
+   "u": 4866,
+   "r": 128012,
+   "liked": true,
+   "p": 0.709110025531729,
+   "why": "Yes"
+  },
+  {
+   "u": 4866,
+   "r": 53526,
+   "liked": true,
+   "p": 0.7057771064597379,
+   "why": "Yes"
+  },
+  {
+   "u": 6128,
+   "r": 31990,
+   "liked": true,
+   "p": 0.7457384848563703,
+   "why": "Yes"
+  },
+  {
+   "u": 6128,
+   "r": 108693,
+   "liked": true,
+   "p": 0.7447067479365949,
+   "why": "Yes"
+  },
+  {
+   "u": 6128,
+   "r": 67197,
+   "liked": true,
+   "p": 0.7545195298336403,
+   "why": "Yes"
+  },
+  {
+   "u": 6128,
+   "r": 56036,
+   "liked": true,
+   "p": 0.726937596131179,
+   "why": "Yes"
+  },
+  {
+   "u": 6128,
+   "r": 134384,
+   "liked": true,
+   "p": 0.7823813795554342,
+   "why": "Yes"
+  },
+  {
+   "u": 6128,
+   "r": 163714,
+   "liked": true,
+   "p": 0.7120753977078489,
+   "why": "Yes"
+  },
+  {
+   "u": 6128,
+   "r": 11106,
+   "liked": true,
+   "p": 0.7118970449748737,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 53577,
+   "liked": true,
+   "p": 0.6079666593970658,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 21105,
+   "liked": true,
+   "p": 0.6085513517042264,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 106014,
+   "liked": true,
+   "p": 0.6935714681773607,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 125202,
+   "liked": true,
+   "p": 0.6580085743803682,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 116910,
+   "liked": true,
+   "p": 0.6612451676069107,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 136658,
+   "liked": true,
+   "p": 0.7273614308101091,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 1092,
+   "liked": true,
+   "p": 0.6729243153200174,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 178114,
+   "liked": true,
+   "p": 0.6600296609732177,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 90347,
+   "liked": true,
+   "p": 0.6669295114533975,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 29840,
+   "liked": true,
+   "p": 0.6454730961930134,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 52985,
+   "liked": true,
+   "p": 0.6820000604452223,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 14137,
+   "liked": true,
+   "p": 0.6106636767405208,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 16182,
+   "liked": true,
+   "p": 0.7008792150202526,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 482,
+   "liked": true,
+   "p": 0.7017036958089568,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 25810,
+   "liked": true,
+   "p": 0.6348455868805314,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 34414,
+   "liked": true,
+   "p": 0.616496248661556,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 139694,
+   "liked": true,
+   "p": 0.6268768873358189,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 118020,
+   "liked": true,
+   "p": 0.6299182387464544,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 34144,
+   "liked": true,
+   "p": 0.6648125974979241,
+   "why": "Yes"
+  },
+  {
+   "u": 8305,
+   "r": 25332,
+   "liked": true,
+   "p": 0.6213656916411228,
+   "why": "Yes"
+  }
+ ],
+ "minutes": 4.814375714461009
+}

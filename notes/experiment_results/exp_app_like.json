@@ -1,0 +1,33 @@
+{
+ "like_model": {
+  "base": {
+   "pooled_auc": 0.7366928094193432,
+   "per_user_auc": 0.6101757642452553
+  },
+  "new": {
+   "pooled_auc": 0.7411306650399425,
+   "per_user_auc": 0.6204428469315072
+  }
+ },
+ "base_equals_saved": true,
+ "validation": {
+  "app": 0.588,
+  "app_new_like_model": 0.583,
+  "diff": -0.005,
+  "diff_ci": [
+   -0.01,
+   -0.001
+  ],
+  "n": 1000
+ },
+ "test": {
+  "app": 0.54,
+  "app_new_like_model": 0.54,
+  "diff": 0.0,
+  "diff_ci": [
+   0.0,
+   0.0
+  ],
+  "n": 100
+ }
+}

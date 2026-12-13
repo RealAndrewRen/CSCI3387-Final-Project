@@ -1,0 +1,129 @@
+{
+ "name": "stage1",
+ "all_examples": false,
+ "epochs": 1,
+ "desc": false,
+ "numbers": false,
+ "lora": false,
+ "stage1": 12000,
+ "stage1_loss": [
+  3.3687735271453856,
+  2.800024355888367
+ ],
+ "stack": null,
+ "n_train": 12000,
+ "prompt_tokens": 197.568,
+ "table": [
+  {
+   "model": "popularity only",
+   "ROC AUC": 0.622,
+   "per-user ROC AUC": 0.623,
+   "threshold": 0.89,
+   "balanced acc": 0.547,
+   "macro F1": 0.535,
+   "disliked precision": 0.125,
+   "disliked recall": 0.197,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "user mean rating only",
+   "ROC AUC": 0.718,
+   "per-user ROC AUC": 0.5,
+   "threshold": 0.79,
+   "balanced acc": 0.571,
+   "macro F1": 0.566,
+   "disliked precision": 0.184,
+   "disliked recall": 0.212,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "XGBoost (M2)",
+   "ROC AUC": 0.749,
+   "per-user ROC AUC": 0.625,
+   "threshold": 0.88,
+   "balanced acc": 0.643,
+   "macro F1": 0.577,
+   "disliked precision": 0.181,
+   "disliked recall": 0.432,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "nanochat fine-tuned (M4)",
+   "ROC AUC": 0.704,
+   "per-user ROC AUC": 0.527,
+   "threshold": 0.26,
+   "balanced acc": 0.583,
+   "macro F1": 0.567,
+   "disliked precision": 0.176,
+   "disliked recall": 0.255,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "blend: M4 + XGBoost",
+   "ROC AUC": 0.747,
+   "per-user ROC AUC": 0.624,
+   "threshold": 0.75,
+   "balanced acc": 0.612,
+   "macro F1": 0.588,
+   "disliked precision": 0.206,
+   "disliked recall": 0.316,
+   "users in per-user AUC": 259
+  }
+ ],
+ "curve": [
+  [
+   2000,
+   0.7366472415924072,
+   0.5266368178573746
+  ],
+  [
+   4000,
+   0.693808566570282,
+   0.6618162351567063
+  ],
+  [
+   6000,
+   0.6859078459739685,
+   0.6891992732463824
+  ],
+  [
+   8000,
+   0.6606384644508362,
+   0.6990299136980078
+  ],
+  [
+   10000,
+   0.6401442904472351,
+   0.704448121471676
+  ],
+  [
+   12000,
+   0.6469827091693878,
+   0.7048050094088638
+  ]
+ ],
+ "ci": {
+  "xgb": [
+   0.717633201854523,
+   0.773901296808385
+  ],
+  "m4": [
+   0.67132148147001,
+   0.7367610321867505
+  ],
+  "blend": [
+   0.7153960109099888,
+   0.7745402982665294
+  ],
+  "m4_minus_xgb": [
+   -0.0625043120714715,
+   -0.027053682592827217
+  ],
+  "blend_minus_xgb": [
+   -0.005669783453211291,
+   0.0018581427606916769
+  ]
+ },
+ "w_blend": 0.25,
+ "minutes": 21.185191969076794
+}

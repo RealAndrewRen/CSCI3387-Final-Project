@@ -1,0 +1,65 @@
+{
+ "n": 2664,
+ "users": 453,
+ "disliked_share": 0.05780780780780781,
+ "years": {
+  "2018": 27,
+  "2019": 986,
+  "2020": 797,
+  "2021": 627,
+  "2022": 227
+ },
+ "all": {
+  "n": 2664,
+  "users_with_both": 53,
+  "XGBoost (Milestone 2)": {
+   "pooled_auc": 0.7703445956434004,
+   "per_user_auc": 0.6271924758953402
+  },
+  "XGBoost, improved": {
+   "pooled_auc": 0.7982809023645676,
+   "per_user_auc": 0.6690191224747974
+  },
+  "popularity": {
+   "pooled_auc": 0.5814779841672273,
+   "per_user_auc": 0.6162863981810265
+  }
+ },
+ "test users": {
+  "n": 557,
+  "users_with_both": 10,
+  "XGBoost (Milestone 2)": {
+   "pooled_auc": 0.6986084756483238,
+   "per_user_auc": 0.7363809974747475
+  },
+  "XGBoost, improved": {
+   "pooled_auc": 0.7260594560404807,
+   "per_user_auc": 0.7477130681818182
+  },
+  "popularity": {
+   "pooled_auc": 0.6605313092979127,
+   "per_user_auc": 0.6970857007575757
+  }
+ },
+ "training users": {
+  "n": 2107,
+  "users_with_both": 43,
+  "XGBoost (Milestone 2)": {
+   "pooled_auc": 0.7885697786019878,
+   "per_user_auc": 0.6017997964582689
+  },
+  "XGBoost, improved": {
+   "pooled_auc": 0.8157585444016072,
+   "per_user_auc": 0.6507182048685135
+  },
+  "popularity": {
+   "pooled_auc": 0.5615717469458137,
+   "per_user_auc": 0.5974958626981081
+  }
+ },
+ "diff_pooled": 0.027936306721167203,
+ "diff_pooled_ci": [
+  0.012540729482360994,
+  0.05293769634538756
+ ]
+}

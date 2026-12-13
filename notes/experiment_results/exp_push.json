@@ -1,0 +1,68 @@
+{
+ "like: Armand M2 features (reference)": {
+  "pooled_auc": 0.7449612957674576,
+  "per_user_auc": 0.6336273780448468,
+  "trees": 50,
+  "n_features": 32
+ },
+ "like: our pipeline features (+HUMMUS pool, reviews)": {
+  "pooled_auc": 0.7362616893766314,
+  "per_user_auc": 0.6097866730933348,
+  "trees": 43,
+  "n_features": 38
+ },
+ "like: M2 + ours": {
+  "pooled_auc": 0.748853881491613,
+  "per_user_auc": 0.6394120323098875,
+  "trees": 50,
+  "n_features": 70
+ },
+ "like: M2 + ours + authors": {
+  "pooled_auc": 0.7493514528907679,
+  "per_user_auc": 0.6382191177268508,
+  "trees": 60,
+  "n_features": 74
+ },
+ "like: M2 + ours + authors + review LSA": {
+  "pooled_auc": 0.7474968976147456,
+  "per_user_auc": 0.6446963078457314,
+  "trees": 34,
+  "n_features": 274
+ },
+ "like:   same, tuned XGBoost": {
+  "pooled_auc": 0.7520637518924113,
+  "per_user_auc": 0.6455472575460856,
+  "trees": 148,
+  "n_features": 274
+ },
+ "like: ROLLING: M2 + ours + authors + rolling stats": {
+  "pooled_auc": 0.7822356652907703,
+  "per_user_auc": 0.540020743151513,
+  "trees": 94,
+  "n_features": 82
+ },
+ "like: ROLLING: + review LSA, tuned": {
+  "pooled_auc": 0.7837516699109474,
+  "per_user_auc": 0.5492773147694092,
+  "trees": 193,
+  "n_features": 282
+ },
+ "cook: classifier, 6 negatives": {
+  "hr10_uniform": 0.5676548207742961,
+  "ndcg10_uniform": 0.39008620544881956,
+  "hr10_popular": 0.11494017269210074,
+  "ndcg10_popular": 0.052488510138577645
+ },
+ "cook: classifier + authors, 6 negatives": {
+  "hr10_uniform": 0.5818237720669246,
+  "ndcg10_uniform": 0.40240657193082713,
+  "hr10_popular": 0.12357477772938072,
+  "ndcg10_popular": 0.05744378126997927
+ },
+ "cook: XGBRanker (pairwise) + authors": {
+  "hr10_uniform": 0.5370878065028568,
+  "ndcg10_uniform": 0.3239019067321787,
+  "hr10_popular": 7.686592021317481e-05,
+  "ndcg10_popular": 2.4248498049070853e-05
+ }
+}

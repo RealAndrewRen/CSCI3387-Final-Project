@@ -1,0 +1,36 @@
+{
+ "model": "claude-opus-5-5",
+ "variant": "claude_plain",
+ "test_users": 600,
+ "test_examples": 12218,
+ "missing_examples": 0,
+ "disliked_pct": 6.989687346537895,
+ "per_user_users": 259,
+ "val_users_answered": 0,
+ "roc_auc": {
+  "llm": 0.7044273505964437,
+  "xgb": 0.7487875142093814,
+  "blend": null
+ },
+ "per_user": {
+  "llm": 0.5574179321204603,
+  "xgb": 0.6251635097987337,
+  "blend": null
+ },
+ "llm_minus_xgb_ci": [
+  -0.06306420334558574,
+  -0.02550783651652963
+ ],
+ "blend_minus_xgb_ci": null,
+ "per_user_llm_minus_xgb": -0.06774557767827322,
+ "per_user_llm_minus_xgb_ci": [
+  -0.10444596022262287,
+  -0.03094815161550573
+ ],
+ "w_blend": NaN,
+ "mean_p_liked": 0.8337636395635339,
+ "mean_p_disliked": 0.7579976580796254,
+ "tokens_in": 1648465,
+ "tokens_out": 300249,
+ "minutes": 81.98097486893336
+}

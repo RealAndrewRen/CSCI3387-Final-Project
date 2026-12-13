@@ -1,0 +1,37 @@
+{
+ "baseline": {
+  "cook_hr10_uniform": 0.5652719772476876,
+  "cook_hr10_popular": 0.0912654692664429,
+  "liked_hr10_cook_x_like": 0.5544706950136142,
+  "like_per_user_auc": 0.6047510981065709,
+  "like_per_user_auc_popularity": 0.5941740669207225
+ },
+ "+ hybrid BPR score": {
+  "cook_hr10_uniform": 0.5676291988008917,
+  "cook_hr10_popular": 0.09487816751646212,
+  "liked_hr10_cook_x_like": 0.5551582826810418,
+  "like_per_user_auc": 0.608725981860836,
+  "like_per_user_auc_popularity": 0.5941740669207225
+ },
+ "+ recent history + season": {
+  "cook_hr10_uniform": 0.5671680032796126,
+  "cook_hr10_popular": 0.09167542084091317,
+  "liked_hr10_cook_x_like": 0.5553233037212244,
+  "like_per_user_auc": 0.6068771427589628,
+  "like_per_user_auc_popularity": 0.5941740669207225
+ },
+ "+ all of the above": {
+  "cook_hr10_uniform": 0.5662968561838633,
+  "cook_hr10_popular": 0.09418637423454354,
+  "liked_hr10_cook_x_like": 0.5536455898127011,
+  "like_per_user_auc": 0.5995890224107318,
+  "like_per_user_auc_popularity": 0.5941740669207225
+ },
+ "label = 5 stars vs <= 4": {
+  "cook_hr10_uniform": 0.567065515385995,
+  "cook_hr10_popular": 0.09205975044197905,
+  "liked_hr10_cook_x_like": 0.5319727422907489,
+  "like_per_user_auc": 0.6233467475137249,
+  "like_per_user_auc_popularity": 0.5999568996874396
+ }
+}

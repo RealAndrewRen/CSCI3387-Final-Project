@@ -1,0 +1,42 @@
+{
+ "baseline (pool = all other users)": {
+  "train_targets": 158242,
+  "cook_hr10_uniform": 0.5652719772476876,
+  "cook_hr10_popular": 0.0912654692664429,
+  "liked_hr10_cook_x_like": 0.5544706950136142,
+  "like_per_user_auc": 0.6047510981065709,
+  "like_per_user_auc_popularity": 0.5941740669207225
+ },
+ "control: pool = users with <= 5 ratings": {
+  "train_targets": 158242,
+  "cook_hr10_uniform": 0.5517435752901688,
+  "cook_hr10_popular": 0.08755028312280612,
+  "liked_hr10_cook_x_like": 0.5407464451717594,
+  "like_per_user_auc": 0.6060789379384098,
+  "like_per_user_auc_popularity": 0.5860432100362896
+ },
+ "idea 3: + users with 6-10 ratings as training": {
+  "train_targets": 185694,
+  "cook_hr10_uniform": 0.5497706833380307,
+  "cook_hr10_popular": 0.08757590509621051,
+  "liked_hr10_cook_x_like": 0.5375835419015924,
+  "like_per_user_auc": 0.6045544006320667,
+  "like_per_user_auc_popularity": 0.5860432100362896
+ },
+ "HUMMUS: bigger pool": {
+  "train_targets": 158242,
+  "cook_hr10_uniform": 0.5640933664710857,
+  "cook_hr10_popular": 0.10679238514950422,
+  "liked_hr10_cook_x_like": 0.5507852251162023,
+  "like_per_user_auc": 0.5943102464367033,
+  "like_per_user_auc_popularity": 0.5559794657998923
+ },
+ "HUMMUS: bigger pool + extra training users (>= 6)": {
+  "train_targets": 201993,
+  "cook_hr10_uniform": 0.544492556816726,
+  "cook_hr10_popular": 0.09697916933562223,
+  "liked_hr10_cook_x_like": 0.5331554773233588,
+  "like_per_user_auc": 0.5896969927204873,
+  "like_per_user_auc_popularity": 0.5573240903633028
+ }
+}

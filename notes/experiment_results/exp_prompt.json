@@ -1,0 +1,115 @@
+{
+ "table": [
+  {
+   "model": "popularity only",
+   "ROC AUC": 0.622,
+   "per-user ROC AUC": 0.623,
+   "threshold": 0.89,
+   "balanced acc": 0.547,
+   "macro F1": 0.535,
+   "disliked precision": 0.125,
+   "disliked recall": 0.197,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "user mean rating only",
+   "ROC AUC": 0.718,
+   "per-user ROC AUC": 0.5,
+   "threshold": 0.79,
+   "balanced acc": 0.571,
+   "macro F1": 0.566,
+   "disliked precision": 0.184,
+   "disliked recall": 0.212,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "XGBoost (M2)",
+   "ROC AUC": 0.749,
+   "per-user ROC AUC": 0.625,
+   "threshold": 0.88,
+   "balanced acc": 0.643,
+   "macro F1": 0.577,
+   "disliked precision": 0.181,
+   "disliked recall": 0.432,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "nanochat fine-tuned (M4)",
+   "ROC AUC": 0.734,
+   "per-user ROC AUC": 0.623,
+   "threshold": 0.38,
+   "balanced acc": 0.631,
+   "macro F1": 0.574,
+   "disliked precision": 0.177,
+   "disliked recall": 0.402,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "blend: M4 + XGBoost",
+   "ROC AUC": 0.748,
+   "per-user ROC AUC": 0.626,
+   "threshold": 0.71,
+   "balanced acc": 0.647,
+   "macro F1": 0.582,
+   "disliked precision": 0.186,
+   "disliked recall": 0.438,
+   "users in per-user AUC": 259
+  }
+ ],
+ "curve": [
+  [
+   2000,
+   0.7055766382217408,
+   0.5547336318214263
+  ],
+  [
+   4000,
+   0.6919262399673461,
+   0.6209038998118227
+  ],
+  [
+   6000,
+   0.6910478687286377,
+   0.6949581467782753
+  ],
+  [
+   8000,
+   0.6603261842727661,
+   0.7122023230160274
+  ],
+  [
+   10000,
+   0.6320440125465393,
+   0.7227954058789177
+  ],
+  [
+   12000,
+   0.6330409483909607,
+   0.7246122899227825
+  ]
+ ],
+ "ci": {
+  "xgb": [
+   0.717633201854523,
+   0.773901296808385
+  ],
+  "m4_numbers": [
+   0.7009336593765672,
+   0.7629507279443338
+  ],
+  "blend": [
+   0.7161358261233447,
+   0.7744940525940133
+  ],
+  "m4_numbers_minus_xgb": [
+   -0.025174948810399143,
+   -0.004453860283009562
+  ],
+  "blend_minus_xgb": [
+   -0.004785670945472145,
+   0.0033513741737686126
+  ]
+ },
+ "w_blend": 0.45,
+ "minutes": 34.93085088729858
+}

@@ -1,0 +1,1001 @@
+{
+ "stats": {
+  "cleaned_names": 7993,
+  "cleaned_matched": 0.8092080570499187,
+  "cleaned_matched_uses": 0.9450553152623709,
+  "original_strings": 13627,
+  "original_matched": 0.7471196888530124,
+  "original_matched_uses": 0.9231073077667143
+ },
+ "roots": {
+  "meat": [
+   "mammalian meat food product",
+   "processed meat food product",
+   "animal seafood product",
+   "poultry meat food product",
+   "fish food product",
+   "shellfish food product",
+   "animal food product",
+   "piece of animal meat"
+  ],
+  "dairy": [
+   "cheese food product",
+   "dairy food product",
+   "milk or milk based food product",
+   "mammalian milk product",
+   "26490 - milk and dairy products (efsa foodex2)",
+   "27310 - cheese (efsa foodex2)"
+  ],
+  "egg": [
+   "avian egg food product",
+   "egg food product",
+   "animal egg",
+   "chicken egg material",
+   "29480 - eggs and egg products (efsa foodex2)"
+  ],
+  "honey": [
+   "honey food product"
+  ],
+  "gluten": [
+   "wheat food product",
+   "rye food product",
+   "barley food product",
+   "gluten refined food product",
+   "wheat based bakery food product",
+   "wheat bread food product",
+   "multi-component wheat food product",
+   "spelt food product",
+   "whole wheat food product"
+  ],
+  "nut": [
+   "almond food product",
+   "black walnut food product",
+   "brazil nut food product",
+   "cashew nut food product",
+   "chestnut food product",
+   "english walnut food product",
+   "peanut food product",
+   "pecan nut food product",
+   "walnut food product",
+   "hazelnut food product",
+   "pine nut food product",
+   "pistachio nut food product",
+   "macadamia nut food product",
+   "hickory nut food product",
+   "10660 - peanuts (fresh seeds) (efsa foodex2)",
+   "11180 - tree nuts (efsa foodex2)",
+   "11190 - almonds and similar- (efsa foodex2)",
+   "11200 - almonds (efsa foodex2)",
+   "11210 - almonds sweet (efsa foodex2)",
+   "11280 - brazil nuts and similar- (efsa foodex2)",
+   "11290 - brazil nuts (efsa foodex2)",
+   "11300 - cashew nuts and similar- (efsa foodex2)",
+   "11310 - cashew nuts (efsa foodex2)",
+   "11410 - hazelnuts and similar- (efsa foodex2)",
+   "11420 - hazelnuts (efsa foodex2)",
+   "11450 - macadamias and similar- (efsa foodex2)",
+   "11460 - macadamias (efsa foodex2)",
+   "11470 - macadamia integrifolia (efsa foodex2)",
+   "11480 - macadamia tetraphylla (efsa foodex2)",
+   "11490 - pecans and similar- (efsa foodex2)",
+   "11500 - pecans (efsa foodex2)",
+   "11630 - pistachios and similar- (efsa foodex2)",
+   "11640 - pistachios (efsa foodex2)",
+   "11650 - walnuts and similar- (efsa foodex2)",
+   "11660 - walnuts (efsa foodex2)",
+   "11800 - peanuts and similar- (efsa foodex2)",
+   "11810 - peanuts (efsa foodex2)",
+   "43050 - macadamia flavour (efsa foodex2)"
+  ]
+ },
+ "comparison": {
+  "meat": {
+   "rules": 0.45819426135248087,
+   "foodon": 0.3233388494656831,
+   "both": 0.32144279583765745,
+   "only_rules": 0.13675146551482345,
+   "only_foodon": 0.0018960536280256922
+  },
+  "dairy": {
+   "rules": 0.6284969006815696,
+   "foodon": 0.599023925055395,
+   "both": 0.5969932404005273,
+   "only_rules": 0.03150366028104227,
+   "only_foodon": 0.002030684654867753
+  },
+  "egg": {
+   "rules": 0.30067595994726953,
+   "foodon": 0.036109163324264434,
+   "both": 0.03605867668919867,
+   "only_rules": 0.2646172832580708,
+   "only_foodon": 5.048663506577287e-05
+  },
+  "honey": {
+   "rules": 0.04615600370235324,
+   "foodon": 0.043760693349788236,
+   "both": 0.0437494740975514,
+   "only_rules": 0.00240652960480184,
+   "only_foodon": 1.1219252236838415e-05
+  },
+  "gluten": {
+   "rules": 0.5616189380977757,
+   "foodon": 0.3078731102572014,
+   "both": 0.306543628867136,
+   "only_rules": 0.25507530923063976,
+   "only_foodon": 0.0013294813900653522
+  },
+  "nut": {
+   "rules": 0.17360670911283763,
+   "foodon": 0.11197935657588422,
+   "both": 0.1119456988191737,
+   "only_rules": 0.06166101029366393,
+   "only_foodon": 3.3657756710515246e-05
+  }
+ },
+ "examples": {
+  "meat": {
+   "only_foodon": [
+    [
+     "cheddar cheese soup",
+     "cheese soup",
+     144
+    ],
+    [
+     "condensed cheddar cheese soup",
+     "cheese soup",
+     117
+    ],
+    [
+     "guinness stout",
+     "stout (fish, food product)",
+     85
+    ],
+    [
+     "brie round",
+     "ground round",
+     43
+    ],
+    [
+     "broccoli cheese soup",
+     "cheese soup",
+     23
+    ],
+    [
+     "mortadella",
+     "mortadella",
+     23
+    ],
+    [
+     "prime rib roast",
+     "beef prime rib roast",
+     22
+    ],
+    [
+     "filet mignon",
+     "filet mignon (North America)",
+     20
+    ],
+    [
+     "fiesta nacho cheese soup",
+     "cheese soup",
+     17
+    ],
+    [
+     "campbell's cheddar cheese soup",
+     "cheese soup",
+     15
+    ],
+    [
+     "vegetarian bacon",
+     "bacon (fried)",
+     14
+    ],
+    [
+     "cheese soup",
+     "cheese soup",
+     12
+    ]
+   ],
+   "only_rules": [
+    [
+     "chicken broth",
+     "chicken broth",
+     6332
+    ],
+    [
+     "worcestershire sauce",
+     "worcestershire sauce",
+     6221
+    ],
+    [
+     "boneless skinless chicken breasts",
+     null,
+     3207
+    ],
+    [
+     "chicken stock",
+     "broth or stock",
+     3177
+    ],
+    [
+     "chicken breasts",
+     null,
+     2136
+    ],
+    [
+     "beef broth",
+     "beef broth",
+     1605
+    ],
+    [
+     "boneless skinless chicken breast halves",
+     null,
+     1488
+    ],
+    [
+     "fish sauce",
+     "fish sauce (phillipine)",
+     974
+    ],
+    [
+     "pork chops",
+     null,
+     869
+    ],
+    [
+     "salmon fillets",
+     null,
+     855
+    ],
+    [
+     "low sodium chicken broth",
+     "chicken broth",
+     826
+    ],
+    [
+     "ground turkey",
+     "wild turkey",
+     754
+    ]
+   ]
+  },
+  "dairy": {
+   "only_foodon": [
+    [
+     "instant vanilla pudding",
+     "pudding (instant)",
+     378
+    ],
+    [
+     "vanilla instant pudding mix",
+     "pudding mix (powdered)",
+     295
+    ],
+    [
+     "instant chocolate pudding mix",
+     "chocolate pudding mix",
+     251
+    ],
+    [
+     "vanilla pudding mix",
+     "vanilla pudding mix",
+     125
+    ],
+    [
+     "sugar-free instant vanilla pudding mix",
+     "vanilla pudding mix",
+     88
+    ],
+    [
+     "instant pistachio pudding mix",
+     "pudding mix (powdered)",
+     74
+    ],
+    [
+     "rice milk",
+     "cow milk (raw)",
+     69
+    ],
+    [
+     "instant pudding mix",
+     "pudding mix (powdered)",
+     58
+    ],
+    [
+     "french vanilla instant pudding",
+     "pudding (instant)",
+     56
+    ],
+    [
+     "instant lemon pudding",
+     "pudding (instant)",
+     54
+    ],
+    [
+     "instant lemon pudding mix",
+     "pudding mix (powdered)",
+     50
+    ],
+    [
+     "instant butterscotch pudding mix",
+     "pudding mix (powdered)",
+     49
+    ]
+   ],
+   "only_rules": [
+    [
+     "margarine",
+     "margarine (us cfr)",
+     4240
+    ],
+    [
+     "cream of mushroom soup",
+     "cream of mushroom soup",
+     1845
+    ],
+    [
+     "cream of chicken soup",
+     "cream of chicken soup (condensed)",
+     1318
+    ],
+    [
+     "cool whip",
+     null,
+     1067
+    ],
+    [
+     "pesto sauce",
+     "pesto sauce",
+     508
+    ],
+    [
+     "white chocolate chips",
+     "38900 - fries (finger chips) (efsa foodex2)",
+     476
+    ],
+    [
+     "whipped topping",
+     "cream product analog (us cfr)",
+     456
+    ],
+    [
+     "milk chocolate chips",
+     "38900 - fries (finger chips) (efsa foodex2)",
+     398
+    ],
+    [
+     "cream of celery soup",
+     "cream of celery soup (condensed, canned)",
+     394
+    ],
+    [
+     "ranch dressing",
+     "dressing (unstandardized)",
+     385
+    ],
+    [
+     "condensed cream of mushroom soup",
+     "cream of mushroom soup",
+     355
+    ],
+    [
+     "white chocolate",
+     "30410 - white chocolate (efsa foodex2)",
+     322
+    ]
+   ]
+  },
+  "egg": {
+   "only_foodon": [
+    [
+     "spinach souffle",
+     "souffl\u00e9",
+     12
+    ],
+    [
+     "frozen corn souffle",
+     "souffl\u00e9",
+     1
+    ]
+   ],
+   "only_rules": [
+    [
+     "eggs",
+     "039  eggs (pe) (ccpr)",
+     25636
+    ],
+    [
+     "egg",
+     "egg (without shell)",
+     13428
+    ],
+    [
+     "mayonnaise",
+     "mayonnaise (low sodium)",
+     6967
+    ],
+    [
+     "egg whites",
+     null,
+     2351
+    ],
+    [
+     "egg yolks",
+     null,
+     1549
+    ],
+    [
+     "egg noodles",
+     "01750 - pasta and similar products (efsa foodex2)",
+     586
+    ],
+    [
+     "egg substitute",
+     "egg product analog (us cfr)",
+     543
+    ],
+    [
+     "light mayonnaise",
+     "mayonnaise (low sodium)",
+     436
+    ],
+    [
+     "low-fat mayonnaise",
+     "mayonnaise (low sodium)",
+     297
+    ],
+    [
+     "wide egg noodles",
+     "01750 - pasta and similar products (efsa foodex2)",
+     284
+    ],
+    [
+     "fat-free mayonnaise",
+     "mayonnaise (low sodium)",
+     234
+    ],
+    [
+     "egg beaters egg substitute",
+     "egg product analog (us cfr)",
+     169
+    ]
+   ]
+  },
+  "honey": {
+   "only_foodon": [
+    [
+     "mead",
+     "mead",
+     2
+    ]
+   ],
+   "only_rules": [
+    [
+     "honey mustard",
+     "mustard (reconstituted from powder)",
+     200
+    ],
+    [
+     "honey dijon mustard",
+     "mustard (reconstituted from powder)",
+     40
+    ],
+    [
+     "honey-roasted ham",
+     "ham (canned)",
+     34
+    ],
+    [
+     "honey mustard dressing",
+     "dressing (unstandardized)",
+     32
+    ],
+    [
+     "honey roasted peanuts",
+     "10660 - peanuts (fresh seeds) (efsa foodex2)",
+     22
+    ],
+    [
+     "honey graham crackers",
+     null,
+     19
+    ],
+    [
+     "honey-roasted peanuts",
+     "10660 - peanuts (fresh seeds) (efsa foodex2)",
+     17
+    ],
+    [
+     "honey bunches of oats cereal",
+     "cereal (precooked)",
+     12
+    ],
+    [
+     "honey nut cheerios",
+     null,
+     10
+    ],
+    [
+     "teddy grahams honey graham snacks",
+     "50192100 - snacks (gs1 gpc)",
+     8
+    ],
+    [
+     "honey-wheat bread",
+     "whole wheat bread",
+     7
+    ],
+    [
+     "honey-baked ham",
+     "ham (canned)",
+     6
+    ]
+   ]
+  },
+  "gluten": {
+   "only_foodon": [
+    [
+     "gluten-free flour",
+     "00 white wheat flour",
+     96
+    ],
+    [
+     "toast",
+     "toast",
+     89
+    ],
+    [
+     "almond flour",
+     "00 white wheat flour",
+     81
+    ],
+    [
+     "gluten",
+     "gluten",
+     50
+    ],
+    [
+     "melba toast",
+     "melba toast (unsalted)",
+     23
+    ],
+    [
+     "farina",
+     "farina (cooked)",
+     20
+    ],
+    [
+     "garbanzo flour",
+     "00 white wheat flour",
+     14
+    ],
+    [
+     "powdered soy protein concentrate",
+     "soy protein concentrate",
+     13
+    ],
+    [
+     "teff flour",
+     "00 white wheat flour",
+     8
+    ],
+    [
+     "besan flour",
+     "00 white wheat flour",
+     7
+    ],
+    [
+     "soybean oil",
+     "soybean oil (partly hydrogenated)",
+     6
+    ],
+    [
+     "soy oil",
+     "soybean oil",
+     6
+    ]
+   ],
+   "only_rules": [
+    [
+     "soy sauce",
+     "soy sauce (proteolytic fermentation)",
+     7043
+    ],
+    [
+     "breadcrumbs",
+     "breadcrumbs",
+     2174
+    ],
+    [
+     "cream of mushroom soup",
+     "cream of mushroom soup",
+     1845
+    ],
+    [
+     "flour tortillas",
+     null,
+     1401
+    ],
+    [
+     "cream of chicken soup",
+     "cream of chicken soup (condensed)",
+     1318
+    ],
+    [
+     "rolled oats",
+     "rolled oats (cooked)",
+     1250
+    ],
+    [
+     "beer",
+     "beer (draft)",
+     999
+    ],
+    [
+     "spaghetti",
+     "spaghetti (canned)",
+     895
+    ],
+    [
+     "pasta",
+     "01780 - fresh pasta (efsa foodex2)",
+     894
+    ],
+    [
+     "elbow macaroni",
+     "macaroni (enriched with fortified protein)",
+     858
+    ],
+    [
+     "spaghetti sauce",
+     "spaghetti sauce (italian-style)",
+     837
+    ],
+    [
+     "dry breadcrumbs",
+     "breadcrumbs",
+     832
+    ]
+   ]
+  },
+  "nut": {
+   "only_foodon": [
+    [
+     "macadamias",
+     "11460 - macadamias (efsa foodex2)",
+     12
+    ],
+    [
+     "coconuts",
+     "11390 - coconuts (efsa foodex2)",
+     7
+    ],
+    [
+     "acorns",
+     "11430 - acorns (efsa foodex2)",
+     1
+    ]
+   ],
+   "only_rules": [
+    [
+     "walnuts",
+     "walnut tree",
+     4622
+    ],
+    [
+     "nuts",
+     "nuts (mixed)",
+     2066
+    ],
+    [
+     "almond extract",
+     null,
+     1488
+    ],
+    [
+     "pine nuts",
+     "nuts (mixed)",
+     1287
+    ],
+    [
+     "coconut",
+     "coconut palm plant",
+     1235
+    ],
+    [
+     "peanut oil",
+     "peanut oil",
+     1184
+    ],
+    [
+     "coconut milk",
+     "coconut milk (unpasteurized)",
+     1170
+    ],
+    [
+     "flaked coconut",
+     "coconut flakes",
+     700
+    ],
+    [
+     "pesto sauce",
+     "pesto sauce",
+     508
+    ],
+    [
+     "pecan halves",
+     null,
+     496
+    ],
+    [
+     "cashews",
+     null,
+     443
+    ],
+    [
+     "shredded coconut",
+     "coconut palm plant",
+     425
+    ]
+   ]
+  }
+ },
+ "audit": {
+  "random": {
+   "meat": {
+    "rules": {
+     "tp": 44,
+     "fp": 1,
+     "fn": 0,
+     "correct": 0.99
+    },
+    "foodon": {
+     "tp": 31,
+     "fp": 0,
+     "fn": 13,
+     "correct": 0.87
+    },
+    "either": {
+     "tp": 44,
+     "fp": 1,
+     "fn": 0,
+     "correct": 0.99
+    },
+    "n_true": 44
+   },
+   "dairy": {
+    "rules": {
+     "tp": 75,
+     "fp": 0,
+     "fn": 1,
+     "correct": 0.99
+    },
+    "foodon": {
+     "tp": 72,
+     "fp": 0,
+     "fn": 4,
+     "correct": 0.96
+    },
+    "either": {
+     "tp": 75,
+     "fp": 0,
+     "fn": 1,
+     "correct": 0.99
+    },
+    "n_true": 76
+   },
+   "egg": {
+    "rules": {
+     "tp": 35,
+     "fp": 0,
+     "fn": 3,
+     "correct": 0.97
+    },
+    "foodon": {
+     "tp": 7,
+     "fp": 0,
+     "fn": 31,
+     "correct": 0.69
+    },
+    "either": {
+     "tp": 35,
+     "fp": 0,
+     "fn": 3,
+     "correct": 0.97
+    },
+    "n_true": 38
+   },
+   "honey": {
+    "rules": {
+     "tp": 7,
+     "fp": 0,
+     "fn": 0,
+     "correct": 1.0
+    },
+    "foodon": {
+     "tp": 7,
+     "fp": 0,
+     "fn": 0,
+     "correct": 1.0
+    },
+    "either": {
+     "tp": 7,
+     "fp": 0,
+     "fn": 0,
+     "correct": 1.0
+    },
+    "n_true": 7
+   },
+   "gluten": {
+    "rules": {
+     "tp": 57,
+     "fp": 2,
+     "fn": 3,
+     "correct": 0.95
+    },
+    "foodon": {
+     "tp": 28,
+     "fp": 0,
+     "fn": 32,
+     "correct": 0.68
+    },
+    "either": {
+     "tp": 57,
+     "fp": 2,
+     "fn": 3,
+     "correct": 0.95
+    },
+    "n_true": 60
+   },
+   "nut": {
+    "rules": {
+     "tp": 16,
+     "fp": 0,
+     "fn": 0,
+     "correct": 1.0
+    },
+    "foodon": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 6,
+     "correct": 0.94
+    },
+    "either": {
+     "tp": 16,
+     "fp": 0,
+     "fn": 0,
+     "correct": 1.0
+    },
+    "n_true": 16
+   }
+  },
+  "disagree": {
+   "meat": {
+    "rules": {
+     "tp": 51,
+     "fp": 0,
+     "fn": 0,
+     "correct": 1.0
+    },
+    "foodon": {
+     "tp": 27,
+     "fp": 1,
+     "fn": 24,
+     "correct": 0.75
+    },
+    "either": {
+     "tp": 51,
+     "fp": 1,
+     "fn": 0,
+     "correct": 0.99
+    },
+    "n_true": 51
+   },
+   "dairy": {
+    "rules": {
+     "tp": 64,
+     "fp": 0,
+     "fn": 1,
+     "correct": 0.99
+    },
+    "foodon": {
+     "tp": 60,
+     "fp": 0,
+     "fn": 5,
+     "correct": 0.95
+    },
+    "either": {
+     "tp": 64,
+     "fp": 0,
+     "fn": 1,
+     "correct": 0.99
+    },
+    "n_true": 65
+   },
+   "egg": {
+    "rules": {
+     "tp": 41,
+     "fp": 0,
+     "fn": 3,
+     "correct": 0.97
+    },
+    "foodon": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 42,
+     "correct": 0.58
+    },
+    "either": {
+     "tp": 41,
+     "fp": 0,
+     "fn": 3,
+     "correct": 0.97
+    },
+    "n_true": 44
+   },
+   "honey": {
+    "rules": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 0,
+     "correct": 1.0
+    },
+    "foodon": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 1,
+     "correct": 0.99
+    },
+    "either": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 0,
+     "correct": 1.0
+    },
+    "n_true": 4
+   },
+   "gluten": {
+    "rules": {
+     "tp": 68,
+     "fp": 3,
+     "fn": 3,
+     "correct": 0.94
+    },
+    "foodon": {
+     "tp": 26,
+     "fp": 0,
+     "fn": 45,
+     "correct": 0.55
+    },
+    "either": {
+     "tp": 69,
+     "fp": 3,
+     "fn": 2,
+     "correct": 0.95
+    },
+    "n_true": 71
+   },
+   "nut": {
+    "rules": {
+     "tp": 26,
+     "fp": 0,
+     "fn": 0,
+     "correct": 1.0
+    },
+    "foodon": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 14,
+     "correct": 0.86
+    },
+    "either": {
+     "tp": 26,
+     "fp": 0,
+     "fn": 0,
+     "correct": 1.0
+    },
+    "n_true": 26
+   }
+  }
+ }
+}

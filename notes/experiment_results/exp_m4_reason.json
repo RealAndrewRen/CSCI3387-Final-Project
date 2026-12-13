@@ -1,0 +1,406 @@
+{
+ "lam": 1.0,
+ "n_explained": 12000,
+ "best_val_auc_direct": 0.6736422036207902,
+ "curve": [
+  [
+   2000,
+   0.7077619976997376,
+   3.1923573493957518,
+   0.510560638504964
+  ],
+  [
+   4000,
+   0.7073817214965821,
+   2.6131828193664552,
+   0.537895010057751
+  ],
+  [
+   6000,
+   0.7031625075340271,
+   2.4959903807640074,
+   0.5659756018428396
+  ],
+  [
+   8000,
+   0.7001410789489746,
+   2.3979080266952515,
+   0.6062066056712737
+  ],
+  [
+   10000,
+   0.6949192001819611,
+   2.326285011291504,
+   0.6425605087275322
+  ],
+  [
+   12000,
+   0.678480544090271,
+   2.3047077226638795,
+   0.6736422036207902
+  ]
+ ],
+ "val_auc_explain": 0.5238790474336513,
+ "test": {
+  "direct": {
+   "ROC AUC": 0.6880982572023737,
+   "per-user ROC AUC": 0.5334411990111783,
+   "minus XGBoost CI": [
+    -0.08883567849954961,
+    -0.036346082852085085
+   ]
+  },
+  "explain": {
+   "ROC AUC": 0.5310478074069311,
+   "per-user ROC AUC": 0.5189568828075809,
+   "minus XGBoost CI": [
+    -0.24786353420219423,
+    -0.18471474028352694
+   ]
+  },
+  "XGBoost": {
+   "ROC AUC": 0.7487875142093814,
+   "per-user ROC AUC": 0.6251635097987337
+  }
+ },
+ "direct_table": [
+  {
+   "model": "popularity only",
+   "ROC AUC": 0.622,
+   "per-user ROC AUC": 0.623,
+   "threshold": 0.89,
+   "balanced acc": 0.547,
+   "macro F1": 0.535,
+   "disliked precision": 0.125,
+   "disliked recall": 0.197,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "user mean rating only",
+   "ROC AUC": 0.718,
+   "per-user ROC AUC": 0.5,
+   "threshold": 0.79,
+   "balanced acc": 0.571,
+   "macro F1": 0.566,
+   "disliked precision": 0.184,
+   "disliked recall": 0.212,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "XGBoost (M2)",
+   "ROC AUC": 0.749,
+   "per-user ROC AUC": 0.625,
+   "threshold": 0.88,
+   "balanced acc": 0.643,
+   "macro F1": 0.577,
+   "disliked precision": 0.181,
+   "disliked recall": 0.432,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "nanochat fine-tuned (M4)",
+   "ROC AUC": 0.688,
+   "per-user ROC AUC": 0.533,
+   "threshold": 0.49,
+   "balanced acc": 0.604,
+   "macro F1": 0.569,
+   "disliked precision": 0.172,
+   "disliked recall": 0.326,
+   "users in per-user AUC": 259
+  },
+  {
+   "model": "blend: M4 + XGBoost",
+   "ROC AUC": 0.749,
+   "per-user ROC AUC": 0.629,
+   "threshold": 0.83,
+   "balanced acc": 0.64,
+   "macro F1": 0.583,
+   "disliked precision": 0.189,
+   "disliked recall": 0.415,
+   "users in per-user AUC": 259
+  }
+ ],
+ "examples": [
+  {
+   "u": 6,
+   "r": 125682,
+   "liked": true,
+   "p": 0.7929853516960564,
+   "why": "The user frequently awards 5 stars to sweet baked goods, including baked goods like muffins and cakes, and sweet baked goods like cookies and cakes."
+  },
+  {
+   "u": 6,
+   "r": 19434,
+   "liked": true,
+   "p": 0.9944412914755644,
+   "why": "The user consistently awards 4 and 5 stars to sweet baked goods, making this recipe a great fit for their tastes."
+  },
+  {
+   "u": 6,
+   "r": 143641,
+   "liked": true,
+   "p": 0.9767306829474022,
+   "why": "The user frequently awards 5 stars to this peanut butter, brown sugar, and maple syrup, making this peanut butter, brown sugar, and maple syrup a great match for their peanut butter, brown sugar, and maple syrup."
+  },
+  {
+   "u": 6,
+   "r": 107650,
+   "liked": true,
+   "p": 0.9522624373263381,
+   "why": "The user consistently awards 4 and 5 stars to sweet baked goods, making this a great fit for their tastes."
+  },
+  {
+   "u": 6,
+   "r": 64914,
+   "liked": false,
+   "p": 0.9976225436442492,
+   "why": "The user consistently awards 4 and 5 stars to sweet baked goods, making this cinnamon cookie recipe a great match."
+  },
+  {
+   "u": 6,
+   "r": 1627,
+   "liked": false,
+   "p": 0.9979120486071211,
+   "why": "The user frequently awards 5 stars to lemon muffins, making this a strong favorite."
+  },
+  {
+   "u": 6,
+   "r": 4119,
+   "liked": true,
+   "p": 0.9970663624160279,
+   "why": "The user consistently awards 4 and 5 stars to sweet baked goods, making this a strong favorite."
+  },
+  {
+   "u": 6,
+   "r": 114449,
+   "liked": false,
+   "p": 0.9953090116337495,
+   "why": "The user consistently awards 4 and 5 stars to sweet baked goods, making this sweet baked goods recipe a great fit for their tastes."
+  },
+  {
+   "u": 24,
+   "r": 26450,
+   "liked": true,
+   "p": 0.9992384328897874,
+   "why": "The user consistently awards 5 stars to this savory meatloaf recipe, making this a strong favorite."
+  },
+  {
+   "u": 24,
+   "r": 15346,
+   "liked": true,
+   "p": 0.9995400842279023,
+   "why": "The user consistently awards 5 stars to this chicken and noodle recipe, making this a strong favorite."
+  },
+  {
+   "u": 24,
+   "r": 12144,
+   "liked": true,
+   "p": 0.97999916611507,
+   "why": "The user consistently awards 5 stars to hearty, savory, and flavorful dishes, making this simple, comforting, and flavorful stew a great fit for their tastes."
+  },
+  {
+   "u": 24,
+   "r": 42444,
+   "liked": true,
+   "p": 0.9980276802158481,
+   "why": "The user consistently awards 5 stars to this hearty, comforting, and flavorful beef pasta soup, making this a great match for their tastes."
+  },
+  {
+   "u": 24,
+   "r": 164989,
+   "liked": true,
+   "p": 0.9982281896621009,
+   "why": "The user consistently awards 5 stars to this curry powder and turmeric and spice and egg and toast recipe, making this a strong match."
+  },
+  {
+   "u": 24,
+   "r": 97986,
+   "liked": true,
+   "p": 0.9974999792934756,
+   "why": "The user consistently awards 5 stars to chicken teriyaki, making this chicken dish a great match for their tastes."
+  },
+  {
+   "u": 24,
+   "r": 102490,
+   "liked": true,
+   "p": 0.9958702288159477,
+   "why": "The user consistently awards 5 stars to this Spanish steak recipe, making this a strong match for their tastes."
+  },
+  {
+   "u": 24,
+   "r": 79465,
+   "liked": true,
+   "p": 0.9991626571647275,
+   "why": "The user consistently awards 5 stars to this garlic mashed potatoes recipe, making this a strong favorite."
+  },
+  {
+   "u": 24,
+   "r": 61758,
+   "liked": true,
+   "p": 0.9789106704218394,
+   "why": "The user frequently awards 5 stars to this hearty, comforting, and flavorful dish, making this a great fit for their tastes."
+  },
+  {
+   "u": 24,
+   "r": 146508,
+   "liked": true,
+   "p": 0.9975175910500478,
+   "why": "The user consistently awards 5 stars to this seafood cake recipe, making it a great fit for their tastes."
+  },
+  {
+   "u": 24,
+   "r": 102582,
+   "liked": true,
+   "p": 0.9686148596604611,
+   "why": "The user consistently awards 4 and 5 stars to savory, savory, and savory dishes, making this simple, savory, and savory pork dish a great fit."
+  },
+  {
+   "u": 24,
+   "r": 109450,
+   "liked": true,
+   "p": 0.9958886807764706,
+   "why": "The user frequently awards 5 stars to this seasoned pork tenderloin recipe, making this a strong favorite."
+  },
+  {
+   "u": 24,
+   "r": 91887,
+   "liked": true,
+   "p": 0.9978531100622706,
+   "why": "The user consistently awards 5 stars to this beef curry recipe, making this a strong match for their tastes."
+  },
+  {
+   "u": 24,
+   "r": 46831,
+   "liked": true,
+   "p": 0.9968649778818263,
+   "why": "The user consistently awards 5 stars to this goat stew recipe, making this a strong match for their tastes."
+  },
+  {
+   "u": 48,
+   "r": 78616,
+   "liked": true,
+   "p": 0.9967610269279682,
+   "why": "The user consistently awards 5 stars to sweet, savory, and savory baked goods, making this sweet, savory, and savory baked goods a great fit for their tastes."
+  },
+  {
+   "u": 48,
+   "r": 88599,
+   "liked": true,
+   "p": 0.9991611905695353,
+   "why": "The user consistently awards 5 stars to uncle bill's whipped shortbread cookies, making this a strong favorite."
+  },
+  {
+   "u": 48,
+   "r": 167288,
+   "liked": true,
+   "p": 0.9948091225624704,
+   "why": "The user frequently awards 5 stars to this recipe, especially when compared to their previous favorites, making this a strong favorite."
+  },
+  {
+   "u": 48,
+   "r": 8506,
+   "liked": true,
+   "p": 0.9969266031387548,
+   "why": "The user consistently awards 5 stars to curry rice, making this a strong favorite among their regulars."
+  },
+  {
+   "u": 48,
+   "r": 65849,
+   "liked": true,
+   "p": 0.9987419107477297,
+   "why": "The user consistently awards 5 stars to this vegetarian meatloaf recipe, making this a great fit for their tastes."
+  },
+  {
+   "u": 48,
+   "r": 159632,
+   "liked": true,
+   "p": 0.9984390045112043,
+   "why": "The user consistently awards 5 stars to this salmon fillet recipe, making this a great match for their preferences."
+  },
+  {
+   "u": 48,
+   "r": 123912,
+   "liked": true,
+   "p": 0.9610060287413802,
+   "why": "The user frequently awards 5 stars to this simple, yet flavorful, rice recipe, making this a great fit for their tastes."
+  },
+  {
+   "u": 48,
+   "r": 37089,
+   "liked": true,
+   "p": 0.9958336607874808,
+   "why": "The user consistently awards 5 stars to this recipe, making it a strong fit for their tastes."
+  },
+  {
+   "u": 48,
+   "r": 104502,
+   "liked": true,
+   "p": 0.9946586165275273,
+   "why": "The user consistently awards 5 stars to this simple, yet flavorful, pasta bake, making this a great match for their tastes."
+  },
+  {
+   "u": 48,
+   "r": 177512,
+   "liked": true,
+   "p": 0.9973203438066364,
+   "why": "The user consistently awards 5 stars to this chicken dish, making this a strong match for their taste profile."
+  },
+  {
+   "u": 48,
+   "r": 36212,
+   "liked": true,
+   "p": 0.9953532296066713,
+   "why": "The user consistently awards 5 stars to this sweet, savory, and hearty recipe, making this a great fit for their tastes."
+  },
+  {
+   "u": 48,
+   "r": 155561,
+   "liked": true,
+   "p": 0.998180959274816,
+   "why": "The user frequently awards 5 stars to this green lentils spread recipe, making this a strong favorite."
+  },
+  {
+   "u": 48,
+   "r": 53617,
+   "liked": true,
+   "p": 0.9977647603949559,
+   "why": "The user consistently awards 5 stars to this cauliflower paprikash recipe, making this a strong match for their taste preferences."
+  },
+  {
+   "u": 48,
+   "r": 58358,
+   "liked": true,
+   "p": 0.9833762697769503,
+   "why": "The user frequently awards 5 stars to sweet, savory, and savory dishes, making this recipe a great fit for their tastes."
+  },
+  {
+   "u": 48,
+   "r": 142968,
+   "liked": true,
+   "p": 0.9869317369656191,
+   "why": "The user consistently awards 5 stars to this simple, yet flavorful, pasta dish, making this a great fit for their tastes."
+  },
+  {
+   "u": 48,
+   "r": 1078,
+   "liked": true,
+   "p": 0.9866706575089264,
+   "why": "The user frequently awards 5 stars to sweet, sweet, and sweet desserts, making this sweet, sweet, and sweet recipe a great fit."
+  },
+  {
+   "u": 48,
+   "r": 7350,
+   "liked": true,
+   "p": 0.9888615181907953,
+   "why": "The user consistently awards 5 stars to sweet, savory, and savory dishes, making this sweet, savory, and savory dish a great fit for their tastes."
+  },
+  {
+   "u": 48,
+   "r": 50598,
+   "liked": true,
+   "p": 0.9988677190407393,
+   "why": "The user frequently awards 5 stars to this chicken recipe, making this a strong favorite."
+  }
+ ],
+ "minutes": 87.00192293723424
+}

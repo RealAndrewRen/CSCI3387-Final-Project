@@ -1,0 +1,68 @@
+# Group B final project: constraint-aware recipe recommendation
+
+- **Colab notebook (one Run all):** {COLAB_URL}
+- **Repository with the notebook, code and data links:** {REPO_URL}
+- **Report:** `report.pdf` at the root of the submission zip.
+
+The project predicts whether a person will like a Food.com recipe from their first ten ratings, and recommends recipes
+that meet hard limits (time, budget, diet, pantry) while ranking high on predicted liking. The report explains every
+part; this folder holds everything behind it.
+
+## Running it
+
+**The notebook.** Open the Colab link, choose *Runtime → Change runtime type → T4 GPU*, then *Runtime → Run all*. It
+downloads all data and the pretrained model itself and needs no sign-in, keys or uploads. A full run takes about
+{RUNTIME} on a T4 (an estimate; our own run took {LOCAL} on a faster laptop GPU). The first part (data, baselines B1-B4,
+M1-M4, the model comparison and the quantity-aware evaluator) ends about {PART1} into the run. `notebook.ipynb` in this
+folder is the same notebook with the outputs of our own complete run, made from empty caches before submitting, so it
+shows what Run all produces. Peak memory was {PEAK} GB, within the 12.7 GB of a free Colab session.
+
+**The app.** `python app/recipe_app_bundle/recipe_app.py` starts the recipe app (Gradio) in the browser with the models
+the notebook trained. It needs Python 3.10 or later with numpy, pandas, scipy, scikit-learn, xgboost, joblib and gradio
+(we used gradio 6.32, xgboost 3.4, scikit-learn 1.9, pandas 3.1, numpy 2.5).
+
+**The experiments.** The scripts in `code/src/exp_*.py` produced the report's experiment tables. They were run from the
+project folder with the same packages plus PyTorch and transformers, and each one's docstring says what it tests and
+which result file it writes; the result files are in `notes/experiment_results/`.
+
+**The report.** `report_source/report.tex` is the report as one LaTeX file; it compiles with pdflatex (run it three
+times) with `figures/` next to it.
+
+## What is where
+
+```
+project_folder/
+  notebook.ipynb          copy of the Colab notebook, with the outputs of a complete run
+  data_links.txt          direct download links for every dataset and the pretrained model
+  code/
+    FILES.md              one line on every code file
+    src/                  notebook sections (*_cells.py), the app (recipe_app.py), the experiments (exp_*.py), helpers
+    build_notebook.py     assembles our sections into a notebook; src/merge_notebook.py adds the team's cells
+    report_scripts/       turn the results into the report's tables and numbers
+    b6_claude_single_prompt/   baseline B6: what Claude Code built on its own from one prompt
+    team_notebooks/       the team's Milestone 2 and Milestone 3 notebooks
+  data/                   the small data files we made (evaluator requests, audit labels, parsed Reddit requests)
+  notes/
+    ai_chats/             the complete Claude Code chats of the project
+    experiment_results/   the result file of every experiment
+    presentation/         the video's slides and speaking script
+  report_source/          the report's LaTeX source and figures
+  app/recipe_app_bundle/  the saved app with its trained models
+```
+
+## Who wrote what, and the use of AI
+
+| Part | Where | Written by |
+|---|---|---|
+| Data loading, the shared split and features; M2 XGBoost | first notebook sections; `code/team_notebooks/` | the team (Milestone 2 code; M2 by Armand Koochekzadeh), with Colab Gemini for data-cleaning bug fixes |
+| Baselines B1-B4, M1 logistic regression and the comparison of all models | notebook sections *Baseline Models*, *M1 - Logistic Regression* and *Model Evaluation and Comparison* | Rou Jing Chan, with ChatGPT for checking dependencies and style |
+| M3 neural network (the Milestone 3 network) | notebook section *M3 - Neural Network* | Ethan Soroko |
+| The quantity-aware evaluator and the three-recipe pilot | notebook section *Quantity-Aware Evaluator* | Armand Koochekzadeh, with ChatGPT for developing and troubleshooting; Claude was the comparison system in the pilot |
+| M4, the improved M3, the improved XGBoost and content risk, the recommender and its evaluation, the further experiments, choice prediction, the app, the Reddit test, baselines B5 and B6, the evaluator on 1,000 requests, the merged notebook and this package | notebook sections *M4* and *M3, Improved* and every section after *Quantity-Aware Evaluator*; everything in `code/src/`, `code/build_notebook.py`, `code/report_scripts/` | Claude Code (Anthropic, Opus 5.5) at Andrew Ren's direction: he chose what to build and test and checked the results, and Claude Code wrote the code (the improved M3 rewrites Ethan Soroko's network). Each of these files says so at its top. |
+| Baseline B6 | `code/b6_claude_single_prompt/` | Claude Code on its own, from the single prompt in `PROMPT.md`; nobody edited it |
+
+The complete Claude Code chats (every prompt and every reply, with tool output left out) are in `notes/ai_chats/`; its
+README lists the sessions and what was removed (an API key, e-mail addresses, file paths). The report's Appendix B
+lists every use of AI by every member, with links to the shared chats. Large language models were also part of some
+methods being tested, not assistants: Gemini and Claude in baseline B5, Claude in the evaluator comparison, Gemini as
+the recipe critic and as the teacher of M4's explanations.

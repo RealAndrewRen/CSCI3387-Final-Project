@@ -1,0 +1,26 @@
+{
+ "recipes": 178265,
+ "flagged": 4602,
+ "flagged_pct": 2.581549939696519,
+ "over_2000_kcal": 4390,
+ "over_120_g_protein": 719,
+ "servings_unknown_flagged_pct": 86.7883528900478,
+ "servings_unknown_others_pct": 33.38016733558674,
+ "protein60_feasible_before": 3048,
+ "protein60_feasible_after": 2382,
+ "protein60_flagged_before": 656,
+ "protein60_top5_before": [
+  "caf lattes salsa chicken chili",
+  "crispy fried tacos or tacos dorados",
+  "manda s macho nachos",
+  "azteca tortilla chip soup",
+  "absolute best chicken quesadillas"
+ ],
+ "protein60_top5_after": [
+  "caf lattes salsa chicken chili",
+  "manda s macho nachos",
+  "azteca tortilla chip soup",
+  "absolute best chicken quesadillas",
+  "surprisingly superb weeknight taco salad"
+ ]
+}

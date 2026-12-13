@@ -1,0 +1,77 @@
+{
+ "MovieLens-1M": {
+  "users": 3000,
+  "test_targets": 24801,
+  "liked_share": 0.6587744066806914,
+  "base": {
+   "pooled_auc": 0.7344413321693017,
+   "per_user_auc": 0.6938436366231097
+  },
+  "new": {
+   "pooled_auc": 0.7350197646891163,
+   "per_user_auc": 0.6940124422302028
+  },
+  "popularity_per_user_auc": 0.691799812489345,
+  "popularity_pooled_auc": 0.7097318138646246,
+  "diff_pooled": 0.0005784325198145979,
+  "diff_pooled_ci": [
+   -0.0011528170865422321,
+   0.0024261910672728746
+  ],
+  "diff_per_user": 0.00016880560709309884,
+  "diff_per_user_ci": [
+   -0.0020744891243652105,
+   0.0026393560261775495
+  ]
+ },
+ "Allrecipes": {
+  "users": 10000,
+  "test_targets": 35917,
+  "liked_share": 0.8793062036782872,
+  "base": {
+   "pooled_auc": 0.6891939714113016,
+   "per_user_auc": 0.6307664640060813
+  },
+  "new": {
+   "pooled_auc": 0.6927376699447959,
+   "per_user_auc": 0.63143768486185
+  },
+  "popularity_per_user_auc": 0.6234602060762441,
+  "popularity_pooled_auc": 0.6157889915525099,
+  "diff_pooled": 0.003543698533494344,
+  "diff_pooled_ci": [
+   0.0006946978642945746,
+   0.006091563405428812
+  ],
+  "diff_per_user": 0.0006712208557687502,
+  "diff_per_user_ci": [
+   -0.007117982406491206,
+   0.008029289753003606
+  ]
+ },
+ "Food.com": {
+  "users": 9738,
+  "test_targets": 39029,
+  "liked_share": 0.934597584034146,
+  "base": {
+   "pooled_auc": 0.7364994247440706,
+   "per_user_auc": 0.6047510981065709
+  },
+  "new": {
+   "pooled_auc": 0.7406476849206514,
+   "per_user_auc": 0.6203874984188967
+  },
+  "popularity_per_user_auc": 0.5941740669207225,
+  "popularity_pooled_auc": 0.5855589129748874,
+  "diff_pooled": 0.004148260176580765,
+  "diff_pooled_ci": [
+   -0.0018724199984994662,
+   0.009249424499609358
+  ],
+  "diff_per_user": 0.015636400312325795,
+  "diff_per_user_ci": [
+   0.0013696146955492333,
+   0.028174386930754327
+  ]
+ }
+}

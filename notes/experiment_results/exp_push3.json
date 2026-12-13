@@ -1,0 +1,18 @@
+{
+ "like rolling: previous best (rolling stats, taste, authors, time)": {
+  "pooled_auc": 0.7839984082989309,
+  "per_user_auc": 0.5377153046142135
+ },
+ "like rolling: + quality from all users before that day": {
+  "pooled_auc": 0.786717974612924,
+  "per_user_auc": 0.5469112747224565
+ },
+ "like rolling: + quality + recent-weighted user mean": {
+  "pooled_auc": 0.7871176767921805,
+  "per_user_auc": 0.539997907662189
+ },
+ "like rolling:   same, deeper and slower XGBoost": {
+  "pooled_auc": 0.7865634965836421,
+  "per_user_auc": 0.5429049460432774
+ }
+}

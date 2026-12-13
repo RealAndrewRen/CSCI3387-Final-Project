@@ -1,0 +1,53 @@
+{
+ "model": "gemini-3.8-flash",
+ "n": 500,
+ "ratings": 23917.0,
+ "auc": {
+  "content model": 0.6255199242354912,
+  "LLM critic": 0.551176526868391,
+  "both": 0.6181869070498154
+ },
+ "diffs": {
+  "LLM critic - content model": [
+   -0.07434339736710016,
+   -0.11961938478027924,
+   -0.03229428424151082
+  ],
+  "both - content model": [
+   -0.007333017185675805,
+   -0.02213011746076867,
+   0.005922444446319877
+  ]
+ },
+ "spearman_llm_content": 0.20154656952438268,
+ "tokens_in": 189320.0,
+ "tokens_out": 27806.0,
+ "top_problems": {
+  "missing ingredient quantities": 108,
+  "no ingredient quantities provided": 74,
+  "missing ingredient measurements": 31,
+  "no ingredient measurements provided": 30,
+  "no ingredient quantities or measurements provided": 19,
+  "no ingredient quantities listed": 13,
+  "no ingredient quantities or measurements": 10,
+  "missing ingredient quantities and measurements": 8,
+  "no ingredient quantities specified": 8,
+  "no ingredient quantities or ratios provided": 7,
+  "missing all ingredient quantities": 4,
+  "no ingredient quantities or measurements listed": 4,
+  "vague cooking times": 4,
+  "no ingredient quantities or proportions provided": 3,
+  "vague cooking instructions": 3,
+  "raw onions may stay crunchy": 2,
+  "missing ingredient measurements and quantities": 2,
+  "unsoaked cashews may blend up gritty": 2,
+  "vague cooking times and temperatures": 2,
+  "unspecified banana preparation": 2,
+  "lacks specific cooking times": 2,
+  "missing instructions for cooking the pasta": 2,
+  "vague cooking times and heat levels": 2,
+  "no salt included in recipe": 2,
+  "vague mixing instructions": 2
+ },
+ "minutes": 35.493450144926705
+}

@@ -1,0 +1,2848 @@
+{
+ "best": {
+  "learned": "learned",
+  "taste_weight": 0.05,
+  "popularity_share": 0.1,
+  "val HR@10": 0.588
+ },
+ "current": {
+  "learned": "learned",
+  "taste_weight": 0.5,
+  "popularity_share": 0.0
+ },
+ "table": [
+  {
+   "preference term": "learned P(choose) x P(like) alone",
+   "validation HR@10": 0.578,
+   "test HR@10": 0.53
+  },
+  {
+   "preference term": "P(choose) alone",
+   "validation HR@10": 0.579,
+   "test HR@10": 0.54
+  },
+  {
+   "preference term": "P(like) alone",
+   "validation HR@10": 0.213,
+   "test HR@10": 0.22
+  },
+  {
+   "preference term": "popularity alone",
+   "validation HR@10": 0.553,
+   "test HR@10": 0.48
+  },
+  {
+   "preference term": "similarity to the named recipes alone",
+   "validation HR@10": 0.236,
+   "test HR@10": 0.29
+  },
+  {
+   "preference term": "previous mix (taste 0.5, no popularity)",
+   "validation HR@10": 0.412,
+   "test HR@10": 0.4
+  },
+  {
+   "preference term": "chosen mix",
+   "validation HR@10": 0.588,
+   "test HR@10": 0.54
+  }
+ ],
+ "diffs": {
+  "chosen minus popularity, test": {
+   "mean": 0.06,
+   "low": 0.0,
+   "high": 0.12
+  },
+  "chosen minus previous, test": {
+   "mean": 0.14,
+   "low": 0.04,
+   "high": 0.23
+  },
+  "chosen minus popularity, validation": {
+   "mean": 0.035,
+   "low": 0.016,
+   "high": 0.055
+  },
+  "chosen minus previous, validation": {
+   "mean": 0.176,
+   "low": 0.147,
+   "high": 0.206
+  }
+ },
+ "n_val": 1000,
+ "n_test": 100,
+ "grid": [
+  {
+   "learned": "learned",
+   "taste_weight": 0.0,
+   "popularity_share": 0.0,
+   "val HR@10": 0.578
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.0,
+   "popularity_share": 0.1,
+   "val HR@10": 0.581
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.0,
+   "popularity_share": 0.2,
+   "val HR@10": 0.577
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.0,
+   "popularity_share": 0.3,
+   "val HR@10": 0.582
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.0,
+   "popularity_share": 0.4,
+   "val HR@10": 0.578
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.0,
+   "popularity_share": 0.5,
+   "val HR@10": 0.575
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.0,
+   "popularity_share": 0.6,
+   "val HR@10": 0.577
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.0,
+   "popularity_share": 0.7,
+   "val HR@10": 0.568
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.0,
+   "popularity_share": 0.8,
+   "val HR@10": 0.562
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.0,
+   "popularity_share": 0.9,
+   "val HR@10": 0.563
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.0,
+   "popularity_share": 1.0,
+   "val HR@10": 0.553
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.05,
+   "popularity_share": 0.0,
+   "val HR@10": 0.58
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.05,
+   "popularity_share": 0.1,
+   "val HR@10": 0.588
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.05,
+   "popularity_share": 0.2,
+   "val HR@10": 0.586
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.05,
+   "popularity_share": 0.3,
+   "val HR@10": 0.587
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.05,
+   "popularity_share": 0.4,
+   "val HR@10": 0.583
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.05,
+   "popularity_share": 0.5,
+   "val HR@10": 0.581
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.05,
+   "popularity_share": 0.6,
+   "val HR@10": 0.577
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.05,
+   "popularity_share": 0.7,
+   "val HR@10": 0.571
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.05,
+   "popularity_share": 0.8,
+   "val HR@10": 0.563
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.05,
+   "popularity_share": 0.9,
+   "val HR@10": 0.562
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.05,
+   "popularity_share": 1.0,
+   "val HR@10": 0.559
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.1,
+   "popularity_share": 0.0,
+   "val HR@10": 0.575
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.1,
+   "popularity_share": 0.1,
+   "val HR@10": 0.576
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.1,
+   "popularity_share": 0.2,
+   "val HR@10": 0.581
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.1,
+   "popularity_share": 0.3,
+   "val HR@10": 0.577
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.1,
+   "popularity_share": 0.4,
+   "val HR@10": 0.585
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.1,
+   "popularity_share": 0.5,
+   "val HR@10": 0.584
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.1,
+   "popularity_share": 0.6,
+   "val HR@10": 0.583
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.1,
+   "popularity_share": 0.7,
+   "val HR@10": 0.578
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.1,
+   "popularity_share": 0.8,
+   "val HR@10": 0.571
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.1,
+   "popularity_share": 0.9,
+   "val HR@10": 0.561
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.1,
+   "popularity_share": 1.0,
+   "val HR@10": 0.558
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.15,
+   "popularity_share": 0.0,
+   "val HR@10": 0.558
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.15,
+   "popularity_share": 0.1,
+   "val HR@10": 0.569
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.15,
+   "popularity_share": 0.2,
+   "val HR@10": 0.568
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.15,
+   "popularity_share": 0.3,
+   "val HR@10": 0.57
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.15,
+   "popularity_share": 0.4,
+   "val HR@10": 0.573
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.15,
+   "popularity_share": 0.5,
+   "val HR@10": 0.571
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.15,
+   "popularity_share": 0.6,
+   "val HR@10": 0.572
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.15,
+   "popularity_share": 0.7,
+   "val HR@10": 0.574
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.15,
+   "popularity_share": 0.8,
+   "val HR@10": 0.57
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.15,
+   "popularity_share": 0.9,
+   "val HR@10": 0.564
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.15,
+   "popularity_share": 1.0,
+   "val HR@10": 0.556
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.2,
+   "popularity_share": 0.0,
+   "val HR@10": 0.533
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.2,
+   "popularity_share": 0.1,
+   "val HR@10": 0.544
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.2,
+   "popularity_share": 0.2,
+   "val HR@10": 0.547
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.2,
+   "popularity_share": 0.3,
+   "val HR@10": 0.553
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.2,
+   "popularity_share": 0.4,
+   "val HR@10": 0.555
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.2,
+   "popularity_share": 0.5,
+   "val HR@10": 0.558
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.2,
+   "popularity_share": 0.6,
+   "val HR@10": 0.562
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.2,
+   "popularity_share": 0.7,
+   "val HR@10": 0.561
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.2,
+   "popularity_share": 0.8,
+   "val HR@10": 0.56
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.2,
+   "popularity_share": 0.9,
+   "val HR@10": 0.546
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.2,
+   "popularity_share": 1.0,
+   "val HR@10": 0.539
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.25,
+   "popularity_share": 0.0,
+   "val HR@10": 0.507
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.25,
+   "popularity_share": 0.1,
+   "val HR@10": 0.521
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.25,
+   "popularity_share": 0.2,
+   "val HR@10": 0.529
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.25,
+   "popularity_share": 0.3,
+   "val HR@10": 0.54
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.25,
+   "popularity_share": 0.4,
+   "val HR@10": 0.536
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.25,
+   "popularity_share": 0.5,
+   "val HR@10": 0.537
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.25,
+   "popularity_share": 0.6,
+   "val HR@10": 0.539
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.25,
+   "popularity_share": 0.7,
+   "val HR@10": 0.534
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.25,
+   "popularity_share": 0.8,
+   "val HR@10": 0.537
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.25,
+   "popularity_share": 0.9,
+   "val HR@10": 0.532
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.25,
+   "popularity_share": 1.0,
+   "val HR@10": 0.519
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.3,
+   "popularity_share": 0.0,
+   "val HR@10": 0.489
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.3,
+   "popularity_share": 0.1,
+   "val HR@10": 0.503
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.3,
+   "popularity_share": 0.2,
+   "val HR@10": 0.51
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.3,
+   "popularity_share": 0.3,
+   "val HR@10": 0.519
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.3,
+   "popularity_share": 0.4,
+   "val HR@10": 0.52
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.3,
+   "popularity_share": 0.5,
+   "val HR@10": 0.522
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.3,
+   "popularity_share": 0.6,
+   "val HR@10": 0.518
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.3,
+   "popularity_share": 0.7,
+   "val HR@10": 0.514
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.3,
+   "popularity_share": 0.8,
+   "val HR@10": 0.514
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.3,
+   "popularity_share": 0.9,
+   "val HR@10": 0.515
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.3,
+   "popularity_share": 1.0,
+   "val HR@10": 0.507
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.35,
+   "popularity_share": 0.0,
+   "val HR@10": 0.468
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.35,
+   "popularity_share": 0.1,
+   "val HR@10": 0.484
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.35,
+   "popularity_share": 0.2,
+   "val HR@10": 0.493
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.35,
+   "popularity_share": 0.3,
+   "val HR@10": 0.499
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.35,
+   "popularity_share": 0.4,
+   "val HR@10": 0.505
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.35,
+   "popularity_share": 0.5,
+   "val HR@10": 0.506
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.35,
+   "popularity_share": 0.6,
+   "val HR@10": 0.511
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.35,
+   "popularity_share": 0.7,
+   "val HR@10": 0.506
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.35,
+   "popularity_share": 0.8,
+   "val HR@10": 0.5
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.35,
+   "popularity_share": 0.9,
+   "val HR@10": 0.501
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.35,
+   "popularity_share": 1.0,
+   "val HR@10": 0.496
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.4,
+   "popularity_share": 0.0,
+   "val HR@10": 0.455
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.4,
+   "popularity_share": 0.1,
+   "val HR@10": 0.463
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.4,
+   "popularity_share": 0.2,
+   "val HR@10": 0.467
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.4,
+   "popularity_share": 0.3,
+   "val HR@10": 0.484
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.4,
+   "popularity_share": 0.4,
+   "val HR@10": 0.487
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.4,
+   "popularity_share": 0.5,
+   "val HR@10": 0.49
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.4,
+   "popularity_share": 0.6,
+   "val HR@10": 0.491
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.4,
+   "popularity_share": 0.7,
+   "val HR@10": 0.494
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.4,
+   "popularity_share": 0.8,
+   "val HR@10": 0.489
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.4,
+   "popularity_share": 0.9,
+   "val HR@10": 0.482
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.4,
+   "popularity_share": 1.0,
+   "val HR@10": 0.477
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.45,
+   "popularity_share": 0.0,
+   "val HR@10": 0.435
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.45,
+   "popularity_share": 0.1,
+   "val HR@10": 0.447
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.45,
+   "popularity_share": 0.2,
+   "val HR@10": 0.46
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.45,
+   "popularity_share": 0.3,
+   "val HR@10": 0.46
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.45,
+   "popularity_share": 0.4,
+   "val HR@10": 0.462
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.45,
+   "popularity_share": 0.5,
+   "val HR@10": 0.47
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.45,
+   "popularity_share": 0.6,
+   "val HR@10": 0.47
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.45,
+   "popularity_share": 0.7,
+   "val HR@10": 0.468
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.45,
+   "popularity_share": 0.8,
+   "val HR@10": 0.469
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.45,
+   "popularity_share": 0.9,
+   "val HR@10": 0.466
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.45,
+   "popularity_share": 1.0,
+   "val HR@10": 0.459
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.5,
+   "popularity_share": 0.0,
+   "val HR@10": 0.412
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.5,
+   "popularity_share": 0.1,
+   "val HR@10": 0.425
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.5,
+   "popularity_share": 0.2,
+   "val HR@10": 0.434
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.5,
+   "popularity_share": 0.3,
+   "val HR@10": 0.448
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.5,
+   "popularity_share": 0.4,
+   "val HR@10": 0.451
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.5,
+   "popularity_share": 0.5,
+   "val HR@10": 0.451
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.5,
+   "popularity_share": 0.6,
+   "val HR@10": 0.45
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.5,
+   "popularity_share": 0.7,
+   "val HR@10": 0.453
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.5,
+   "popularity_share": 0.8,
+   "val HR@10": 0.453
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.5,
+   "popularity_share": 0.9,
+   "val HR@10": 0.451
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.5,
+   "popularity_share": 1.0,
+   "val HR@10": 0.447
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.55,
+   "popularity_share": 0.0,
+   "val HR@10": 0.4
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.55,
+   "popularity_share": 0.1,
+   "val HR@10": 0.408
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.55,
+   "popularity_share": 0.2,
+   "val HR@10": 0.42
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.55,
+   "popularity_share": 0.3,
+   "val HR@10": 0.426
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.55,
+   "popularity_share": 0.4,
+   "val HR@10": 0.431
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.55,
+   "popularity_share": 0.5,
+   "val HR@10": 0.438
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.55,
+   "popularity_share": 0.6,
+   "val HR@10": 0.437
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.55,
+   "popularity_share": 0.7,
+   "val HR@10": 0.436
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.55,
+   "popularity_share": 0.8,
+   "val HR@10": 0.436
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.55,
+   "popularity_share": 0.9,
+   "val HR@10": 0.436
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.55,
+   "popularity_share": 1.0,
+   "val HR@10": 0.429
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.6,
+   "popularity_share": 0.0,
+   "val HR@10": 0.377
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.6,
+   "popularity_share": 0.1,
+   "val HR@10": 0.39
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.6,
+   "popularity_share": 0.2,
+   "val HR@10": 0.401
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.6,
+   "popularity_share": 0.3,
+   "val HR@10": 0.41
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.6,
+   "popularity_share": 0.4,
+   "val HR@10": 0.416
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.6,
+   "popularity_share": 0.5,
+   "val HR@10": 0.42
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.6,
+   "popularity_share": 0.6,
+   "val HR@10": 0.421
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.6,
+   "popularity_share": 0.7,
+   "val HR@10": 0.427
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.6,
+   "popularity_share": 0.8,
+   "val HR@10": 0.424
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.6,
+   "popularity_share": 0.9,
+   "val HR@10": 0.428
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.6,
+   "popularity_share": 1.0,
+   "val HR@10": 0.418
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.65,
+   "popularity_share": 0.0,
+   "val HR@10": 0.363
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.65,
+   "popularity_share": 0.1,
+   "val HR@10": 0.371
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.65,
+   "popularity_share": 0.2,
+   "val HR@10": 0.38
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.65,
+   "popularity_share": 0.3,
+   "val HR@10": 0.385
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.65,
+   "popularity_share": 0.4,
+   "val HR@10": 0.391
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.65,
+   "popularity_share": 0.5,
+   "val HR@10": 0.398
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.65,
+   "popularity_share": 0.6,
+   "val HR@10": 0.406
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.65,
+   "popularity_share": 0.7,
+   "val HR@10": 0.402
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.65,
+   "popularity_share": 0.8,
+   "val HR@10": 0.406
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.65,
+   "popularity_share": 0.9,
+   "val HR@10": 0.4
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.65,
+   "popularity_share": 1.0,
+   "val HR@10": 0.4
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.7,
+   "popularity_share": 0.0,
+   "val HR@10": 0.347
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.7,
+   "popularity_share": 0.1,
+   "val HR@10": 0.355
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.7,
+   "popularity_share": 0.2,
+   "val HR@10": 0.361
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.7,
+   "popularity_share": 0.3,
+   "val HR@10": 0.368
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.7,
+   "popularity_share": 0.4,
+   "val HR@10": 0.375
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.7,
+   "popularity_share": 0.5,
+   "val HR@10": 0.376
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.7,
+   "popularity_share": 0.6,
+   "val HR@10": 0.382
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.7,
+   "popularity_share": 0.7,
+   "val HR@10": 0.385
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.7,
+   "popularity_share": 0.8,
+   "val HR@10": 0.388
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.7,
+   "popularity_share": 0.9,
+   "val HR@10": 0.389
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.7,
+   "popularity_share": 1.0,
+   "val HR@10": 0.387
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.75,
+   "popularity_share": 0.0,
+   "val HR@10": 0.337
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.75,
+   "popularity_share": 0.1,
+   "val HR@10": 0.341
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.75,
+   "popularity_share": 0.2,
+   "val HR@10": 0.345
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.75,
+   "popularity_share": 0.3,
+   "val HR@10": 0.353
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.75,
+   "popularity_share": 0.4,
+   "val HR@10": 0.356
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.75,
+   "popularity_share": 0.5,
+   "val HR@10": 0.362
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.75,
+   "popularity_share": 0.6,
+   "val HR@10": 0.359
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.75,
+   "popularity_share": 0.7,
+   "val HR@10": 0.368
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.75,
+   "popularity_share": 0.8,
+   "val HR@10": 0.366
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.75,
+   "popularity_share": 0.9,
+   "val HR@10": 0.363
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.75,
+   "popularity_share": 1.0,
+   "val HR@10": 0.364
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.8,
+   "popularity_share": 0.0,
+   "val HR@10": 0.311
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.8,
+   "popularity_share": 0.1,
+   "val HR@10": 0.312
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.8,
+   "popularity_share": 0.2,
+   "val HR@10": 0.312
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.8,
+   "popularity_share": 0.3,
+   "val HR@10": 0.324
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.8,
+   "popularity_share": 0.4,
+   "val HR@10": 0.328
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.8,
+   "popularity_share": 0.5,
+   "val HR@10": 0.335
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.8,
+   "popularity_share": 0.6,
+   "val HR@10": 0.339
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.8,
+   "popularity_share": 0.7,
+   "val HR@10": 0.341
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.8,
+   "popularity_share": 0.8,
+   "val HR@10": 0.339
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.8,
+   "popularity_share": 0.9,
+   "val HR@10": 0.338
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.8,
+   "popularity_share": 1.0,
+   "val HR@10": 0.339
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.85,
+   "popularity_share": 0.0,
+   "val HR@10": 0.289
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.85,
+   "popularity_share": 0.1,
+   "val HR@10": 0.291
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.85,
+   "popularity_share": 0.2,
+   "val HR@10": 0.294
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.85,
+   "popularity_share": 0.3,
+   "val HR@10": 0.296
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.85,
+   "popularity_share": 0.4,
+   "val HR@10": 0.295
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.85,
+   "popularity_share": 0.5,
+   "val HR@10": 0.296
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.85,
+   "popularity_share": 0.6,
+   "val HR@10": 0.299
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.85,
+   "popularity_share": 0.7,
+   "val HR@10": 0.296
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.85,
+   "popularity_share": 0.8,
+   "val HR@10": 0.305
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.85,
+   "popularity_share": 0.9,
+   "val HR@10": 0.308
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.85,
+   "popularity_share": 1.0,
+   "val HR@10": 0.308
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.9,
+   "popularity_share": 0.0,
+   "val HR@10": 0.271
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.9,
+   "popularity_share": 0.1,
+   "val HR@10": 0.271
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.9,
+   "popularity_share": 0.2,
+   "val HR@10": 0.27
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.9,
+   "popularity_share": 0.3,
+   "val HR@10": 0.269
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.9,
+   "popularity_share": 0.4,
+   "val HR@10": 0.271
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.9,
+   "popularity_share": 0.5,
+   "val HR@10": 0.275
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.9,
+   "popularity_share": 0.6,
+   "val HR@10": 0.277
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.9,
+   "popularity_share": 0.7,
+   "val HR@10": 0.28
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.9,
+   "popularity_share": 0.8,
+   "val HR@10": 0.282
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.9,
+   "popularity_share": 0.9,
+   "val HR@10": 0.284
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.9,
+   "popularity_share": 1.0,
+   "val HR@10": 0.283
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.95,
+   "popularity_share": 0.0,
+   "val HR@10": 0.248
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.95,
+   "popularity_share": 0.1,
+   "val HR@10": 0.249
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.95,
+   "popularity_share": 0.2,
+   "val HR@10": 0.248
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.95,
+   "popularity_share": 0.3,
+   "val HR@10": 0.25
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.95,
+   "popularity_share": 0.4,
+   "val HR@10": 0.251
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.95,
+   "popularity_share": 0.5,
+   "val HR@10": 0.251
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.95,
+   "popularity_share": 0.6,
+   "val HR@10": 0.251
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.95,
+   "popularity_share": 0.7,
+   "val HR@10": 0.252
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.95,
+   "popularity_share": 0.8,
+   "val HR@10": 0.253
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.95,
+   "popularity_share": 0.9,
+   "val HR@10": 0.253
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 0.95,
+   "popularity_share": 1.0,
+   "val HR@10": 0.255
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 1.0,
+   "popularity_share": 0.0,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 1.0,
+   "popularity_share": 0.1,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 1.0,
+   "popularity_share": 0.2,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 1.0,
+   "popularity_share": 0.3,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 1.0,
+   "popularity_share": 0.4,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 1.0,
+   "popularity_share": 0.5,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 1.0,
+   "popularity_share": 0.6,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 1.0,
+   "popularity_share": 0.7,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 1.0,
+   "popularity_share": 0.8,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 1.0,
+   "popularity_share": 0.9,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "learned",
+   "taste_weight": 1.0,
+   "popularity_share": 1.0,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.0,
+   "popularity_share": 0.0,
+   "val HR@10": 0.579
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.0,
+   "popularity_share": 0.1,
+   "val HR@10": 0.584
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.0,
+   "popularity_share": 0.2,
+   "val HR@10": 0.58
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.0,
+   "popularity_share": 0.3,
+   "val HR@10": 0.58
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.0,
+   "popularity_share": 0.4,
+   "val HR@10": 0.578
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.0,
+   "popularity_share": 0.5,
+   "val HR@10": 0.577
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.0,
+   "popularity_share": 0.6,
+   "val HR@10": 0.574
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.0,
+   "popularity_share": 0.7,
+   "val HR@10": 0.568
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.0,
+   "popularity_share": 0.8,
+   "val HR@10": 0.562
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.0,
+   "popularity_share": 0.9,
+   "val HR@10": 0.563
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.0,
+   "popularity_share": 1.0,
+   "val HR@10": 0.553
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.05,
+   "popularity_share": 0.0,
+   "val HR@10": 0.579
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.05,
+   "popularity_share": 0.1,
+   "val HR@10": 0.583
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.05,
+   "popularity_share": 0.2,
+   "val HR@10": 0.587
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.05,
+   "popularity_share": 0.3,
+   "val HR@10": 0.587
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.05,
+   "popularity_share": 0.4,
+   "val HR@10": 0.582
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.05,
+   "popularity_share": 0.5,
+   "val HR@10": 0.581
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.05,
+   "popularity_share": 0.6,
+   "val HR@10": 0.578
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.05,
+   "popularity_share": 0.7,
+   "val HR@10": 0.571
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.05,
+   "popularity_share": 0.8,
+   "val HR@10": 0.563
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.05,
+   "popularity_share": 0.9,
+   "val HR@10": 0.562
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.05,
+   "popularity_share": 1.0,
+   "val HR@10": 0.559
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.1,
+   "popularity_share": 0.0,
+   "val HR@10": 0.574
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.1,
+   "popularity_share": 0.1,
+   "val HR@10": 0.578
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.1,
+   "popularity_share": 0.2,
+   "val HR@10": 0.582
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.1,
+   "popularity_share": 0.3,
+   "val HR@10": 0.58
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.1,
+   "popularity_share": 0.4,
+   "val HR@10": 0.583
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.1,
+   "popularity_share": 0.5,
+   "val HR@10": 0.581
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.1,
+   "popularity_share": 0.6,
+   "val HR@10": 0.579
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.1,
+   "popularity_share": 0.7,
+   "val HR@10": 0.578
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.1,
+   "popularity_share": 0.8,
+   "val HR@10": 0.57
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.1,
+   "popularity_share": 0.9,
+   "val HR@10": 0.563
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.1,
+   "popularity_share": 1.0,
+   "val HR@10": 0.558
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.15,
+   "popularity_share": 0.0,
+   "val HR@10": 0.56
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.15,
+   "popularity_share": 0.1,
+   "val HR@10": 0.566
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.15,
+   "popularity_share": 0.2,
+   "val HR@10": 0.567
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.15,
+   "popularity_share": 0.3,
+   "val HR@10": 0.568
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.15,
+   "popularity_share": 0.4,
+   "val HR@10": 0.57
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.15,
+   "popularity_share": 0.5,
+   "val HR@10": 0.571
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.15,
+   "popularity_share": 0.6,
+   "val HR@10": 0.573
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.15,
+   "popularity_share": 0.7,
+   "val HR@10": 0.574
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.15,
+   "popularity_share": 0.8,
+   "val HR@10": 0.573
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.15,
+   "popularity_share": 0.9,
+   "val HR@10": 0.563
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.15,
+   "popularity_share": 1.0,
+   "val HR@10": 0.556
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.2,
+   "popularity_share": 0.0,
+   "val HR@10": 0.531
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.2,
+   "popularity_share": 0.1,
+   "val HR@10": 0.541
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.2,
+   "popularity_share": 0.2,
+   "val HR@10": 0.549
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.2,
+   "popularity_share": 0.3,
+   "val HR@10": 0.553
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.2,
+   "popularity_share": 0.4,
+   "val HR@10": 0.555
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.2,
+   "popularity_share": 0.5,
+   "val HR@10": 0.56
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.2,
+   "popularity_share": 0.6,
+   "val HR@10": 0.561
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.2,
+   "popularity_share": 0.7,
+   "val HR@10": 0.562
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.2,
+   "popularity_share": 0.8,
+   "val HR@10": 0.559
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.2,
+   "popularity_share": 0.9,
+   "val HR@10": 0.546
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.2,
+   "popularity_share": 1.0,
+   "val HR@10": 0.539
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.25,
+   "popularity_share": 0.0,
+   "val HR@10": 0.505
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.25,
+   "popularity_share": 0.1,
+   "val HR@10": 0.521
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.25,
+   "popularity_share": 0.2,
+   "val HR@10": 0.533
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.25,
+   "popularity_share": 0.3,
+   "val HR@10": 0.542
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.25,
+   "popularity_share": 0.4,
+   "val HR@10": 0.538
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.25,
+   "popularity_share": 0.5,
+   "val HR@10": 0.538
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.25,
+   "popularity_share": 0.6,
+   "val HR@10": 0.539
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.25,
+   "popularity_share": 0.7,
+   "val HR@10": 0.536
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.25,
+   "popularity_share": 0.8,
+   "val HR@10": 0.538
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.25,
+   "popularity_share": 0.9,
+   "val HR@10": 0.532
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.25,
+   "popularity_share": 1.0,
+   "val HR@10": 0.519
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.3,
+   "popularity_share": 0.0,
+   "val HR@10": 0.485
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.3,
+   "popularity_share": 0.1,
+   "val HR@10": 0.499
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.3,
+   "popularity_share": 0.2,
+   "val HR@10": 0.511
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.3,
+   "popularity_share": 0.3,
+   "val HR@10": 0.518
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.3,
+   "popularity_share": 0.4,
+   "val HR@10": 0.518
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.3,
+   "popularity_share": 0.5,
+   "val HR@10": 0.521
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.3,
+   "popularity_share": 0.6,
+   "val HR@10": 0.518
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.3,
+   "popularity_share": 0.7,
+   "val HR@10": 0.515
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.3,
+   "popularity_share": 0.8,
+   "val HR@10": 0.514
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.3,
+   "popularity_share": 0.9,
+   "val HR@10": 0.514
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.3,
+   "popularity_share": 1.0,
+   "val HR@10": 0.507
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.35,
+   "popularity_share": 0.0,
+   "val HR@10": 0.465
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.35,
+   "popularity_share": 0.1,
+   "val HR@10": 0.481
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.35,
+   "popularity_share": 0.2,
+   "val HR@10": 0.492
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.35,
+   "popularity_share": 0.3,
+   "val HR@10": 0.499
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.35,
+   "popularity_share": 0.4,
+   "val HR@10": 0.506
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.35,
+   "popularity_share": 0.5,
+   "val HR@10": 0.504
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.35,
+   "popularity_share": 0.6,
+   "val HR@10": 0.512
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.35,
+   "popularity_share": 0.7,
+   "val HR@10": 0.506
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.35,
+   "popularity_share": 0.8,
+   "val HR@10": 0.501
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.35,
+   "popularity_share": 0.9,
+   "val HR@10": 0.501
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.35,
+   "popularity_share": 1.0,
+   "val HR@10": 0.496
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.4,
+   "popularity_share": 0.0,
+   "val HR@10": 0.451
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.4,
+   "popularity_share": 0.1,
+   "val HR@10": 0.463
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.4,
+   "popularity_share": 0.2,
+   "val HR@10": 0.467
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.4,
+   "popularity_share": 0.3,
+   "val HR@10": 0.484
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.4,
+   "popularity_share": 0.4,
+   "val HR@10": 0.489
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.4,
+   "popularity_share": 0.5,
+   "val HR@10": 0.487
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.4,
+   "popularity_share": 0.6,
+   "val HR@10": 0.49
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.4,
+   "popularity_share": 0.7,
+   "val HR@10": 0.495
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.4,
+   "popularity_share": 0.8,
+   "val HR@10": 0.489
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.4,
+   "popularity_share": 0.9,
+   "val HR@10": 0.481
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.4,
+   "popularity_share": 1.0,
+   "val HR@10": 0.477
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.45,
+   "popularity_share": 0.0,
+   "val HR@10": 0.434
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.45,
+   "popularity_share": 0.1,
+   "val HR@10": 0.448
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.45,
+   "popularity_share": 0.2,
+   "val HR@10": 0.46
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.45,
+   "popularity_share": 0.3,
+   "val HR@10": 0.462
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.45,
+   "popularity_share": 0.4,
+   "val HR@10": 0.463
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.45,
+   "popularity_share": 0.5,
+   "val HR@10": 0.47
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.45,
+   "popularity_share": 0.6,
+   "val HR@10": 0.471
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.45,
+   "popularity_share": 0.7,
+   "val HR@10": 0.469
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.45,
+   "popularity_share": 0.8,
+   "val HR@10": 0.47
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.45,
+   "popularity_share": 0.9,
+   "val HR@10": 0.465
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.45,
+   "popularity_share": 1.0,
+   "val HR@10": 0.459
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.5,
+   "popularity_share": 0.0,
+   "val HR@10": 0.415
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.5,
+   "popularity_share": 0.1,
+   "val HR@10": 0.424
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.5,
+   "popularity_share": 0.2,
+   "val HR@10": 0.435
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.5,
+   "popularity_share": 0.3,
+   "val HR@10": 0.449
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.5,
+   "popularity_share": 0.4,
+   "val HR@10": 0.452
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.5,
+   "popularity_share": 0.5,
+   "val HR@10": 0.452
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.5,
+   "popularity_share": 0.6,
+   "val HR@10": 0.45
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.5,
+   "popularity_share": 0.7,
+   "val HR@10": 0.454
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.5,
+   "popularity_share": 0.8,
+   "val HR@10": 0.454
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.5,
+   "popularity_share": 0.9,
+   "val HR@10": 0.451
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.5,
+   "popularity_share": 1.0,
+   "val HR@10": 0.447
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.55,
+   "popularity_share": 0.0,
+   "val HR@10": 0.4
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.55,
+   "popularity_share": 0.1,
+   "val HR@10": 0.409
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.55,
+   "popularity_share": 0.2,
+   "val HR@10": 0.42
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.55,
+   "popularity_share": 0.3,
+   "val HR@10": 0.426
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.55,
+   "popularity_share": 0.4,
+   "val HR@10": 0.433
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.55,
+   "popularity_share": 0.5,
+   "val HR@10": 0.438
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.55,
+   "popularity_share": 0.6,
+   "val HR@10": 0.437
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.55,
+   "popularity_share": 0.7,
+   "val HR@10": 0.436
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.55,
+   "popularity_share": 0.8,
+   "val HR@10": 0.436
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.55,
+   "popularity_share": 0.9,
+   "val HR@10": 0.436
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.55,
+   "popularity_share": 1.0,
+   "val HR@10": 0.429
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.6,
+   "popularity_share": 0.0,
+   "val HR@10": 0.374
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.6,
+   "popularity_share": 0.1,
+   "val HR@10": 0.39
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.6,
+   "popularity_share": 0.2,
+   "val HR@10": 0.397
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.6,
+   "popularity_share": 0.3,
+   "val HR@10": 0.41
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.6,
+   "popularity_share": 0.4,
+   "val HR@10": 0.416
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.6,
+   "popularity_share": 0.5,
+   "val HR@10": 0.421
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.6,
+   "popularity_share": 0.6,
+   "val HR@10": 0.42
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.6,
+   "popularity_share": 0.7,
+   "val HR@10": 0.428
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.6,
+   "popularity_share": 0.8,
+   "val HR@10": 0.424
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.6,
+   "popularity_share": 0.9,
+   "val HR@10": 0.427
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.6,
+   "popularity_share": 1.0,
+   "val HR@10": 0.418
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.65,
+   "popularity_share": 0.0,
+   "val HR@10": 0.361
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.65,
+   "popularity_share": 0.1,
+   "val HR@10": 0.37
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.65,
+   "popularity_share": 0.2,
+   "val HR@10": 0.376
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.65,
+   "popularity_share": 0.3,
+   "val HR@10": 0.384
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.65,
+   "popularity_share": 0.4,
+   "val HR@10": 0.393
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.65,
+   "popularity_share": 0.5,
+   "val HR@10": 0.397
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.65,
+   "popularity_share": 0.6,
+   "val HR@10": 0.407
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.65,
+   "popularity_share": 0.7,
+   "val HR@10": 0.402
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.65,
+   "popularity_share": 0.8,
+   "val HR@10": 0.406
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.65,
+   "popularity_share": 0.9,
+   "val HR@10": 0.4
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.65,
+   "popularity_share": 1.0,
+   "val HR@10": 0.4
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.7,
+   "popularity_share": 0.0,
+   "val HR@10": 0.347
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.7,
+   "popularity_share": 0.1,
+   "val HR@10": 0.354
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.7,
+   "popularity_share": 0.2,
+   "val HR@10": 0.363
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.7,
+   "popularity_share": 0.3,
+   "val HR@10": 0.367
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.7,
+   "popularity_share": 0.4,
+   "val HR@10": 0.375
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.7,
+   "popularity_share": 0.5,
+   "val HR@10": 0.376
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.7,
+   "popularity_share": 0.6,
+   "val HR@10": 0.382
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.7,
+   "popularity_share": 0.7,
+   "val HR@10": 0.385
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.7,
+   "popularity_share": 0.8,
+   "val HR@10": 0.388
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.7,
+   "popularity_share": 0.9,
+   "val HR@10": 0.389
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.7,
+   "popularity_share": 1.0,
+   "val HR@10": 0.387
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.75,
+   "popularity_share": 0.0,
+   "val HR@10": 0.337
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.75,
+   "popularity_share": 0.1,
+   "val HR@10": 0.34
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.75,
+   "popularity_share": 0.2,
+   "val HR@10": 0.343
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.75,
+   "popularity_share": 0.3,
+   "val HR@10": 0.355
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.75,
+   "popularity_share": 0.4,
+   "val HR@10": 0.357
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.75,
+   "popularity_share": 0.5,
+   "val HR@10": 0.361
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.75,
+   "popularity_share": 0.6,
+   "val HR@10": 0.359
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.75,
+   "popularity_share": 0.7,
+   "val HR@10": 0.368
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.75,
+   "popularity_share": 0.8,
+   "val HR@10": 0.365
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.75,
+   "popularity_share": 0.9,
+   "val HR@10": 0.363
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.75,
+   "popularity_share": 1.0,
+   "val HR@10": 0.364
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.8,
+   "popularity_share": 0.0,
+   "val HR@10": 0.309
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.8,
+   "popularity_share": 0.1,
+   "val HR@10": 0.311
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.8,
+   "popularity_share": 0.2,
+   "val HR@10": 0.314
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.8,
+   "popularity_share": 0.3,
+   "val HR@10": 0.325
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.8,
+   "popularity_share": 0.4,
+   "val HR@10": 0.328
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.8,
+   "popularity_share": 0.5,
+   "val HR@10": 0.334
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.8,
+   "popularity_share": 0.6,
+   "val HR@10": 0.338
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.8,
+   "popularity_share": 0.7,
+   "val HR@10": 0.339
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.8,
+   "popularity_share": 0.8,
+   "val HR@10": 0.338
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.8,
+   "popularity_share": 0.9,
+   "val HR@10": 0.338
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.8,
+   "popularity_share": 1.0,
+   "val HR@10": 0.339
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.85,
+   "popularity_share": 0.0,
+   "val HR@10": 0.287
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.85,
+   "popularity_share": 0.1,
+   "val HR@10": 0.291
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.85,
+   "popularity_share": 0.2,
+   "val HR@10": 0.293
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.85,
+   "popularity_share": 0.3,
+   "val HR@10": 0.294
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.85,
+   "popularity_share": 0.4,
+   "val HR@10": 0.294
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.85,
+   "popularity_share": 0.5,
+   "val HR@10": 0.296
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.85,
+   "popularity_share": 0.6,
+   "val HR@10": 0.297
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.85,
+   "popularity_share": 0.7,
+   "val HR@10": 0.298
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.85,
+   "popularity_share": 0.8,
+   "val HR@10": 0.305
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.85,
+   "popularity_share": 0.9,
+   "val HR@10": 0.308
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.85,
+   "popularity_share": 1.0,
+   "val HR@10": 0.308
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.9,
+   "popularity_share": 0.0,
+   "val HR@10": 0.272
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.9,
+   "popularity_share": 0.1,
+   "val HR@10": 0.272
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.9,
+   "popularity_share": 0.2,
+   "val HR@10": 0.271
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.9,
+   "popularity_share": 0.3,
+   "val HR@10": 0.269
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.9,
+   "popularity_share": 0.4,
+   "val HR@10": 0.271
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.9,
+   "popularity_share": 0.5,
+   "val HR@10": 0.275
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.9,
+   "popularity_share": 0.6,
+   "val HR@10": 0.278
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.9,
+   "popularity_share": 0.7,
+   "val HR@10": 0.28
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.9,
+   "popularity_share": 0.8,
+   "val HR@10": 0.281
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.9,
+   "popularity_share": 0.9,
+   "val HR@10": 0.284
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.9,
+   "popularity_share": 1.0,
+   "val HR@10": 0.283
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.95,
+   "popularity_share": 0.0,
+   "val HR@10": 0.248
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.95,
+   "popularity_share": 0.1,
+   "val HR@10": 0.249
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.95,
+   "popularity_share": 0.2,
+   "val HR@10": 0.248
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.95,
+   "popularity_share": 0.3,
+   "val HR@10": 0.25
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.95,
+   "popularity_share": 0.4,
+   "val HR@10": 0.251
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.95,
+   "popularity_share": 0.5,
+   "val HR@10": 0.251
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.95,
+   "popularity_share": 0.6,
+   "val HR@10": 0.251
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.95,
+   "popularity_share": 0.7,
+   "val HR@10": 0.251
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.95,
+   "popularity_share": 0.8,
+   "val HR@10": 0.253
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.95,
+   "popularity_share": 0.9,
+   "val HR@10": 0.253
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 0.95,
+   "popularity_share": 1.0,
+   "val HR@10": 0.255
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 1.0,
+   "popularity_share": 0.0,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 1.0,
+   "popularity_share": 0.1,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 1.0,
+   "popularity_share": 0.2,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 1.0,
+   "popularity_share": 0.3,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 1.0,
+   "popularity_share": 0.4,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 1.0,
+   "popularity_share": 0.5,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 1.0,
+   "popularity_share": 0.6,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 1.0,
+   "popularity_share": 0.7,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 1.0,
+   "popularity_share": 0.8,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 1.0,
+   "popularity_share": 0.9,
+   "val HR@10": 0.236
+  },
+  {
+   "learned": "choice",
+   "taste_weight": 1.0,
+   "popularity_share": 1.0,
+   "val HR@10": 0.236
+  }
+ ]
+}

@@ -1,0 +1,682 @@
+{
+ "cutoff": "2008-03-07",
+ "val": [
+  {
+   "model": "popularity so far",
+   "test": "available",
+   "HR@10": 0.4716666666666667,
+   "NDCG@10": 0.3418337493954476,
+   "HR@10 low": 0.44746570312246353,
+   "HR@10 high": 0.4985872108784879
+  },
+  {
+   "model": "popularity so far",
+   "test": "available-popular",
+   "HR@10": 0.14333333333333334,
+   "NDCG@10": 0.06281432083386163,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "popularity so far",
+   "test": "all-recipes",
+   "HR@10": 0.4876666666666667,
+   "NDCG@10": 0.35602592539098443,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "co-choice similarity alone",
+   "test": "available",
+   "HR@10": 0.25166666666666665,
+   "NDCG@10": 0.13448680662284157,
+   "HR@10 low": 0.23739806194967003,
+   "HR@10 high": 0.2701313217731874
+  },
+  {
+   "model": "co-choice similarity alone",
+   "test": "available-popular",
+   "HR@10": 0.13666666666666666,
+   "NDCG@10": 0.06516540973797616,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "co-choice similarity alone",
+   "test": "all-recipes",
+   "HR@10": 0.2816666666666667,
+   "NDCG@10": 0.15125747477247076,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "topic similarity alone",
+   "test": "available",
+   "HR@10": 0.21333333333333335,
+   "NDCG@10": 0.10652797639322271,
+   "HR@10 low": 0.19881391785782682,
+   "HR@10 high": 0.22807730362720466
+  },
+  {
+   "model": "topic similarity alone",
+   "test": "available-popular",
+   "HR@10": 0.19266666666666668,
+   "NDCG@10": 0.09316960292876164,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "topic similarity alone",
+   "test": "all-recipes",
+   "HR@10": 0.21366666666666667,
+   "NDCG@10": 0.10482375430045579,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "sequence model alone",
+   "test": "available",
+   "HR@10": 0.351,
+   "NDCG@10": 0.22334318164819586,
+   "HR@10 low": 0.33250789001026343,
+   "HR@10 high": 0.3677365176216354
+  },
+  {
+   "model": "sequence model alone",
+   "test": "available-popular",
+   "HR@10": 0.14633333333333334,
+   "NDCG@10": 0.0672139193505605,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "sequence model alone",
+   "test": "all-recipes",
+   "HR@10": 0.36866666666666664,
+   "NDCG@10": 0.23814062347222179,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "robust choice model (baseline)",
+   "test": "available",
+   "HR@10": 0.593,
+   "NDCG@10": 0.3918778303205724,
+   "HR@10 low": 0.5745658702943061,
+   "HR@10 high": 0.6116409788248702
+  },
+  {
+   "model": "robust choice model (baseline)",
+   "test": "available-popular",
+   "HR@10": 0.34,
+   "NDCG@10": 0.1997634542892422,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "robust choice model (baseline)",
+   "test": "all-recipes",
+   "HR@10": 0.6143333333333333,
+   "NDCG@10": 0.4159516965235674,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "+ co-choice embeddings (SVD)",
+   "test": "available",
+   "HR@10": 0.5926666666666667,
+   "NDCG@10": 0.3918244634458829,
+   "HR@10 low": 0.5750925043422644,
+   "HR@10 high": 0.6117492242572204
+  },
+  {
+   "model": "+ co-choice embeddings (SVD)",
+   "test": "available-popular",
+   "HR@10": 0.3473333333333333,
+   "NDCG@10": 0.20293300415893614,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "+ co-choice embeddings (SVD)",
+   "test": "all-recipes",
+   "HR@10": 0.6193333333333333,
+   "NDCG@10": 0.41477257741623186,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "+ recipe topics and clusters",
+   "test": "available",
+   "HR@10": 0.593,
+   "NDCG@10": 0.387776889987183,
+   "HR@10 low": 0.5748599023767923,
+   "HR@10 high": 0.6071564024670901
+  },
+  {
+   "model": "+ recipe topics and clusters",
+   "test": "available-popular",
+   "HR@10": 0.3393333333333333,
+   "NDCG@10": 0.19805652693935166,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "+ recipe topics and clusters",
+   "test": "all-recipes",
+   "HR@10": 0.6173333333333333,
+   "NDCG@10": 0.41164253145612734,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "+ sequence model score",
+   "test": "available",
+   "HR@10": 0.589,
+   "NDCG@10": 0.39000612015272257,
+   "HR@10 low": 0.5732702786695494,
+   "HR@10 high": 0.6083025425278946
+  },
+  {
+   "model": "+ sequence model score",
+   "test": "available-popular",
+   "HR@10": 0.3423333333333333,
+   "NDCG@10": 0.2007958783917925,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "+ sequence model score",
+   "test": "all-recipes",
+   "HR@10": 0.6173333333333333,
+   "NDCG@10": 0.4154754896961444,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "+ all three",
+   "test": "available",
+   "HR@10": 0.594,
+   "NDCG@10": 0.3940764209077331,
+   "HR@10 low": 0.580884764668199,
+   "HR@10 high": 0.612637919260335
+  },
+  {
+   "model": "+ all three",
+   "test": "available-popular",
+   "HR@10": 0.3463333333333333,
+   "NDCG@10": 0.20688497324181773,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  },
+  {
+   "model": "+ all three",
+   "test": "all-recipes",
+   "HR@10": 0.6226666666666667,
+   "NDCG@10": 0.41777922681878016,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN
+  }
+ ],
+ "test": [
+  {
+   "model": "popularity so far",
+   "test": "available",
+   "HR@10": 0.46375,
+   "NDCG@10": 0.33555354519559444,
+   "HR@10 low": 0.44563866286121456,
+   "HR@10 high": 0.48180626753190314,
+   "new recipes (<5 earlier ratings)": 0.11914543960558752,
+   "established recipes": 0.9993614303959132,
+   "short history (ranks 11-20)": 0.5043449197860963,
+   "long history (ranks 21-60)": 0.4394968051118211,
+   "earlier half of dates": 0.4141641641641642,
+   "later half of dates": 0.5132367632367633
+  },
+  {
+   "model": "popularity so far",
+   "test": "available-popular",
+   "HR@10": 0.13675,
+   "NDCG@10": 0.06055560815178121,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "popularity so far",
+   "test": "all-recipes",
+   "HR@10": 0.481625,
+   "NDCG@10": 0.34950596943588,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "co-choice similarity alone",
+   "test": "available",
+   "HR@10": 0.239875,
+   "NDCG@10": 0.13208004692412617,
+   "HR@10 low": 0.22861937165389754,
+   "HR@10 high": 0.2507860043306601,
+   "new recipes (<5 earlier ratings)": 0.11010682004930156,
+   "established recipes": 0.44157088122605365,
+   "short history (ranks 11-20)": 0.25835561497326204,
+   "long history (ranks 21-60)": 0.22883386581469647,
+   "earlier half of dates": 0.2324824824824825,
+   "later half of dates": 0.24725274725274726
+  },
+  {
+   "model": "co-choice similarity alone",
+   "test": "available-popular",
+   "HR@10": 0.13525,
+   "NDCG@10": 0.06426224291627303,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "co-choice similarity alone",
+   "test": "all-recipes",
+   "HR@10": 0.262625,
+   "NDCG@10": 0.14402586652257748,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "topic similarity alone",
+   "test": "available",
+   "HR@10": 0.20425,
+   "NDCG@10": 0.10082410809222961,
+   "HR@10 low": 0.1941137272047002,
+   "HR@10 high": 0.21375727239301948,
+   "new recipes (<5 earlier ratings)": 0.20049301561216104,
+   "established recipes": 0.21008939974457216,
+   "short history (ranks 11-20)": 0.20053475935828877,
+   "long history (ranks 21-60)": 0.20646964856230032,
+   "earlier half of dates": 0.1991991991991992,
+   "later half of dates": 0.20929070929070928
+  },
+  {
+   "model": "topic similarity alone",
+   "test": "available-popular",
+   "HR@10": 0.1855,
+   "NDCG@10": 0.09090619732364277,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "topic similarity alone",
+   "test": "all-recipes",
+   "HR@10": 0.20525,
+   "NDCG@10": 0.10128247158627422,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "sequence model alone",
+   "test": "available",
+   "HR@10": 0.3535,
+   "NDCG@10": 0.22782377930201855,
+   "HR@10 low": 0.33891690478188885,
+   "HR@10 high": 0.3705539232252851,
+   "new recipes (<5 earlier ratings)": 0.11606409202958094,
+   "established recipes": 0.7225415070242657,
+   "short history (ranks 11-20)": 0.3890374331550802,
+   "long history (ranks 21-60)": 0.33226837060702874,
+   "earlier half of dates": 0.34034034034034033,
+   "later half of dates": 0.36663336663336665
+  },
+  {
+   "model": "sequence model alone",
+   "test": "available-popular",
+   "HR@10": 0.141625,
+   "NDCG@10": 0.06361815525743253,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "sequence model alone",
+   "test": "all-recipes",
+   "HR@10": 0.37025,
+   "NDCG@10": 0.24046825662545035,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "robust choice model (baseline)",
+   "test": "available",
+   "HR@10": 0.60025,
+   "NDCG@10": 0.39044121518486224,
+   "HR@10 low": 0.587743591249381,
+   "HR@10 high": 0.613946924045951,
+   "new recipes (<5 earlier ratings)": 0.4057107641741988,
+   "established recipes": 0.9026181353767561,
+   "short history (ranks 11-20)": 0.61798128342246,
+   "long history (ranks 21-60)": 0.5896565495207667,
+   "earlier half of dates": 0.5693193193193193,
+   "later half of dates": 0.6311188811188811
+  },
+  {
+   "model": "robust choice model (baseline)",
+   "test": "available-popular",
+   "HR@10": 0.3455,
+   "NDCG@10": 0.19749496672321482,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "robust choice model (baseline)",
+   "test": "all-recipes",
+   "HR@10": 0.631,
+   "NDCG@10": 0.4116966931719915,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "+ co-choice embeddings (SVD)",
+   "test": "available",
+   "HR@10": 0.60075,
+   "NDCG@10": 0.39138746396578566,
+   "HR@10 low": 0.5892567869327104,
+   "HR@10 high": 0.614139575985643,
+   "new recipes (<5 earlier ratings)": 0.40838126540673786,
+   "established recipes": 0.8997445721583652,
+   "short history (ranks 11-20)": 0.615975935828877,
+   "long history (ranks 21-60)": 0.5916533546325878,
+   "earlier half of dates": 0.5723223223223223,
+   "later half of dates": 0.6291208791208791
+  },
+  {
+   "model": "+ co-choice embeddings (SVD)",
+   "test": "available-popular",
+   "HR@10": 0.34875,
+   "NDCG@10": 0.20100967734232478,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "+ co-choice embeddings (SVD)",
+   "test": "all-recipes",
+   "HR@10": 0.629875,
+   "NDCG@10": 0.41344652035311,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "+ recipe topics and clusters",
+   "test": "available",
+   "HR@10": 0.603,
+   "NDCG@10": 0.3921427840209093,
+   "HR@10 low": 0.5904001380051206,
+   "HR@10 high": 0.6170019424249967,
+   "new recipes (<5 earlier ratings)": 0.41248972884141333,
+   "established recipes": 0.8991060025542784,
+   "short history (ranks 11-20)": 0.6169786096256684,
+   "long history (ranks 21-60)": 0.5946485623003195,
+   "earlier half of dates": 0.5745745745745746,
+   "later half of dates": 0.6313686313686314
+  },
+  {
+   "model": "+ recipe topics and clusters",
+   "test": "available-popular",
+   "HR@10": 0.353,
+   "NDCG@10": 0.2013760156009199,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "+ recipe topics and clusters",
+   "test": "all-recipes",
+   "HR@10": 0.628,
+   "NDCG@10": 0.4122334757239705,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "+ sequence model score",
+   "test": "available",
+   "HR@10": 0.602875,
+   "NDCG@10": 0.3914716614042775,
+   "HR@10 low": 0.5910767640599893,
+   "HR@10 high": 0.6162629841839833,
+   "new recipes (<5 earlier ratings)": 0.40838126540673786,
+   "established recipes": 0.9051724137931034,
+   "short history (ranks 11-20)": 0.6176470588235294,
+   "long history (ranks 21-60)": 0.5940495207667732,
+   "earlier half of dates": 0.5728228228228228,
+   "later half of dates": 0.6328671328671329
+  },
+  {
+   "model": "+ sequence model score",
+   "test": "available-popular",
+   "HR@10": 0.346,
+   "NDCG@10": 0.1991679684033304,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "+ sequence model score",
+   "test": "all-recipes",
+   "HR@10": 0.629625,
+   "NDCG@10": 0.4125914059471346,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "+ all three",
+   "test": "available",
+   "HR@10": 0.60425,
+   "NDCG@10": 0.3938853009149108,
+   "HR@10 low": 0.5921392765640303,
+   "HR@10 high": 0.6173708900412542,
+   "new recipes (<5 earlier ratings)": 0.4131059983566146,
+   "established recipes": 0.9013409961685823,
+   "short history (ranks 11-20)": 0.6206550802139037,
+   "long history (ranks 21-60)": 0.5944488817891374,
+   "earlier half of dates": 0.5753253253253253,
+   "later half of dates": 0.6331168831168831
+  },
+  {
+   "model": "+ all three",
+   "test": "available-popular",
+   "HR@10": 0.352,
+   "NDCG@10": 0.2001483330725858,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  },
+  {
+   "model": "+ all three",
+   "test": "all-recipes",
+   "HR@10": 0.633375,
+   "NDCG@10": 0.41582096520772893,
+   "HR@10 low": NaN,
+   "HR@10 high": NaN,
+   "new recipes (<5 earlier ratings)": NaN,
+   "established recipes": NaN,
+   "short history (ranks 11-20)": NaN,
+   "long history (ranks 21-60)": NaN,
+   "earlier half of dates": NaN,
+   "later half of dates": NaN
+  }
+ ],
+ "gain": {
+  "+ co-choice embeddings (SVD)": {
+   "gain": 0.000875,
+   "low": -0.003113985888632878,
+   "high": 0.004355079557902212
+  },
+  "+ recipe topics and clusters": {
+   "gain": 0.002416666666666667,
+   "low": -0.0015076632313199654,
+   "high": 0.006397992284730886
+  },
+  "+ sequence model score": {
+   "gain": 0.0005833333333333333,
+   "low": -0.002703946897238195,
+   "high": 0.004253218476604396
+  },
+  "+ all three": {
+   "gain": 0.004291666666666667,
+   "low": 3.788479900868679e-05,
+   "high": 0.008830213174208585
+  }
+ },
+ "coverage": {
+  "test choices whose recipe the sequence model knows": 0.7239999771118164,
+  "test choices whose recipe has a co-choice embedding": 0.7239999771118164
+ },
+ "seq_curve": [
+  [
+   6.913842425054433,
+   6.879041910171509,
+   0.3120649755001068
+  ],
+  [
+   6.768885281621193,
+   6.854520797729492,
+   0.30974477529525757
+  ],
+  [
+   6.4613848705681,
+   6.908994913101196,
+   0.2795823812484741
+  ],
+  [
+   6.030015877314976,
+   7.184601783752441,
+   0.19605568051338196
+  ],
+  [
+   5.558760326735827,
+   7.709641695022583,
+   0.13573086261749268
+  ]
+ ],
+ "seq_best_epoch": 1,
+ "importance": {
+  "t_pop_past_log": 241.15310668945312,
+  "svd_known": 131.78721618652344,
+  "c_author_liked": 118.11273956298828,
+  "c_author_n": 108.01322937011719,
+  "c_tag_like": 52.50214385986328,
+  "t_recipe_age": 46.71818542480469,
+  "t_like_rate_past": 43.1084098815918,
+  "topic_sim_hist": 41.20985412597656,
+  "t_author_pop_past_log": 34.9243049621582,
+  "t_days_since_last": 34.47740173339844,
+  "c_ing_like": 32.81810760498047,
+  "r_mean_pop_before": 32.65658187866211,
+  "c_tag_last3": 22.0454044342041,
+  "t_author_posts_past_log": 17.158361434936523,
+  "cluster_share": 16.583940505981445,
+  "c_ing_last3": 14.99449348449707,
+  "seq_score": 14.287649154663086,
+  "svd_sim_last3": 13.82287883758545,
+  "r_frac_new_before": 13.41662311553955,
+  "r_days_since_prev": 11.31795597076416,
+  "svd_sim_hist": 11.050715446472168,
+  "t_pop_30_log": 10.888134002685547,
+  "r_mean_log_age_before": 10.433444023132324,
+  "r_num9": 10.011598587036133,
+  "t_pop_180_log": 9.871208190917969
+ }
+}

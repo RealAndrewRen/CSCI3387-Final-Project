@@ -1,0 +1,39 @@
+{
+ "model": "gemini-3.8-flash",
+ "variant": "plain",
+ "test_users": 600,
+ "test_examples": 12218,
+ "missing_examples": 0,
+ "disliked_pct": 6.989687346537895,
+ "per_user_users": 259,
+ "val_users_answered": 150,
+ "roc_auc": {
+  "llm": 0.5841362303572563,
+  "xgb": 0.7487875142093814,
+  "blend": 0.7368681204543375
+ },
+ "per_user": {
+  "llm": 0.4959838593250702,
+  "xgb": 0.6251635097987337,
+  "blend": 0.598695580540433
+ },
+ "llm_minus_xgb_ci": [
+  -0.19542436273475056,
+  -0.13662732967303773
+ ],
+ "blend_minus_xgb_ci": [
+  -0.01858434099066925,
+  -0.005938203917520943
+ ],
+ "per_user_llm_minus_xgb": -0.12917965047366342,
+ "per_user_llm_minus_xgb_ci": [
+  -0.16678069944582882,
+  -0.08989729919403527
+ ],
+ "w_blend": 0.30000000000000004,
+ "mean_p_liked": 0.8036228440689899,
+ "mean_p_disliked": 0.7494730679156908,
+ "tokens_in": 722899,
+ "tokens_out": 1101397,
+ "minutes": 19.93675888379415
+}

@@ -1,0 +1,47 @@
+Data used by the project (Group B, constraint-aware recipe recommendation)
+
+The notebook downloads everything it needs by itself, so nothing has to be fetched by hand. The datasets are too large
+to include (several GB together), so here are direct download links. The Kaggle
+links work without signing in and return a zip file. The small files we made ourselves are in data/ (see its README).
+
+Food.com recipes and interactions (Majumder et al. 2019), the main dataset (Kaggle shuyangli94):
+https://www.kaggle.com/api/v1/datasets/download/shuyangli94/food-com-recipes-and-user-interactions
+
+Food.com ingredient quantities, matched to the recipes above (shared Google Drive copy used by the Task X evaluator):
+https://drive.google.com/uc?export=download&id=16m3l_k02nPQtQ5VDhtAwcTwqvK3fmyux
+
+Food.com recipes and reviews with servings and quantities (Kaggle irkaal):
+https://www.kaggle.com/api/v1/datasets/download/irkaal/foodcom-recipes-and-reviews
+
+US average retail food prices, Bureau of Labor Statistics (Kaggle robertritz):
+https://www.kaggle.com/api/v1/datasets/download/robertritz/average-price-data-bls
+
+Allrecipes ratings (Gao et al. 2020), the second dataset; the notebook takes only the core CSV files (Kaggle elisaxxygao):
+https://www.kaggle.com/api/v1/datasets/download/elisaxxygao/foodrecsysv1
+
+HUMMUS, a Food.com crawl with ratings from 2019-2022 (Kaggle raiyanahmed):
+https://www.kaggle.com/api/v1/datasets/download/raiyanahmed/hummus
+
+RecipeNLG, used only for one M4 pretraining experiment (Kaggle paultimothymooney):
+https://www.kaggle.com/api/v1/datasets/download/paultimothymooney/recipenlg
+
+MovieLens 1M (GroupLens), used to check the like model on a third dataset:
+https://files.grouplens.org/datasets/movielens/ml-1m.zip
+
+nanochat-d20, the pretrained language model fine-tuned as M4 (Hugging Face nanochat-students/nanochat-d20):
+https://huggingface.co/nanochat-students/nanochat-d20/resolve/main/model.safetensors
+https://huggingface.co/nanochat-students/nanochat-d20/resolve/main/config.json
+https://huggingface.co/nanochat-students/nanochat-d20/resolve/main/tokenizer.json
+https://huggingface.co/nanochat-students/nanochat-d20/resolve/main/tokenizer_config.json
+https://huggingface.co/nanochat-students/nanochat-d20/resolve/main/generation_config.json
+
+FoodOn food ontology (Dooley et al. 2018), used in the diet-rule audit:
+https://raw.githubusercontent.com/FoodOntology/foodon/master/foodon.owl
+
+Whole Foods package prices (Zenodo 10.5281/zenodo.21358168, CC-BY-4.0), used only for the price check:
+https://zenodo.org/api/records/21358168/files/processed_WholeFoods.csv/content
+
+Reddit "what can I make with ..." posts and their comments, through the public Arctic Shift archive API. They are
+fetched by code/src/reddit_fetch.py; the parsed requests (ingredients, limits and suggested dishes, with no post text
+or user names) are in data/reddit_requests_min.b64 and inside the notebook. Example query:
+https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Cooking&title=what%20can%20I%20make&limit=100

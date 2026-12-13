@@ -1,0 +1,126 @@
+{
+ "validation": [
+  {
+   "k": 3,
+   "strategy": "random",
+   "requests": 1000,
+   "HR@10": 0.562
+  },
+  {
+   "k": 3,
+   "strategy": "most popular",
+   "requests": 1000,
+   "HR@10": 0.57
+  },
+  {
+   "k": 3,
+   "strategy": "popular and divisive (log pop x entropy)",
+   "requests": 1000,
+   "HR@10": 0.561
+  },
+  {
+   "k": 3,
+   "strategy": "most divisive (entropy)",
+   "requests": 1000,
+   "HR@10": 0.547
+  },
+  {
+   "k": 3,
+   "strategy": "every named recipe (up to 10)",
+   "requests": 1000,
+   "HR@10": 0.588
+  },
+  {
+   "k": 5,
+   "strategy": "random",
+   "requests": 1000,
+   "HR@10": 0.581
+  },
+  {
+   "k": 5,
+   "strategy": "most popular",
+   "requests": 1000,
+   "HR@10": 0.588
+  },
+  {
+   "k": 5,
+   "strategy": "popular and divisive (log pop x entropy)",
+   "requests": 1000,
+   "HR@10": 0.59
+  },
+  {
+   "k": 5,
+   "strategy": "most divisive (entropy)",
+   "requests": 1000,
+   "HR@10": 0.556
+  },
+  {
+   "k": 5,
+   "strategy": "every named recipe (up to 10)",
+   "requests": 1000,
+   "HR@10": 0.588
+  }
+ ],
+ "test": [
+  {
+   "k": 3,
+   "strategy": "random",
+   "requests": 100,
+   "HR@10": 0.49
+  },
+  {
+   "k": 3,
+   "strategy": "most popular",
+   "requests": 100,
+   "HR@10": 0.5
+  },
+  {
+   "k": 3,
+   "strategy": "popular and divisive (log pop x entropy)",
+   "requests": 100,
+   "HR@10": 0.49
+  },
+  {
+   "k": 3,
+   "strategy": "most divisive (entropy)",
+   "requests": 100,
+   "HR@10": 0.45
+  },
+  {
+   "k": 3,
+   "strategy": "every named recipe (up to 10)",
+   "requests": 100,
+   "HR@10": 0.54
+  },
+  {
+   "k": 5,
+   "strategy": "random",
+   "requests": 100,
+   "HR@10": 0.54
+  },
+  {
+   "k": 5,
+   "strategy": "most popular",
+   "requests": 100,
+   "HR@10": 0.51
+  },
+  {
+   "k": 5,
+   "strategy": "popular and divisive (log pop x entropy)",
+   "requests": 100,
+   "HR@10": 0.51
+  },
+  {
+   "k": 5,
+   "strategy": "most divisive (entropy)",
+   "requests": 100,
+   "HR@10": 0.51
+  },
+  {
+   "k": 5,
+   "strategy": "every named recipe (up to 10)",
+   "requests": 100,
+   "HR@10": 0.54
+  }
+ ]
+}

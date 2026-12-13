@@ -1,0 +1,75 @@
+{
+ "results": [
+  {
+   "test": "honest (existed that day, uniform)",
+   "model": "popularity so far",
+   "HR@10": 1.0,
+   "low": 1.0,
+   "high": 1.0
+  },
+  {
+   "test": "honest (existed that day, uniform)",
+   "model": "robust choice model",
+   "HR@10": 1.0,
+   "low": 1.0,
+   "high": 1.0
+  },
+  {
+   "test": "honest (existed that day, uniform)",
+   "model": "M4 trained on the choice target",
+   "HR@10": 1.0,
+   "low": 1.0,
+   "high": 1.0
+  },
+  {
+   "test": "honest (existed that day, uniform)",
+   "model": "rank average: robust + M4",
+   "HR@10": 1.0,
+   "low": 1.0,
+   "high": 1.0
+  },
+  {
+   "test": "popularity-matched",
+   "model": "popularity so far",
+   "HR@10": 1.0,
+   "low": 1.0,
+   "high": 1.0
+  },
+  {
+   "test": "popularity-matched",
+   "model": "robust choice model",
+   "HR@10": 1.0,
+   "low": 1.0,
+   "high": 1.0
+  },
+  {
+   "test": "popularity-matched",
+   "model": "M4 trained on the choice target",
+   "HR@10": 1.0,
+   "low": 1.0,
+   "high": 1.0
+  },
+  {
+   "test": "popularity-matched",
+   "model": "rank average: robust + M4",
+   "HR@10": 1.0,
+   "low": 1.0,
+   "high": 1.0
+  }
+ ],
+ "curve": [
+  [
+   16,
+   0.8983044624328613,
+   0.6189516129032258
+  ],
+  [
+   32,
+   0.7323542833328247,
+   0.6199596774193549
+  ]
+ ],
+ "n_test_choices": 6,
+ "same_test_users": 1.0,
+ "minutes": 3.88259334564209
+}

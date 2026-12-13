@@ -1,0 +1,30 @@
+{
+ "lists": [
+  {
+   "system": "our recommender",
+   "feasible": 0.9960999999999999,
+   "diet violations": 0.0,
+   "within budget": 0.9960999999999999,
+   "within time": 1.0,
+   "pantry share used": 0.5588294969654529,
+   "expiring items used": 0.6845172619047619,
+   "own cost estimate minus ours ($)": NaN,
+   "requests": 1000
+  }
+ ],
+ "ranking": [
+  {
+   "system": "our preference term",
+   "HR@10 among the candidates": 0.6,
+   "requests": 1000
+  },
+  {
+   "system": "popularity",
+   "HR@10 among the candidates": 0.548,
+   "requests": 1000
+  }
+ ],
+ "random_hr10": 0.1,
+ "n_requests": 1000,
+ "dev": false
+}

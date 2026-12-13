@@ -1,0 +1,59 @@
+{
+ "taster": {
+  "auc_on_test_users_starred_reviews": 0.9651687339964212
+ },
+ "unrated": {
+  "n": 43694,
+  "share_rated_disliked_by_taster": 0.1607085641049114,
+  "share_disliked_in_starred_data": 0.06271045144189824,
+  "threshold": 0.678940165091636
+ },
+ "baseline (Food.com + HUMMUS interactions)": {
+  "pooled_auc": 0.7369607625908634,
+  "per_user_auc": 0.6122744400609056,
+  "extra_rows": 0,
+  "extra_disliked": 0,
+  "cook_hr10_uniform": 0.5655794409285403,
+  "cook_hr10_popular": 0.10922647262292141
+ },
+ "+ taster-rated reviews in the popularity counts": {
+  "pooled_auc": 0.73840630363892,
+  "per_user_auc": 0.6114520061420267,
+  "extra_rows": 0,
+  "extra_disliked": 0,
+  "cook_hr10_uniform": 0.5663224781572677,
+  "cook_hr10_popular": 0.10709984883035692
+ },
+ "+ taster-rated own reviews as training rows": {
+  "pooled_auc": 0.7369183227228512,
+  "per_user_auc": 0.6077144780256161,
+  "extra_rows": 11097,
+  "extra_disliked": 1874,
+  "cook_hr10_uniform": 0.5655281969817315,
+  "cook_hr10_popular": 0.10999513182505316
+ },
+ "+ both (popularity counts and training rows)": {
+  "pooled_auc": 0.7373825087792327,
+  "per_user_auc": 0.6107335729799891,
+  "extra_rows": 11097,
+  "extra_disliked": 1874,
+  "cook_hr10_uniform": 0.5661687463168413,
+  "cook_hr10_popular": 0.10771477619206231
+ },
+ "+ both, with the taster's probabilities as soft labels": {
+  "pooled_auc": 0.7384918580864379,
+  "per_user_auc": 0.6148226205300305,
+  "extra_rows": 11097,
+  "extra_disliked": 1874,
+  "cook_hr10_uniform": 0.5661687463168413,
+  "cook_hr10_popular": 0.10771477619206231
+ },
+ "control: self-training (model labels its own extra rows)": {
+  "pooled_auc": 0.7377551761445089,
+  "per_user_auc": 0.6145549591237225,
+  "extra_rows": 23373,
+  "extra_disliked": 3,
+  "cook_hr10_uniform": 0.5655794409285403,
+  "cook_hr10_popular": 0.10922647262292141
+ }
+}

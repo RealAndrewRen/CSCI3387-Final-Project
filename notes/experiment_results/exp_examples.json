@@ -1,0 +1,284 @@
+{
+ "xgb": [
+  {
+   "kind": "success: disliked, moved down",
+   "recipe": "versatile cheese ball",
+   "stars": 1,
+   "user_mean_first10": 2.0,
+   "user_std_first10": 1.41,
+   "user_last3": 2.0,
+   "user_low_share": 0.7,
+   "recipe_mean_stars": 4.66,
+   "recipe_star_spread": 0.47,
+   "p_like_m2": 0.755,
+   "p_like_new": 0.477
+  },
+  {
+   "kind": "success: disliked, moved down",
+   "recipe": "the sweetest blueberry muffins",
+   "stars": 3,
+   "user_mean_first10": 3.0,
+   "user_std_first10": 1.0,
+   "user_last3": 4.33,
+   "user_low_share": 0.4,
+   "recipe_mean_stars": 4.47,
+   "recipe_star_spread": 1.05,
+   "p_like_m2": 0.868,
+   "p_like_new": 0.622
+  },
+  {
+   "kind": "success: disliked, moved down",
+   "recipe": "crock pot chicken with black beans   cream cheese",
+   "stars": 3,
+   "user_mean_first10": 3.4,
+   "user_std_first10": 1.43,
+   "user_last3": 3.0,
+   "user_low_share": 0.2,
+   "recipe_mean_stars": 4.5,
+   "recipe_star_spread": 0.91,
+   "p_like_m2": 0.791,
+   "p_like_new": 0.559
+  },
+  {
+   "kind": "success: liked, moved up",
+   "recipe": "portabella mushroom pastries",
+   "stars": 4,
+   "user_mean_first10": 2.8,
+   "user_std_first10": 1.08,
+   "user_last3": 2.67,
+   "user_low_share": 0.3,
+   "recipe_mean_stars": 4.75,
+   "recipe_star_spread": 0.0,
+   "p_like_m2": 0.423,
+   "p_like_new": 0.776
+  },
+  {
+   "kind": "success: liked, moved up",
+   "recipe": "chinese sweet and sour sauce",
+   "stars": 4,
+   "user_mean_first10": 3.6,
+   "user_std_first10": 0.66,
+   "user_last3": 4.0,
+   "user_low_share": 0.0,
+   "recipe_mean_stars": 4.02,
+   "recipe_star_spread": 0.99,
+   "p_like_m2": 0.519,
+   "p_like_new": 0.845
+  },
+  {
+   "kind": "success: liked, moved up",
+   "recipe": "hummus with chipotles   a hint of orange",
+   "stars": 5,
+   "user_mean_first10": 3.1,
+   "user_std_first10": 1.51,
+   "user_last3": 4.0,
+   "user_low_share": 0.4,
+   "recipe_mean_stars": 4.03,
+   "recipe_star_spread": 1.63,
+   "p_like_m2": 0.323,
+   "p_like_new": 0.645
+  },
+  {
+   "kind": "failure: disliked, moved up",
+   "recipe": "frito lay bean dip",
+   "stars": 1,
+   "user_mean_first10": 2.6,
+   "user_std_first10": 1.43,
+   "user_last3": 3.0,
+   "user_low_share": 0.5,
+   "recipe_mean_stars": 4.73,
+   "recipe_star_spread": 0.72,
+   "p_like_m2": 0.409,
+   "p_like_new": 0.662
+  },
+  {
+   "kind": "failure: disliked, moved up",
+   "recipe": "mom s macaroni and cheese",
+   "stars": 3,
+   "user_mean_first10": 2.8,
+   "user_std_first10": 1.08,
+   "user_last3": 2.67,
+   "user_low_share": 0.3,
+   "recipe_mean_stars": 4.71,
+   "recipe_star_spread": null,
+   "p_like_m2": 0.461,
+   "p_like_new": 0.709
+  },
+  {
+   "kind": "failure: disliked, moved up",
+   "recipe": "golden fried tofu bites",
+   "stars": 3,
+   "user_mean_first10": 2.8,
+   "user_std_first10": 1.08,
+   "user_last3": 2.67,
+   "user_low_share": 0.3,
+   "recipe_mean_stars": 4.75,
+   "recipe_star_spread": 0.0,
+   "p_like_m2": 0.583,
+   "p_like_new": 0.827
+  },
+  {
+   "kind": "failure: liked, moved down",
+   "recipe": "chicken broccoli noodle bake",
+   "stars": 4,
+   "user_mean_first10": 3.0,
+   "user_std_first10": 1.0,
+   "user_last3": 4.33,
+   "user_low_share": 0.4,
+   "recipe_mean_stars": 4.63,
+   "recipe_star_spread": 0.49,
+   "p_like_m2": 0.854,
+   "p_like_new": 0.561
+  },
+  {
+   "kind": "failure: liked, moved down",
+   "recipe": "honey garlic meatloaf",
+   "stars": 4,
+   "user_mean_first10": 3.8,
+   "user_std_first10": 0.98,
+   "user_last3": 4.33,
+   "user_low_share": 0.2,
+   "recipe_mean_stars": 4.65,
+   "recipe_star_spread": null,
+   "p_like_m2": 0.875,
+   "p_like_new": 0.653
+  },
+  {
+   "kind": "failure: liked, moved down",
+   "recipe": "slow roasted whole chicken",
+   "stars": 4,
+   "user_mean_first10": 3.0,
+   "user_std_first10": 1.0,
+   "user_last3": 4.33,
+   "user_low_share": 0.4,
+   "recipe_mean_stars": 4.47,
+   "recipe_star_spread": 1.0,
+   "p_like_m2": 0.785,
+   "p_like_new": 0.573
+  }
+ ],
+ "share_dislikes_moved_down": 0.5636704119850188,
+ "share_likes_moved_up": 0.5139580296487802,
+ "rule_misses": [
+  {
+   "recipe": "zebra cheesecake bars",
+   "group": "meat",
+   "error": "false alarm",
+   "ingredients": "oreo cookies; butter; cream cheese; sugar; milk; cool whip topping; jell-o chocolate pudding and pie filling"
+  },
+  {
+   "recipe": "raspberry trifle",
+   "group": "egg",
+   "error": "missed",
+   "ingredients": "poundcake; vanilla flavor instant pudding and pie filling mix; raspberry jam; fresh raspberries; whipped cream; fresh raspberry"
+  },
+  {
+   "recipe": "favorite quick   easy spaghetti and meatballs",
+   "group": "egg",
+   "error": "missed",
+   "ingredients": "olive oil; bell pepper; spaghetti sauce; diced tomatoes with green pepper celery and onion; dry red wine; oregano; basil; garlic; meatballs; whole wheat spaghet"
+  },
+  {
+   "recipe": "quick huevos rancheros for one",
+   "group": "gluten",
+   "error": "false alarm",
+   "ingredients": "sweet onion; olive oil; diced tomato; mild enchilada sauce; corn tortillas; refried beans; eggs; low-fat cheddar cheese; green onion"
+  },
+  {
+   "recipe": "chinese style omelette",
+   "group": "gluten",
+   "error": "missed",
+   "ingredients": "peanut oil; salt; fresh bean sprout; eggs; green onion; fresh cilantro; oyster sauce; water"
+  },
+  {
+   "recipe": "corned beef and cabbage in guinness",
+   "group": "gluten",
+   "error": "missed",
+   "ingredients": "corned beef brisket; guinness draught; yellow onion; garlic cloves; bay leaf; ground cinnamon; ground cloves; ground allspice; ground black pepper; cabbage; whi"
+  },
+  {
+   "recipe": "light er  ham and broccoli casserole",
+   "group": "egg",
+   "error": "missed",
+   "ingredients": "medium noodles; fresh broccoli; butter; flour; kosher salt; spicy mustard; black pepper; 2% low-fat milk; cheddar cheese; ham; slivered almonds"
+  },
+  {
+   "recipe": "baja chipotle fish tacos",
+   "group": "gluten",
+   "error": "false alarm",
+   "ingredients": "lawry baja chipotle marinade; cod; mayonnaise; sour cream; taco-size corn tortillas; green cabbage"
+  },
+  {
+   "recipe": "branston pickle balsamic vinaigrette",
+   "group": "gluten",
+   "error": "missed",
+   "ingredients": "pickle; water; balsamic vinegar; garlic cloves; dried oregano; granulated sugar; pepper; salt; extra virgin olive oil"
+  },
+  {
+   "recipe": "chocolate mint crinkle cookies",
+   "group": "dairy",
+   "error": "missed",
+   "ingredients": "all-purpose flour; unsweetened cocoa powder; baking powder; salt; granulated sugar; vegetable oil; eggs; vanilla extract; peppermint extract; powdered sugar; gr"
+  },
+  {
+   "recipe": "on your way to five a day stir fry",
+   "group": "gluten",
+   "error": "missed",
+   "ingredients": "oil; turkey; garlic cloves; fresh ginger; red chili pepper; spring onions; carrot; mushrooms; lime juice; fish sauce; oyster sauce; savoy cabbage; bean sprouts"
+  },
+  {
+   "recipe": "taco shortcakes",
+   "group": "egg",
+   "error": "missed",
+   "ingredients": "boneless pork shoulder; taco seasoning mix; refried beans; velveeta cheese; corn muffins; lettuce; chopped tomato; sour cream; fresh cilantro"
+  },
+  {
+   "recipe": "spicy corn and chorizo nachos",
+   "group": "gluten",
+   "error": "false alarm",
+   "ingredients": "tortilla chips; cheddar cheese; chorizo sausage; frozen corn; pickled jalapeno pepper"
+  },
+  {
+   "recipe": "tortellini with mushroom and garlic sauce",
+   "group": "egg",
+   "error": "missed",
+   "ingredients": "cheese tortellini; olive oil; mixed mushrooms; garlic; peas; roasted red peppers; salt; black pepper; parmesan cheese"
+  },
+  {
+   "recipe": "loco mocha oatmeal",
+   "group": "dairy",
+   "error": "missed",
+   "ingredients": "nuts; dried fruit; coffee; oatmeal; hot cocoa mix; peanut butter; cinnamon"
+  },
+  {
+   "recipe": "teriyaki ranch chicken",
+   "group": "egg",
+   "error": "missed",
+   "ingredients": "boneless skinless chicken breast halves; teriyaki sauce; ranch dressing; cracker crumb"
+  },
+  {
+   "recipe": "mom s eggs and tortillas",
+   "group": "gluten",
+   "error": "false alarm",
+   "ingredients": "eggs; corn tortillas; oil; fresh tomatoes; fresh cilantro; lime wedge; salt; pepper"
+  },
+  {
+   "recipe": "curried zucchini and potatoes",
+   "group": "gluten",
+   "error": "missed",
+   "ingredients": "zucchini; potatoes; turmeric; garlic salt; vegetable oil; ginger paste; ground cumin; chili powder; tomatoes; sugar; water; fresh cilantro; chapati"
+  },
+  {
+   "recipe": "island punch",
+   "group": "gluten",
+   "error": "false alarm",
+   "ingredients": "water; white sugar; frozen lemonade concentrate; frozen orange juice concentrate; orange sherbet; ginger ale; carbonated water; maraschino cherries; orange; ice"
+  },
+  {
+   "recipe": "tomato soup with avocado",
+   "group": "gluten",
+   "error": "missed",
+   "ingredients": "tomato soup; water; beef broth; dried oregano; garlic powder"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "describe": {
+  "like rate by category (test ratings, 8 largest)": {
+   "Dessert": {
+    "mean": 0.927,
+    "size": 3625
+   },
+   "One Dish Meal": {
+    "mean": 0.917,
+    "size": 3266
+   },
+   "Lunch/Snacks": {
+    "mean": 0.939,
+    "size": 2998
+   },
+   "Vegetable": {
+    "mean": 0.936,
+    "size": 2211
+   },
+   "Breakfast": {
+    "mean": 0.935,
+    "size": 1575
+   },
+   "Chicken": {
+    "mean": 0.922,
+    "size": 1476
+   },
+   "Pork": {
+    "mean": 0.933,
+    "size": 1411
+   },
+   "Quick Breads": {
+    "mean": 0.925,
+    "size": 1353
+   }
+  },
+  "seasonal recipes, in season": 0.9433085501858736,
+  "seasonal recipes, out of season": 0.9403186605455036,
+  "n seasonal in / out": [
+   3228,
+   3703
+  ],
+  "like rate by weekday": {
+   "0.0": 0.93,
+   "1.0": 0.932,
+   "2.0": 0.93,
+   "3.0": 0.934,
+   "4.0": 0.931,
+   "5.0": 0.936,
+   "6.0": 0.93
+  }
+ },
+ "v2": {
+  "val_auc": 0.7449464027632471,
+  "trees": 135,
+  "test_auc": 0.7584847339571376,
+  "test_user_auc": 0.6597060731081112
+ },
+ "v2_context": {
+  "val_auc": 0.7452050281514009,
+  "trees": 135,
+  "test_auc": 0.7595223938805007,
+  "test_user_auc": 0.657750893679861
+ },
+ "diff": 0.0010376599233631323,
+ "diff_ci": [
+  0.00013218234174665612,
+  0.0019826956906282196
+ ],
+ "single_val_auc": {
+  "ctx_same_cat_mean": 0.5378380334802376,
+  "ctx_same_cat_n": 0.5205341256265139,
+  "ctx_cat_like_rate": 0.5248638228765243,
+  "ctx_seasonal": 0.5146916196685867,
+  "ctx_in_season": 0.5055154057298328,
+  "ctx_month": 0.5003290489496359,
+  "ctx_weekday": 0.5026233643178517
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "baseline": {
+  "cook_hr10_uniform": 0.5652719772476876,
+  "cook_hr10_popular": 0.0912654692664429,
+  "liked_hr10_cook_x_like": 0.5544706950136142,
+  "like_per_user_auc": 0.6047510981065709,
+  "like_per_user_auc_popularity": 0.5941740669207225
+ },
+ "+ sentence embeddings": {
+  "cook_hr10_uniform": 0.567065515385995,
+  "cook_hr10_popular": 0.09154731097389121,
+  "liked_hr10_cook_x_like": 0.554690723067191,
+  "like_per_user_auc": 0.6137969840250626,
+  "like_per_user_auc_popularity": 0.5941740669207225
+ }
+}

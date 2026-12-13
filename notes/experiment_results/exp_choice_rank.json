@@ -1,0 +1,113 @@
+{
+ "validation": [
+  {
+   "model": "classifier (the robust choice model)",
+   "available": 0.5413333333333333,
+   "available-popular": 0.36333333333333334,
+   "all-recipes": 0.6536666666666666,
+   "average": 0.5194444444444445,
+   "available low": 0.521508134681554,
+   "available high": 0.5560131623071765
+  },
+  {
+   "model": "ranker, rank:ndcg",
+   "available": 0.5386666666666666,
+   "available-popular": 0.36233333333333334,
+   "all-recipes": 0.6543333333333333,
+   "average": 0.5184444444444445,
+   "available low": 0.5230968199591681,
+   "available high": 0.5557293794808689
+  },
+  {
+   "model": "ranker, rank:pairwise",
+   "available": 0.5393333333333333,
+   "available-popular": 0.35033333333333333,
+   "all-recipes": 0.652,
+   "average": 0.5138888888888888,
+   "available low": 0.523137527330963,
+   "available high": 0.5624239776663632
+  }
+ ],
+ "test": [
+  {
+   "model": "classifier (the robust choice model)",
+   "available": 0.5355,
+   "available-popular": 0.366,
+   "all-recipes": 0.653125,
+   "average": 0.5182083333333333,
+   "available low": 0.5236275925470201,
+   "available high": 0.5496993281722579
+  },
+  {
+   "model": "popularity so far",
+   "available": 0.367125,
+   "available-popular": 0.104875,
+   "all-recipes": 0.42225,
+   "average": 0.2980833333333333,
+   "available low": 0.35358209751413633,
+   "available high": 0.3836568450816668
+  },
+  {
+   "model": "ranker, rank:ndcg",
+   "available": 0.534625,
+   "available-popular": 0.363875,
+   "all-recipes": 0.6495,
+   "average": 0.516,
+   "available low": 0.5220452672865691,
+   "available high": 0.5487107089652232
+  },
+  {
+   "model": "ranker, rank:pairwise",
+   "available": 0.53725,
+   "available-popular": 0.348,
+   "all-recipes": 0.649875,
+   "average": 0.5117083333333333,
+   "available low": 0.5243282575096274,
+   "available high": 0.550660404536704
+  }
+ ],
+ "best_ranker": "ranker, rank:ndcg",
+ "chosen_on_validation": "classifier (the robust choice model)",
+ "ranker_minus_classifier": {
+  "mean": -0.002208333333333334,
+  "low": -0.006247546826836369,
+  "high": 0.002251849937836094
+ },
+ "full_catalog": {
+  "popularity so far": {
+   "HR@10": 0.027522935779816515,
+   "HR@100": 0.06880733944954129,
+   "HR@1000": 0.21559633027522937,
+   "median rank": 20229.0,
+   "median percentile": 25.379237893785234
+  },
+  "classifier (the robust choice model)": {
+   "HR@10": 0.0045871559633027525,
+   "HR@100": 0.06422018348623854,
+   "HR@1000": 0.19724770642201836,
+   "median rank": 7248.5,
+   "median percentile": 7.234437695121054
+  },
+  "ranker, rank:ndcg": {
+   "HR@10": 0.009174311926605505,
+   "HR@100": 0.05963302752293578,
+   "HR@1000": 0.19724770642201836,
+   "median rank": 6516.0,
+   "median percentile": 7.320129709297801
+  },
+  "random order": {
+   "HR@10": 0.00012744498993669237,
+   "HR@100": 0.0012744498993669236,
+   "HR@1000": 0.012744498993669237,
+   "median rank": 58747.25,
+   "median percentile": 50.0
+  }
+ },
+ "full_catalog_n": 218,
+ "full_catalog_median_candidates": 117494.5,
+ "trees": {
+  "classifier (the robust choice model)": 955,
+  "ranker, rank:pairwise": 400,
+  "ranker, rank:ndcg": 1000
+ }
+}

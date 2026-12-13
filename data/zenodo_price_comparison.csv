@@ -1,0 +1,269 @@
+ingredient,Price,product,n_products,app_price,uses,staple,app_default,calibrated
+adobo seasoning,4.99,"Frontier Co-op Organic Adobo Seasoning, Sea Salt with Organic Garlic, Onion, Black Pepper, Oregano, Bay Leaf, Turmeric",1,2.49,94.0,False,True,2.8831111111111114
+alfredo sauce,9.99,"Alfredo Pasta Sauce, 15 OZ",1,2.49,286.0,False,True,5.772000000000001
+all-purpose flour,3.39,"Unbleached All-Purpose Flour, 32 OZ",10,0.55,12580.0,False,False,1.958666666666667
+almond flour,8.09,"365 by Whole Foods Market, Almond Flour, 16 Ounce",3,0.55,81.0,False,False,4.674222222222222
+american cheese,5.74,"Organic American Cheese Singles, 8 OZ",2,4.628,614.0,False,False,3.316444444444445
+angel hair pasta,1.99,"365 by Whole Foods Market, Organic Angel Hair Pasta, 16 Ounce",2,1.486,384.0,False,False,1.1497777777777778
+apple butter,9.49,"Apple Butter No Sugar Added, 19 OZ",2,4.869,118.0,False,False,5.4831111111111115
+apple cider,6.29,"Cider, 33.8 FZ",1,1.315,487.0,False,False,3.6342222222222227
+apple juice,3.59,"365 by Whole Foods Market, Organic Reduced-Sugar Apple Juice, 64 Fl Oz",4,1.315,787.0,False,False,2.074222222222222
+applesauce,6.79,"Applesauce Golden Fuji No Sugar Added, 26 OZ",3,2.49,973.0,False,True,3.9231111111111114
+arborio rice,3.49,"365 by Whole Foods Market, Arborio White Rice, 16 Ounce",2,0.959,296.0,False,False,2.0164444444444447
+arugula,3.49,"Organic Wild Red Arugula, 4 OZ",1,2.49,270.0,False,True,2.0164444444444447
+asparagus,5.49,"365 by Whole Foods Market, Asparagus Spears, 12 Ounce",1,2.49,856.0,False,True,3.1720000000000006
+bacon,8.69,"Organic Bacon, 8 OZ",1,6.595,5480.0,False,False,5.020888888888889
+baking powder,5.99,"Baking Powder, 14 OZ",1,2.49,13687.0,False,True,3.4608888888888893
+baking soda,3.29,"Baking Soda, 16 OZ",1,2.49,11276.0,False,True,1.900888888888889
+balsamic vinegar,10.99,"Whole Foods Market, Premium Super Dense Balsamic Vinegar, 8.5 Fl Oz",2,2.49,3027.0,False,True,6.349777777777779
+barbecue sauce,5.11,"Organic Classic Bbq Sauce, 8.5 OZ",3,2.49,1227.0,False,True,2.952444444444445
+barley,2.79,"Organic Italian Barley, 8.8 OZ",1,2.49,279.0,False,True,1.612
+basil,3.99,"Basil, 1.25 OZ",1,2.49,2131.0,False,True,2.305333333333334
+basmati rice,5.99,"365 by Whole Foods Market, Organic Basmati Rice, 20 Ounce",5,0.959,380.0,False,False,3.4608888888888893
+bay leaf,3.99,Organic Bay Leaves,1,2.49,4036.0,False,True,2.305333333333334
+beef,7.49,"365 By Whole Foods Market, Ground Beef 80% Lean/20% Fat, 16 Ounce",4,6.519,455.0,False,False,4.3275555555555565
+beef broth,4.99,"Low Sodium Beef Broth, 32 OZ",13,2.49,1961.0,False,True,2.8831111111111114
+beef stock,4.99,"Beef Cooking Broth, 32 OZ",4,2.49,683.0,False,True,2.8831111111111114
+beet juice,7.77,"Organic Pure Beet Juice, 32 FZ",1,2.49,22.0,False,True,4.489333333333334
+bell pepper,4.66,"Organic Red Pepper Strips, 12 OZ",1,2.437,1702.0,False,False,2.692444444444445
+biscuit dough,8.99,"Buttermilk Biscuits, 12.1 OZ",1,2.49,29.0,False,True,5.194222222222223
+bittersweet chocolate,6.6,"Bittersweet Baking Bar, 6 OZ",1,2.49,370.0,False,True,3.8133333333333335
+black pepper,7.49,"Organic Ground Black Pepper, 4 OZ",1,0.0,10077.0,True,False,4.3275555555555565
+blackberry jam,5.29,"365 Everyday Value, Organic Blackberry Conserve, 17 oz",2,2.49,16.0,False,True,3.0564444444444447
+bread,4.29,"Gluten Free Multigrain Bread, 20 OZ",18,1.896,1529.0,False,False,2.478666666666667
+bread dough,2.79,WHOLE FOODS MARKET Italian Semolina Half Loaf,3,1.896,23.0,False,False,1.612
+bread flour,4.19,"Organic Bread Flour, 32 OZ",3,0.55,722.0,False,False,2.4208888888888893
+brie cheese,14.99,"Brie Triple Crème, 8 OZ",1,5.85,282.0,False,False,8.66088888888889
+brown rice,5.49,"Nature's Blend Rice, 24 OZ",7,0.959,539.0,False,False,3.1720000000000006
+buckwheat flour,6.29,"Organic Buckwheat Flour, 22 OZ",2,0.55,91.0,False,False,3.6342222222222227
+butter,4.43,"Unsalted Butter, 8 OZ",7,4.869,43952.0,False,False,2.559555555555556
+buttermilk,5.49,"Organic Low Fat Buttermilk, 1 QT",1,2.49,3172.0,False,True,3.1720000000000006
+butternut squash,3.39,"365 by Whole Foods Market, Organic Butternut Squash, 16 Ounce",3,2.49,595.0,False,True,1.958666666666667
+cake flour,5.69,"Unbleached Cake Flour, 32 OZ",1,0.55,445.0,False,False,3.287555555555556
+cake mix,5.19,"365 by Whole Foods Market, Gluten Free Yellow Cake Mix, 16 OZ",3,2.49,2333.0,False,True,2.9986666666666673
+canola oil,3.99,Vegetable Oil,3,0.0,3284.0,True,False,2.305333333333334
+cantaloupe,3.99,Cantaloupe,1,2.49,234.0,False,True,2.305333333333334
+cauliflower,3.29,"365 by Whole Foods Market, Organic Cauliflower, 16 Ounce",2,2.49,844.0,False,True,1.900888888888889
+caviar,11.99,WHOLE FOODS MARKET Lake Whitefish Caviar,3,2.49,6.0,False,True,6.927555555555556
+celery,3.99,Organic Celery Bunch,1,2.49,7548.0,False,True,2.305333333333334
+cereal,6.09,"Rice Chex Cereal, 12 OZ",2,2.49,97.0,False,True,3.518666666666667
+cheese,2.09,"Cream Cheese, 8 OZ",2,5.85,2310.0,False,False,1.2075555555555555
+cheese ravioli,3.99,"Lowfat Cheese Ravioli, 9 OZ",2,5.85,103.0,False,False,2.305333333333334
+cheese spread,2.49,"Soft Cream Cheese, 8 OZ",1,5.85,153.0,False,False,1.438666666666667
+cherry juice,5.99,"365 By Whole Foods Market, Organic Tart Cherry Juice, No Sugar Added, 32 Fl Oz",3,3.229,47.0,False,False,3.4608888888888893
+chicken breast,5.29,"Organic Chicken Breast in Water, 5 OZ",1,4.365,7908.0,False,False,3.0564444444444447
+chicken broth,2.99,"365 by Whole Foods Market, Organic Chicken Stock, 32 FZ",15,2.49,8525.0,False,True,1.727555555555556
+chicken gravy mix,2.19,SIMPLY ORGANIC Organic Chicken Gravy Mix,1,1.894,20.0,False,False,1.2653333333333334
+chicken soup base,4.69,"Organic Low Sodium Chicken Broth, 32 FZ",6,2.49,36.0,False,True,2.709777777777778
+chicken stock,2.99,"365 by Whole Foods Market, Organic Chicken Stock, 32 FZ",14,2.49,3218.0,False,True,1.727555555555556
+chili powder,7.29,"Simply Organic Chili Powder, Certified Organic",1,2.49,5409.0,False,True,4.212000000000001
+chili sauce,5.99,"Sriracha Chili Sauce, 18 OZ",2,2.49,1334.0,False,True,3.4608888888888893
+chipotle pepper,3.29,"Chipotle Peppers In Adobo Sauce, 7 OZ",1,2.49,96.0,False,True,1.900888888888889
+chocolate,4.45,"Pure Dark Chocolate Bar, 2.1 OZ",1,2.49,830.0,False,True,2.5711111111111116
+chocolate syrup,4.69,"365 by Whole Foods Market, Organic Chocolate Syrup, 15.8 Ounce",1,2.49,502.0,False,True,2.709777777777778
+chutney,6.65,"Mango Chutney, 10 OZ",1,2.49,111.0,False,True,3.842222222222223
+cilantro,1.29,Natures Reward Cilantro,1,2.49,2702.0,False,True,0.7453333333333334
+cinnamon,3.99,Organic Cinnamon Sticks,1,2.49,9958.0,False,True,2.305333333333334
+cocoa powder,12.79,"Organic Cacao Powder, 8 OZ",1,2.49,1080.0,False,True,7.389777777777778
+coconut,3.99,"Organic Shredded Coconut, 8 OZ",5,2.49,1242.0,False,True,2.305333333333334
+coconut flour,3.99,"365 by Whole Foods Market, Organic Coconut Flour, 16 Ounce",1,0.55,41.0,False,False,2.305333333333334
+coconut milk,2.29,"Organic Light Coconut Milk, 13.5 FZ",6,4.163,1190.0,False,False,1.3231111111111113
+coconut oil,6.49,"365 by Whole Foods Market, Organic Refined Coconut Oil",1,2.49,161.0,False,True,3.749777777777778
+coconut water,3.19,"Pure Coconut Water With Pulp, 17.5 FZ",9,2.49,12.0,False,True,1.8431111111111114
+coffee,6.79,"Medium Roast Pure Black Coffee, 48 FZ",1,6.351,327.0,False,False,3.9231111111111114
+cola,1.89,"Cola Soda Slim Single, 12 FZ",1,2.305,67.0,False,False,1.092
+cooking oil,3.99,Vegetable Oil,17,0.0,1079.0,True,False,2.305333333333334
+cooking wine,14.29,"Mirin Rice Cooking Wine, 10.1 FZ",1,13.213,26.0,False,False,8.256444444444444
+corn,2.99,"Organic Whole Kernel Sweet Corn, 15 OZ",1,1.035,1598.0,False,False,1.727555555555556
+corn flakes cereal,6.29,"Organic Traditional Corn Flakes, 10.6 OZ",1,2.49,50.0,False,True,3.6342222222222227
+corn muffin mix,5.19,"Cornbread Mix, 20 OZ",1,1.035,99.0,False,False,2.9986666666666673
+corn oil,3.99,Vegetable Oil,3,1.035,310.0,False,False,2.305333333333334
+cornmeal,4.19,"Cornmeal, 24 OZ",2,2.49,1131.0,False,True,2.4208888888888893
+cornstarch,3.49,"Organic Cornstarch, 6 OZ",2,2.49,5601.0,False,True,2.0164444444444447
+cotija cheese,3.29,"Cotija Cheese, 4 OZ",1,5.85,31.0,False,False,1.900888888888889
+cottage cheese,2.79,"Organic Classic Cottage Cheese, 5 OZ",7,2.49,1138.0,False,True,1.612
+couscous,3.99,"365 by Whole Foods Market, Organic Couscous, 10 Ounce",3,2.49,557.0,False,True,2.305333333333334
+crab,24.99,PONTCHARTRAIN BLUE CRAB Lump Crab Meat,1,2.49,75.0,False,True,14.438666666666666
+crabmeat,24.99,PONTCHARTRAIN BLUE CRAB Lump Crab Meat,1,2.49,565.0,False,True,14.438666666666666
+cranberry juice,12.49,"Premium Pure Cranberry Juice, 32 FZ",1,2.49,364.0,False,True,7.216444444444445
+cranberry sauce,2.89,"365 by Whole Foods Market, Organic Whole Berry Cranberry Sauce, 14 Ounce",1,2.49,146.0,False,True,1.669777777777778
+cream,4.19,"Organic Heavy Cream, 1 PT",2,2.49,1644.0,False,True,2.4208888888888893
+cream cheese,2.09,"Cream Cheese, 8 OZ",9,2.49,8928.0,False,True,1.2075555555555555
+cream of mushroom soup,3.79,"Organic Mushroom Condensed Soup, 10.5 OZ",1,2.49,2027.0,False,True,2.189777777777778
+crystallized ginger,11.49,"Crystalized Ginger Chunks, 11 OZ",1,2.49,246.0,False,True,6.638666666666667
+dark chocolate,4.45,"Pure Dark Chocolate Bar, 2.1 OZ",2,2.49,358.0,False,True,2.5711111111111116
+deli ham,5.99,"Organic Black Forest Sliced Ham, 6 OZ",4,5.668,274.0,False,False,3.4608888888888893
+dijon mustard,3.19,"Dijon Mustard, 7.06 OZ",1,2.49,4528.0,False,True,1.8431111111111114
+dry milk powder,3.59,"Instant Lowfat Dry Milk Powder, 3.44 OZ",1,2.49,233.0,False,True,2.074222222222222
+egg,7.49,Large Grade A Eggs,2,4.211,38703.0,False,False,4.3275555555555565
+egg substitute,5.29,"Egg Replacer Powder, 12 OZ",1,4.211,599.0,False,False,3.0564444444444447
+elbow macaroni,1.19,"365 Everyday Value, Elbows, 16 oz",2,1.486,859.0,False,False,0.6875555555555556
+enchilada sauce,3.69,"Organic Red Enchilada Sauce, 15.5 OZ",5,2.49,259.0,False,True,2.132
+feta cheese,4.99,"Feta Crumbles, 6 OZ",3,5.85,2154.0,False,False,2.8831111111111114
+fettuccine pasta,1.99,"365 by Whole Foods Market, Organic Fettuccine, 16 OZ",3,1.486,222.0,False,False,1.1497777777777778
+fish sauce,10.99,"Fish Sauce, 8.45 FZ",2,2.49,974.0,False,True,6.349777777777779
+fish stock,6.29,"Seafood Stock, 32 FZ",1,2.49,92.0,False,True,3.6342222222222227
+flour,3.19,"365 by Whole Foods Market, Organic Whole Wheat Pastry Flour, 32 Ounce",25,0.55,20770.0,False,False,1.8431111111111114
+french bread,5.58,"Take Bake Classic Baguette, 8.5 OZ",2,1.896,863.0,False,False,3.224
+fruit jam,9.49,"Jam Black Raspberry Seedless, 19 OZ",1,2.49,10.0,False,True,5.4831111111111115
+garlic,3.89,"Crushed Garlic, 2.8 OZ",1,2.49,14312.0,False,True,2.247555555555556
+ginger,3.89,"Crushed Ginger, 2.5 OZ",1,2.49,2797.0,False,True,2.247555555555556
+ginger ale,1.89,"Ginger Ale Soda Slim Single, 12 FZ",2,2.49,282.0,False,True,1.092
+goat cheese,5.49,"Fresh Goat Cheese, 4 OZ",3,2.49,560.0,False,True,3.1720000000000006
+gouda cheese,3.29,"Shredded Gouda, 8 OZ",2,5.85,145.0,False,False,1.900888888888889
+graham cracker crust,4.99,"365 by Whole Foods Market, Graham Crackers, 14.4 Ounce",1,2.49,321.0,False,True,2.8831111111111114
+grapefruit juice,4.99,"Ruby Red Grapefruit Juice, 52 FZ",2,1.189,126.0,False,False,2.8831111111111114
+grapeseed oil,5.99,"365 by Whole Foods Market, Canola Oil",2,2.359,120.0,False,False,3.4608888888888893
+ground beef,7.49,"365 By Whole Foods Market, Ground Beef 80% Lean/20% Fat, 16 Ounce",4,4.778,4732.0,False,False,4.3275555555555565
+gruyere cheese,5.99,Gruyere Shredded Cheese,3,5.85,368.0,False,False,3.4608888888888893
+guacamole,4.49,Traditional Guacamole Single Serve Multipack,4,2.49,230.0,False,True,2.5942222222222227
+haddock,29.99,"Haddock Fillet, 32 OZ",1,2.49,29.0,False,True,17.327555555555556
+half-and-half,3.69,"Organic Half And Half, 16 FZ",2,2.49,1891.0,False,True,2.132
+half-and-half cream,3.69,"Organic Half And Half, 16 FZ",3,2.49,669.0,False,True,2.132
+ham,5.99,"Organic Black Forest Sliced Ham, 6 OZ",7,5.668,1408.0,False,False,3.4608888888888893
+heavy cream,4.19,"Organic Heavy Cream, 1 PT",3,2.49,3437.0,False,True,2.4208888888888893
+heavy whipping cream,4.19,"Organic Heavy Cream, 1 PT",3,2.49,664.0,False,True,2.4208888888888893
+honey,11.5,"Organic Honey, 24 OZ",1,2.49,7416.0,False,True,6.644444444444445
+hot pepper sauce,4.92,"Sriracha Hot Sauce, 12 FZ",1,2.49,1040.0,False,True,2.842666666666667
+hot sauce,4.92,"Sriracha Hot Sauce, 12 FZ",5,2.49,1630.0,False,True,2.842666666666667
+ice cream,4.79,"Ice Cream Vanilla, 1 PT",4,5.722,139.0,False,False,2.767555555555556
+italian bread,2.79,WHOLE FOODS MARKET Italian Semolina Half Loaf,2,1.896,343.0,False,False,1.612
+italian cheese blend,3.79,"365 by Whole Foods Market, Italian Cheese Blend, Shaved, 5 Ounce",2,5.85,115.0,False,False,2.189777777777778
+italian seasoning,7.29,"Simply Organic Italian Seasoning,",1,2.49,1618.0,False,True,4.212000000000001
+jalapeno pepper,3.99,"Sliced Hot Jalapeno Peppers, 12 FZ",1,2.49,1653.0,False,True,2.305333333333334
+jasmine rice,3.79,"Organic Jasmine Rice, 8.5 OZ",7,0.959,149.0,False,False,2.189777777777778
+jicama,4.99,Jicama Spears,1,2.49,158.0,False,True,2.8831111111111114
+ketchup,5.61,"Organic Unsweetened Ketchup, 11.3 OZ",2,2.49,3149.0,False,True,3.241333333333334
+lamb,11.99,"Ground Lamb, 16 OZ",1,2.49,153.0,False,True,6.927555555555556
+lemon,10.29,"Organic Pure Lemon, 32 FZ",1,2.157,2914.0,False,False,5.945333333333333
+lemon-lime soda,1.85,"Lemon Lime Prebiotic Soda 12FZ, 12 FZ",2,2.157,7.0,False,False,1.068888888888889
+lemonade,1.89,"Lemonade, 12 FZ",1,2.157,78.0,False,False,1.092
+lettuce,2.99,"Shredded Iceberg Lettuce, 8 OZ",3,2.865,4178.0,False,False,1.727555555555556
+lime juice,7.49,POLENGHI Organic Lime Juice,1,2.49,2817.0,False,True,4.3275555555555565
+lobster,9.77,SEAFOOD Lobster Tail,1,2.49,50.0,False,True,5.6448888888888895
+lobster meat,9.77,SEAFOOD Lobster Tail,1,2.49,33.0,False,True,5.6448888888888895
+lobster tail,9.77,SEAFOOD Lobster Tail,1,2.49,33.0,False,True,5.6448888888888895
+mango,3.99,"Organic Mango Chunks, 10 OZ",3,2.49,832.0,False,True,2.305333333333334
+maple syrup,6.19,"365 by Whole Foods Market, Organic Grade A Golden Color Maple Syrup, 8 Fl Oz",3,2.49,1591.0,False,True,3.576444444444445
+marinara sauce,3.09,"365 by Whole Foods Market, Organic Tomato Basil Pasta Sauce",16,2.49,350.0,False,True,1.7853333333333334
+masa harina,6.7,"Chef-Grade Masa Harina, 35.2 OZ",1,2.49,48.0,False,True,3.8711111111111114
+masa harina flour,6.7,"Heirloom Blue Corn Masa Harina, 35.2 OZ",2,0.55,17.0,False,False,3.8711111111111114
+mascarpone cheese,5.49,"Mascarpone Cup, 8 OZ",1,5.85,218.0,False,False,3.1720000000000006
+matzo meal,3.79,Matzo Ball Mix,3,2.49,108.0,False,True,2.189777777777778
+mayonnaise,10.49,Avocado Oil Mayonnaise,3,2.49,8348.0,False,True,6.06088888888889
+mexican cheese blend,3.29,"Shredded Mexican Blend, 8 OZ",4,5.85,48.0,False,False,1.900888888888889
+milk,2.69,"Lowfat 1% Milk, 64 FZ",22,4.163,22053.0,False,False,1.5542222222222224
+molasses,5.99,"Blackstrap Molasses, 15 FZ",3,2.49,1333.0,False,True,3.4608888888888893
+monterey jack cheese,3.19,"Monterey Jack Bar, 8 OZ",2,5.85,2021.0,False,False,1.8431111111111114
+mustard,2.49,"365 by Whole Foods Market, Organic German Mustard, 8 Ounce",9,2.49,2312.0,False,True,1.438666666666667
+oaxaca cheese,4.99,"Oaxaca Cheese, 8 OZ",1,5.85,9.0,False,False,2.8831111111111114
+oil,3.99,Vegetable Oil,4,0.0,7927.0,True,False,2.305333333333334
+okra,3.99,Okra Conventional,1,2.49,134.0,False,True,2.305333333333334
+olive oil,10.99,"365 Everyday Value, Extra Virgin Olive Oil 100% Italian, 16.9 fl oz",15,0.0,31607.0,True,False,6.349777777777779
+onion powder,5.99,"Simply Organic White Onion Powder,",1,2.49,2576.0,False,True,3.4608888888888893
+orange juice,4.99,"No Pulp Orange Juice, 52 FZ",6,2.982,3523.0,False,False,2.8831111111111114
+oyster sauce,5.69,Sauce Oyster All Natural,1,2.49,495.0,False,True,3.287555555555556
+paprika,5.49,Frontier Culinary Spices Ground Paprika,1,2.49,6185.0,False,True,3.1720000000000006
+parmesan cheese,3.79,"Grated Parmesan, 5 OZ",4,5.85,12024.0,False,False,2.189777777777778
+pasta,3.49,Penne Rigate Pasta,2,1.486,912.0,False,False,2.0164444444444447
+pasta sauce,1.29,"365 by Whole Foods Market, Organic Tomato Sauce, 8 Ounce",36,2.49,411.0,False,True,0.7453333333333334
+peach nectar,8.99,"Peach Nectar, 33.8 FZ",1,2.088,43.0,False,False,5.194222222222223
+peanut butter,2.59,"No Stir Creamy Peanut Butter, 16 OZ",16,2.48,2023.0,False,False,1.4964444444444445
+pear,2.69,"365 by Whole Foods Market, Organic Pear Halves, 15 Ounce",1,1.552,638.0,False,False,1.5542222222222224
+pearl barley,2.79,"Organic Italian Barley, 8.8 OZ",1,2.49,284.0,False,True,1.612
+penne pasta,1.99,"Organic Penne Rigate Pasta, 16 OZ",4,1.486,563.0,False,False,1.1497777777777778
+pepperoni,4.49,"Uncured Pork Pepperoni, 5 OZ",3,2.49,559.0,False,True,2.5942222222222227
+pesto sauce,5.49,Basil Pesto Plin,5,2.49,508.0,False,True,3.1720000000000006
+phyllo dough,7.89,"Organic Fillo Dough, 16 OZ",1,2.49,120.0,False,True,4.558666666666667
+pie crust,9.89,"Organic Traditional Pie Dough 9 Inch, 16 OZ",1,2.49,586.0,False,True,5.714222222222223
+pie dough,9.89,"Organic Traditional Pie Dough 9 Inch, 16 OZ",1,2.49,18.0,False,True,5.714222222222223
+pie pastry,9.89,"Organic Traditional Pie Dough 9 Inch, 16 OZ",1,2.49,41.0,False,True,5.714222222222223
+pineapple,3.79,"Pineapple Chunks, 16 OZ",2,2.49,526.0,False,True,2.189777777777778
+pineapple juice,4.89,"Organic Pure Pineapple Juice, 12.5 FZ",4,2.49,993.0,False,True,2.8253333333333335
+pizza crust,4.99,Ancient Grain Pizza Dough,1,2.49,304.0,False,True,2.8831111111111114
+pizza dough,2.79,WHOLE FOODS MARKET Italian Semolina Half Loaf,2,2.49,278.0,False,True,1.612
+pizza sauce,2.49,"365 by Whole Foods Market, Organic Pizza Sauce, 14 Ounce",8,2.49,465.0,False,True,1.438666666666667
+popcorn,3.99,"Organic Yellow Popcorn Kernels, 28 OZ",1,2.49,73.0,False,True,2.305333333333334
+pork,6.21,"Organic Ground Pork, 16 OZ",1,3.588,320.0,False,False,3.5880000000000005
+potato starch,5.89,"Potato Starch, 22 OZ",1,0.978,153.0,False,False,3.4031111111111114
+poultry seasoning,4.99,FRONTIER Organic Poultry Seasoning,1,2.49,567.0,False,True,2.8831111111111114
+prosciutto,5.69,"Sliced Prosciutto, 2 OZ",2,2.49,465.0,False,True,3.287555555555556
+provolone cheese,3.39,"Sliced Provolone, 8 OZ",2,5.85,598.0,False,False,1.958666666666667
+prune juice,7.99,"365 By Whole Foods Market, Organic 100% Prune Juice",2,2.49,11.0,False,True,4.616444444444445
+puff pastry,13.29,"Classic Puff Pastry, 14 OZ",1,2.49,205.0,False,True,7.6786666666666665
+pumpkin puree,1.79,"365 by Whole Foods Market, Pumpkin Puree, 15 Ounce",3,2.49,468.0,False,True,1.0342222222222224
+queso fresco,3.19,"Queso Fresco Cheese, 8 OZ",1,2.49,84.0,False,True,1.8431111111111114
+quinoa,5.99,"Organic White Quinoa, 16 OZ",6,2.49,348.0,False,True,3.4608888888888893
+red bell pepper,4.66,"Organic Red Pepper Strips, 12 OZ",1,2.437,4236.0,False,False,2.692444444444445
+red curry paste,7.29,Mekhala Organic Thai Red Curry Paste,1,2.49,161.0,False,True,4.212000000000001
+red pepper,4.66,"Organic Red Pepper Strips, 12 OZ",1,2.437,2221.0,False,False,2.692444444444445
+rice,3.49,"365 by Whole Foods Market, Arborio White Rice, 16 Ounce",6,0.959,1227.0,False,False,2.0164444444444447
+rice flour,5.29,"Organic Brown Rice Flour, 24 OZ",1,0.55,271.0,False,False,3.0564444444444447
+rice vinegar,3.59,"Vinegar Rice Premium, 10 FZ",2,2.49,1173.0,False,True,2.074222222222222
+ricotta cheese,4.99,"Part Skim Ricotta, 15 OZ",4,2.49,1147.0,False,True,2.8831111111111114
+rigatoni pasta,3.08,"Rigatoni Pasta, 16 OZ",3,1.486,187.0,False,False,1.7795555555555558
+root beer,1.85,"Root Beer Prebiotic Soda 12FZ, 12 FZ",3,1.741,32.0,False,False,1.068888888888889
+rye bread,4.99,Crispbread Sourdough Rye,2,1.896,167.0,False,False,2.8831111111111114
+rye flour,11.99,"Organic Rye Flour, 48 OZ",1,0.55,115.0,False,False,6.927555555555556
+salami,5.83,"Sliced Sopressata Salami, 4 OZ",11,2.49,180.0,False,True,3.368444444444445
+salmon,6.99,Atlantic Salmon Portion,3,2.49,333.0,False,True,4.038666666666667
+salsa,1.79,"Verde Salsa, 7 OZ",22,2.49,2238.0,False,True,1.0342222222222224
+salsa verde,1.79,"Verde Salsa, 7 OZ",2,2.49,97.0,False,True,1.0342222222222224
+sauerkraut,4.49,Sauerkraut,5,2.49,513.0,False,True,2.5942222222222227
+sausage,5.59,"NSA Uncured Kielbasa Pork Sausage, 12 OZ",4,3.588,3998.0,False,False,3.229777777777778
+sea salt,3.99,"Kosher Salt, 16 OZ",2,0.0,2203.0,True,False,2.305333333333334
+seasoning mix,2.19,Simply Organic Organic Season Mix,2,2.49,954.0,False,True,1.2653333333333334
+shallot,3.99,CHRISTOPHER RANCH Shallot,1,2.49,3117.0,False,True,2.305333333333334
+shredded coconut,3.99,"Organic Shredded Coconut, 8 OZ",3,2.49,425.0,False,True,2.305333333333334
+smoked gouda cheese,5.05,"Plant Based Smoked Gouda Slices, 5.64 OZ",1,5.85,102.0,False,False,2.917777777777778
+smoked salmon,4.79,"Smoked Pink Wild Salmon, 3.9 OZ",4,2.49,325.0,False,True,2.767555555555556
+sour cream,2.79,"Organic Sour Cream, 8 OZ",10,2.49,10396.0,False,True,1.612
+sourdough bread,5.49,"Organic Sourdough Hamburger Buns, 18 OZ",4,1.896,259.0,False,False,3.1720000000000006
+soy sauce,3.49,"Organic Shoyu Soy Sauce, 10 FZ",4,2.49,9033.0,False,True,2.0164444444444447
+spaghetti,3.08,"Spaghetti Pasta, 16 OZ",3,1.486,895.0,False,False,1.7795555555555558
+spaghetti sauce,6.49,"Marinara Pasta Sauce, 24.3 oz",16,2.49,865.0,False,True,3.749777777777778
+spinach,2.39,"365 by Whole Foods Market, Chopped Spinach, 16 Ounce",4,2.49,997.0,False,True,1.380888888888889
+sriracha sauce,4.92,"Sriracha Hot Sauce, 12 FZ",3,2.49,84.0,False,True,2.842666666666667
+steak sauce,5.11,"Organic Steak Sauce and Marinade, 8.5 OZ",1,2.49,234.0,False,True,2.952444444444445
+strawberry jam,0.99,Strawberry Superfood Jam Sgl,1,3.169,166.0,False,False,0.5720000000000001
+sushi rice,3.49,"365 by Whole Foods Market, Short Grain White Sushi Rice",3,0.959,25.0,False,False,2.0164444444444447
+sweet potato,3.79,"Organic Sweet Potato Puree, 15 OZ",2,0.978,1614.0,False,False,2.189777777777778
+swiss cheese,4.79,Swiss Bar,4,5.85,1829.0,False,False,2.767555555555556
+taco seasoning,1.49,Organic Spicy Taco Seasoning,10,2.49,725.0,False,True,0.8608888888888889
+tahini,8.19,Tahini Sesame Paste,4,2.49,385.0,False,True,4.732
+tapioca,4.89,"Organic Tapioca Granules, 6 OZ",1,2.49,159.0,False,True,2.8253333333333335
+tea,1.99,"Unsweetened Tea, 20 FZ",1,2.49,76.0,False,True,1.1497777777777778
+teriyaki marinade,5.69,"Veri Veri Teriyaki Sauce, 21 OZ",2,2.49,44.0,False,True,3.287555555555556
+teriyaki sauce,5.59,Garlic Teriyaki Sauce,3,2.49,422.0,False,True,3.229777777777778
+thai red curry paste,7.29,Mekhala Organic Thai Red Curry Paste,1,2.49,85.0,False,True,4.212000000000001
+tomato,1.99,"365 by Whole Foods Market, Whole Tomatoes Peeled, 28 Ounce",10,1.99,9936.0,False,False,1.1497777777777778
+tomato juice,5.19,"Organic Tomato Juice, 32 FZ",1,1.99,590.0,False,False,2.9986666666666673
+tomato paste,1.89,"Organic Tomato Paste, 6 OZ",2,2.49,3085.0,False,True,1.092
+tomato puree,4.99,"Puree Tomato, 28 OZ",1,1.99,526.0,False,False,2.8831111111111114
+tomato sauce,1.29,"365 by Whole Foods Market, Organic Tomato Sauce, 8 Ounce",4,2.49,3636.0,False,True,0.7453333333333334
+trout,8.99,"Smoked Rainbow Trout, 3.2 OZ",1,2.49,41.0,False,True,5.194222222222223
+tuna,2.99,Salted Skipjack Tuna in Water,11,3.166,545.0,False,False,1.727555555555556
+turkey breast,4.99,"365 by Whole Foods Market, Ultra Thin Oven Roasted Turkey Breast, 6 Ounce",4,1.639,221.0,False,False,2.8831111111111114
+turmeric,8.99,Sunfood Superfoods Organic Turmeric Powder,1,2.49,1346.0,False,True,5.194222222222223
+vanilla ice cream,4.49,"365 by Whole Foods Market, Vanilla Ice Cream, 1.5 Quart",2,5.722,837.0,False,False,2.5942222222222227
+vanilla pudding mix,2.89,"SIMPLY DELISH Vanilla Pudding Mix, 1.7 OZ",1,2.49,151.0,False,True,1.669777777777778
+vanilla wafer cookies,3.89,Highkey Vanilla Wafers,2,5.177,26.0,False,False,2.247555555555556
+vegetable bouillon,3.49,"Low Sodium Vegetable Bouillon Cubes, 2.2 OZ",1,2.49,14.0,False,True,2.0164444444444447
+vegetable broth,3.79,"365 by Whole Foods Market, Organic Vegetable Broth, 48 FZ",9,2.49,1209.0,False,True,2.189777777777778
+vegetable oil,3.99,Vegetable Oil,3,0.0,10593.0,True,False,2.305333333333334
+vegetable shortening,11.79,"Organic All Vegetable Shortening, 24 OZ",1,2.49,337.0,False,True,6.812
+vegetable stock,3.79,"365 by Whole Foods Market, Organic Vegetable Broth, 48 FZ",7,2.49,973.0,False,True,2.189777777777778
+vinegar,12.99,Aged Balsamic Vinegar,3,2.49,2636.0,False,True,7.5053333333333345
+walnut oil,15.99,"La Tourangelle, Roasted Walnut Oil, Plant-Based Source of Omega-3 Fatty Acid, Cooking, Baking, & Beauty",1,2.49,125.0,False,True,9.238666666666667
+watermelon,8.31,"Mighty Watermelon Juice, 32 FZ",1,2.49,184.0,False,True,4.801333333333334
+wheat germ,3.49,"Wheat Germ, 12 OZ",1,2.49,439.0,False,True,2.0164444444444447
+whipped cream,2.99,"365 Everyday Value, Real Dairy Whipped Cream, 7 oz",3,2.49,1072.0,False,True,1.727555555555556
+whipped topping,2.99,"365 Everyday Value, Real Dairy Whipped Cream, 7 oz",5,2.49,578.0,False,True,1.727555555555556
+whipping cream,2.99,"365 Everyday Value, Real Dairy Whipped Cream, 7 oz",4,2.49,2286.0,False,True,1.727555555555556
+white bread,4.29,"Gluten Free White Bread, 20 OZ",7,1.896,832.0,False,False,2.478666666666667
+white rice,3.49,"365 by Whole Foods Market, Short Grain White Sushi Rice",16,0.959,463.0,False,False,2.0164444444444447
+white vinegar,3.59,"Vinegar Rice Premium, 10 FZ",1,2.49,1642.0,False,True,2.074222222222222
+whole wheat bread,4.59,Honey Wheat Bread,17,2.5,427.0,False,False,2.652
+whole wheat flour,3.19,"365 by Whole Foods Market, Organic Whole Wheat Pastry Flour, 32 Ounce",3,0.55,2357.0,False,False,1.8431111111111114
+wild rice,5.99,"365 by Whole Foods Market, Wild Rice, 14 Ounce",2,0.959,247.0,False,False,3.4608888888888893
+worcestershire sauce,2.59,"Organic Worcestershire Sauce, 5 FZ",2,2.49,6282.0,False,True,1.4964444444444445
