@@ -183,7 +183,7 @@ def package():
         copy(f, PF / 'notes' / 'experiment_results' / f.name)
     for f in sorted((ROOT / 'results' / 'dev_work' / 'bigllm').glob('*/result.json')):   # exp_bigllm.py runs
         copy(f, PF / 'notes' / 'experiment_results' / 'bigllm' / (f.parent.name + '.json'))
-    copy(ROOT / 'src' / 'andrew_selected_prompts.md', PF / 'notes' / 'andrew_selected_prompts.md')   # linked from the report
+    copy(ROOT / 'src' / 'andrew_ai.md', PF / 'notes' / 'andrew_ai.md')   # linked from the report
     subprocess.run([PY, str(ROOT / 'src' / 'export_chat_log.py'), str(PF / 'notes' / 'ai_chats')], check=True)
     # the video slides (with the Colab link on the last slide) and the speaking script
     INPUTS.mkdir(exist_ok=True)
@@ -221,7 +221,7 @@ def package():
     for name in ['notebook.ipynb', 'data_links.txt', 'code', 'data']:
         copy(PF / name, REPO / name)
     copy(PF / 'notes' / 'experiment_results', REPO / 'notes' / 'experiment_results')
-    copy(PF / 'notes' / 'andrew_selected_prompts.md', REPO / 'notes' / 'andrew_selected_prompts.md')
+    copy(PF / 'notes' / 'andrew_ai.md', REPO / 'notes' / 'andrew_ai.md')
     note = ('> This repository holds the notebook behind the Colab link, the code, the data files and the experiment '
             'results. The report, the AI chats, the slides and the saved app (`report.pdf`, `report_source/`, '
             '`notes/ai_chats/`, `notes/presentation/`, `app/`) are only in the submitted zip.\n\n')
