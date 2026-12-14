@@ -17,7 +17,9 @@ downloads all data and the pretrained model itself and needs no sign-in, keys or
 two to three hours on a T4 (an estimate; our own run took 58 minutes on a faster laptop GPU). The first part (data, baselines B1-B4,
 M1-M4, the model comparison and the quantity-aware evaluator) ends about an hour into the run. `notebook.ipynb` in this
 folder is the same notebook with the outputs of our own complete run, made from empty caches before submitting, so it
-shows what Run all produces. Peak memory was 8.5 GB, within the 12.7 GB of a free Colab session.
+shows what Run all produces. The evaluator at scale (the cells after the three-recipe evaluator) was added after that
+run and run again inside the same notebook (581 seconds, including loading the data). Peak memory was 8.5 GB, within
+the 12.7 GB of a free Colab session.
 
 **The app.** `python app/recipe_app_bundle/recipe_app.py` starts the recipe app (Gradio) in the browser with the models
 the notebook trained. It needs Python 3.10 or later with numpy, pandas, scipy, scikit-learn, xgboost, joblib and gradio
@@ -64,12 +66,12 @@ project_folder/
 | Baselines B1-B4, M1 logistic regression and the comparison of all models | notebook sections *Baseline Models*, *M1 - Logistic Regression* and *Model Evaluation and Comparison* | Rou Jing Chan, with ChatGPT for checking dependencies and style |
 | M3 neural network (the Milestone 3 network) | notebook section *M3 - Neural Network* | Ethan Soroko |
 | The quantity-aware evaluator, the three-recipe pilot and the evaluator on 17,200 recipes with parsed units | notebook section *Quantity-Aware Evaluator* | Armand Koochekzadeh, with ChatGPT for developing and troubleshooting; Claude was the comparison system in the pilot |
-| Free-text search (report Section 3.3.12) | Ethan Soroko's search and labeling notebooks, which are separate from `notebook.ipynb` | Ethan Soroko; Claude generated the two labeling notebooks and drafted the report section; Qwen2.5-7B-Instruct wrote the training queries and the relevance labels as part of the method |
-| M4, the improved M3, the improved XGBoost and content risk, the recommender and its evaluation, the further experiments, choice prediction, the app, the Reddit test, baselines B5 and B6, the evaluator on 1,000 requests, the merged notebook and this package | notebook sections *M4* and *M3, Improved* and every section after *Quantity-Aware Evaluator*; everything in `code/src/`, `code/build_notebook.py`, `code/report_scripts/` | Claude Code (Anthropic, Opus 5.5) at Andrew Ren's direction: he chose what to build and test and checked the results, and Claude Code wrote the code (the improved M3 rewrites Ethan Soroko's network). Each of these files says so at its top. |
+| Free-text search (report Section 3.3.12) | Ethan Soroko's own search and labeling notebooks; they are separate from `notebook.ipynb` and not in this folder | Ethan Soroko; Claude generated the two labeling notebooks and drafted the report section; Qwen2.5-7B-Instruct wrote the training queries and the relevance labels as part of the method |
+| M4, the improved M3, the improved XGBoost and content risk, the recommender and its evaluation, the further experiments, choice prediction, the app, the Reddit test, baselines B5 and B6, the evaluator on 1,000 requests, the larger-language-model experiments (Qwen3), the merged notebook and this package | notebook sections *M4* and *M3, Improved* and every section after *Quantity-Aware Evaluator*; everything in `code/src/`, `code/build_notebook.py`, `code/report_scripts/` | Claude Code (Anthropic, Opus 5.5) at Andrew Ren's direction: he chose what to build and test and checked the results, and Claude Code wrote the code (the improved M3 rewrites Ethan Soroko's network). Each of these files says so at its top. |
 | Baseline B6 | `code/b6_claude_single_prompt/` | Claude Code on its own, from the single prompt in `PROMPT.md`; nobody edited it |
 
 The complete Claude Code chats (every prompt and every reply, with tool output left out) are in `notes/ai_chats/`; its
-README lists the sessions and what was removed (an API key, e-mail addresses, file paths). The report's Appendix B
-lists every use of AI by every member, with links to the shared chats. Large language models were also part of some
+README lists the sessions and what was removed (anything shaped like an API key, e-mail addresses, the home-folder
+path). The report's Appendix B lists every use of AI by every member, with the shared chat links that exist. Large language models were also part of some
 methods being tested, not assistants: Gemini and Claude in baseline B5, Claude in the evaluator comparison, Gemini as
 the recipe critic and as the teacher of M4's explanations.

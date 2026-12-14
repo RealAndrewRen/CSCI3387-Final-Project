@@ -23,6 +23,7 @@ PF = OUT / 'project_folder'
 REPO = CLASS / 'groupb_final_repo'
 INPUTS = CLASS / 'submission_inputs'                        # put presentation_video.mp4 here
 ZIP = CLASS / 'project_submission.zip'
+DRIVE = OUT / 'project_submission'                          # the team's Google Drive folder, downloaded here by hand
 CFG = ROOT / 'submission_config.json'
 PY = sys.executable
 
@@ -96,7 +97,9 @@ def package():
         sys.exit('GroupB_Milestone3_final.ipynb is missing: run src/run_final.py first')
     if 'GITHUB-USER' in COLAB_URL:
         print('WARNING: submission_config.json is missing, so the links are placeholders')
-    shutil.rmtree(OUT, ignore_errors=True)
+    for p in list(OUT.glob('*')) if OUT.exists() else []:   # keep the team's Drive copy (DRIVE), refilled at the end
+        if p != DRIVE:
+            shutil.rmtree(p) if p.is_dir() else p.unlink()
     PF.mkdir(parents=True)
 
     # zip root
@@ -228,11 +231,22 @@ def package():
     # the zip: the folder's contents at its root
     if ZIP.exists():
         ZIP.unlink()
+    ours = [p for p in sorted(OUT.rglob('*')) if p.is_file() and DRIVE not in p.parents]
     with zipfile.ZipFile(ZIP, 'w', zipfile.ZIP_DEFLATED) as z:
-        for p in sorted(OUT.rglob('*')):
+        for p in ours:
+            z.write(p, p.relative_to(OUT).as_posix())
+    size = sum(p.stat().st_size for p in ours) / 1e6
+
+    # the team's shared Google Drive submission folder, if it was downloaded into OUT: the same contents as the zip
+    # (the user chose the GitHub Colab link for it too, over the Drive notebook link it came with)
+    if DRIVE.exists():
+        for p in list(DRIVE.glob('*')):
+            shutil.rmtree(p) if p.is_dir() else p.unlink()
+        shutil.copytree(PF, DRIVE / 'project_folder')
+        for p in OUT.glob('*'):
             if p.is_file():
-                z.write(p, p.relative_to(OUT).as_posix())
-    size = sum(p.stat().st_size for p in OUT.rglob('*') if p.is_file()) / 1e6
+                copy(p, DRIVE / p.name)
+        print('filled the Drive folder %s' % DRIVE)
     print('built %s (%.0f MB unzipped, %.0f MB zipped); git folder %s' % (OUT, size, ZIP.stat().st_size / 1e6, REPO))
 
 

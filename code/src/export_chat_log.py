@@ -106,8 +106,8 @@ if __name__ == '__main__':
     with open(os.path.join(OUT, 'README.md'), 'w', encoding='utf-8') as f:
         f.write('# Generative-AI chat log (Group B, Andrew Ren)\n\n'
                 'Andrew used Claude Code (Anthropic\'s AI coding assistant, in VS Code) for Milestones 2 and 3 and the final submission. These files '
-                'are the complete conversations about this project, exported by `src/export_chat_log.py`. The report\'s '
-                'section "Use of Generative AI" summarizes what the assistant did.\n\n'
+                'are the complete conversations about this project, exported by `code/src/export_chat_log.py`. The report\'s '
+                'Appendix B ("Use of Generative AI") summarizes what the assistant did.\n\n'
                 '| file | what it was for | prompts | replies |\n|---|---|---|---|\n' +
                 ''.join('| [%s](%s) | %s | %d | %d |\n' % (n, n, t, u, a) for n, t, u, a, s in rows) +
                 '\n**Kept:** every prompt Andrew typed (pasted text included) and every text reply, in order, with UTC times.\n\n'
@@ -115,6 +115,6 @@ if __name__ == '__main__':
                 'in `src/`; command output is in `results/`), the assistant\'s hidden reasoning, automatic background-job '
                 'notices, and context Claude Code adds by itself. Where a chat grew too long, Claude Code summarized the '
                 'earlier part for itself; the files mark those places.\n\n'
-                '**Redacted:** e-mail addresses, the home-folder path, and the name of Andrew\'s research job, which is not '
-                'part of this course.\n')
+                '**Redacted:** anything shaped like an API key or access token, e-mail addresses, the home-folder path, and '
+                'the name of Andrew\'s research job, which is not part of this course.\n')
     print('written to genai_chat_log/')

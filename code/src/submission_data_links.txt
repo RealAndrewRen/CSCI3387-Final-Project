@@ -10,6 +10,10 @@ https://www.kaggle.com/api/v1/datasets/download/shuyangli94/food-com-recipes-and
 Food.com ingredient quantities, matched to the recipes above (shared Google Drive copy used by the Task X evaluator):
 https://drive.google.com/uc?export=download&id=16m3l_k02nPQtQ5VDhtAwcTwqvK3fmyux
 
+Food.com recipes with parsed quantities and units, used by the evaluator on 17,200 recipes (Hugging Face Karo8870;
+the notebook streams it with the datasets library):
+https://huggingface.co/datasets/Karo8870/food.com-parsed-dataset
+
 Food.com recipes and reviews with servings and quantities (Kaggle irkaal):
 https://www.kaggle.com/api/v1/datasets/download/irkaal/foodcom-recipes-and-reviews
 
@@ -64,3 +68,8 @@ https://www.kaggle.com/api/v1/datasets/download/psparks/instacart-market-basket-
 
 MyFitnessPal food diaries (Weber and Achananuparp 2016; Kaggle zvikinozadze):
 https://www.kaggle.com/api/v1/datasets/download/zvikinozadze/myfitnesspal-dataset
+
+The free-text search of the report (Section 3.3.12) ran in Ethan Soroko's own notebooks, not in notebook.ipynb. Besides
+the Food.com recipes above it used a MiniLM sentence-embedding model to build training candidates, and this model
+to write the training queries and label query-recipe pairs (Hugging Face Qwen/Qwen2.5-7B-Instruct):
+https://huggingface.co/Qwen/Qwen2.5-7B-Instruct
