@@ -1,13 +1,10 @@
-# Andrew's chat log: selected prompts
-
-Group B, Milestone 3 and final report.
+# Andrew's chat log
 
 Andrew's work with Claude Code (Anthropic's coding assistant, in VS Code) took two conversations: one that began on
 November 21, 2026, for Milestone 3, and one that began on December 3, for the combined report, the response to the
-Milestone 3 feedback and the final submission. These are selected prompts from them, verbatim and in order, with dates
+Milestone 3 feedback and the final submission. These are prompts from them, verbatim and in order, with dates
 in Eastern time. Pasted text and file paths are described in brackets, and […] marks a cut. Claude's replies are not
-reproduced here. The complete conversations are in the submission's `notes/ai_chats` folder, and the resulting code is
-in the project notebook and in `code/`.
+reproduced here. 
 
 ## Milestone 3 (conversation of November 21)
 
