@@ -36,6 +36,3 @@ reproduced here.
 | | can you use the other datasets as well |
 | | once everything finishes, add these findings to my report |
 | Dec 13 | are you using all the datasets? if not try to do so after this run |
-| | hows the run going? also can you make the presentation less ai-looking |
-| | whats the 8b run? the report is due at midnight so prioritize necessities |
-| | yes but before do everything you can within the allotted time |
